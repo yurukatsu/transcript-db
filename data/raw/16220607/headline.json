@@ -1,0 +1,64 @@
+{
+    "EventId": 16220607,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Brown & Brown Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-28T16:57:00.487000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9616715B-F17E-4BAC-98DE-B1BD350873EA",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Brown & Brown Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BRO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "799A324E-21D9-40F7-9D74-47F62BE5165C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BFCFD361-97FA-4770-8E62-304F9008CB4B"
+    },
+    "Transcript": {
+        "TranscriptId": "11B530E6-B4E8-4928-A0C7-02D58B00A0F1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

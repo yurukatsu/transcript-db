@@ -1,0 +1,60 @@
+{
+    "EventId": 16233047,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 VNV Global AB (publ) Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-01-31T16:48:58.153000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "VNV Global AB (publ)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VNV.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E967043E-109F-4B4F-BEAA-FB9222F7BE75"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "832CE7F0-3AC1-43AC-9AA4-73F8151447EE"
+    },
+    "Transcript": {
+        "TranscriptId": "587662BB-9F3D-44F7-88AC-6E548D15F2BF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

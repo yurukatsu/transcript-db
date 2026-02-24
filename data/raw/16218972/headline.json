@@ -1,0 +1,60 @@
+{
+    "EventId": 16218972,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 ServisFirst Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-18T21:05:37.750000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T22:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T22:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ServisFirst Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SFBS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T22:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T00:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "06FADE9F-3858-4F28-AA8C-F2BBB7D85751"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T00:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-11T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B60564F8-3026-4350-AFD6-18B061CC839C"
+    },
+    "Transcript": {
+        "TranscriptId": "353440EC-FB4A-43A9-A1AA-9ED18A62EE12",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

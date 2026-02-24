@@ -1,0 +1,59 @@
+{
+    "EventId": 16240166,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Mahindra and Mahindra Financial Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-30T06:12:49",
+    "Duration": {
+        "StartDateTime": "2025-01-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mahindra and Mahindra Financial Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MMFS.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801565",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "328FDC16-AB9D-44DB-AB9A-06B82F96E420"
+    },
+    "Transcript": {
+        "TranscriptId": "39E1F297-D304-4D4E-9B45-F26007E09693",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

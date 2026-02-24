@@ -1,0 +1,71 @@
+{
+    "EventId": 16223518,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 LendingClub Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T04:02:53.873000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "LendingClub Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-4049754839",
+        "Password": "507312",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EBC748FB-B887-49F7-AF88-A88C92DCCAD0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "84E279BF-0C29-42B6-BF41-7BE670787FEB"
+    },
+    "Transcript": {
+        "TranscriptId": "C0032452-C57A-4560-B302-56DC9D7E254C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

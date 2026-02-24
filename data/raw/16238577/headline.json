@@ -1,0 +1,60 @@
+{
+    "EventId": 16238577,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "Banca Monte dei Paschi di Siena SpA M&A Call (English, Italian)",
+    "CountryCode": "IT",
+    "LastUpdate": "2025-01-27T22:16:53.660000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T08:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T08:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banca Monte dei Paschi di Siena SpA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BMPS.MI"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T10:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E34E3BA4-5F67-4BD5-B2A7-E2A4B0B4789F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0C0B65C-F9B0-4FBC-ABFB-F0C9600007A4"
+    },
+    "Transcript": {
+        "TranscriptId": "77EC6FDF-72EF-4A21-99F6-7196737F3C34",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

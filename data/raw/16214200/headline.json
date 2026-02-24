@@ -1,0 +1,71 @@
+{
+    "EventId": 16214200,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Independent Bank Corp (Michigan) Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T12:29:03.353000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Independent Bank Corp (Michigan)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBCP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "#213949",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "26E392D3-EDA1-43F7-8885-34659816882A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ABC6E5E8-7621-466F-BDDC-6778EAA71E74"
+    },
+    "Transcript": {
+        "TranscriptId": "1FECDA20-761A-417E-8AF5-6BFC0B451B55",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16194044,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Q4 2024 Danske Bank A/S Pre-Close Call",
+    "CountryCode": "DK",
+    "LastUpdate": "2025-01-10T08:39:02.900000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Danske Bank A/S",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DANSKE.CO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+45-32725161",
+        "Password": "857863808#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D1AE898C-B080-48CA-82D3-56615829B9B7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-07T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A5A0C86E-C53C-474E-A15D-4925379229C3"
+    },
+    "Transcript": {
+        "TranscriptId": "86736F4F-3071-4A6C-9871-C13F15DA5E3B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

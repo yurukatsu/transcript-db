@@ -1,0 +1,47 @@
+{
+    "EventId": 16219000,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 FIRST BANK (Hamilton) Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-07T17:50:50.167000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FIRST BANK (Hamilton)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRBA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "5565911",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "01A99474-909E-4EEC-B127-379B9F651FF8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

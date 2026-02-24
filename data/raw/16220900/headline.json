@@ -1,0 +1,60 @@
+{
+    "EventId": 16220900,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Assicurazioni Generali SpA Investor Day",
+    "CountryCode": "IT",
+    "LastUpdate": "2025-01-31T08:25:10.677000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Assicurazioni Generali SpA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GASI.MI"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "156AEBFF-34EF-4ED5-BBD2-3D26293979E8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A42FC57C-2E67-476F-A75D-3581C494F79D"
+    },
+    "Transcript": {
+        "TranscriptId": "43606437-C28F-4288-B8C6-18425BA01A5D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

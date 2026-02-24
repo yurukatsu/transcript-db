@@ -1,0 +1,71 @@
+{
+    "EventId": 16217801,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Dnb Bank ASA Q4 2024 Pre-Close Call",
+    "CountryCode": "NO",
+    "LastUpdate": "2025-01-19T06:51:17",
+    "Duration": {
+        "StartDateTime": "2025-01-08T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-08T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "DNB Bank ASA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DNB.OL"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-08T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+47-21402043",
+        "Password": "607 914 301#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-08T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A37CF49E-D738-4C43-BA9A-D6E82106A435"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CAACF57E-F49D-47BD-B1A8-74688C80A54D"
+    },
+    "Transcript": {
+        "TranscriptId": "5E854C09-3268-4E85-88E9-33FA0B67F00C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

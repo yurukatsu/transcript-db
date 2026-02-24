@@ -1,0 +1,71 @@
+{
+    "EventId": 16218848,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Provident Financial Services Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T15:47:22",
+    "Duration": {
+        "StartDateTime": "2025-01-29T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Provident Financial Services Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8884124131",
+        "Password": "3610756",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "747F3E79-3C99-4A33-A772-D919341D10F1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-29T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A4E3E6AD-2F7D-4B78-A78E-C38EE65BC710"
+    },
+    "Transcript": {
+        "TranscriptId": "71EF9496-5B38-4A69-A261-93BACCCEEC6D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,2754 @@
+{
+    "event_id": "16219780",
+    "last_edited": "2025-01-27T17:36:54",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137953100345\nEvent Name: Q4 2024 SoFi Technologies Inc Earnings Call\nEvent Date: 2025-01-27T13:00:00 UTC\n\nP: Operator;;\nC: Unidentified Company Representative;;\nC: Anthony Noto;SoFi Technologies Inc;Chief Executive Officer, Director\nC: Christopher Lapointe;SoFi Technologies Inc;Chief Financial Officer\nP: Kyle Peterson;Needham & Company LLC;Analyst\nP: Dan Dolev;Mizuho Securities USA, LLC;Analyst\nP: Terry Ma;Barclays Capital, Inc.;Analyst\nP: John Hecht;Jefferies LLC;Analyst\nP: Mihir Bhatia;BofA Securities, Inc.;Analyst\nP: Reggie Smith;JPMorgan;Analyst\nP: Andrew Jeffrey;William Blair & Company;Analyst\nP: Jeff Adelson;Morgan Stanley & Co. LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedcompanyrepresentative": {
+                "id": "unidentifiedcompanyrepresentative",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": true
+            },
+            "anthonynoto": {
+                "id": "anthonynoto",
+                "first_name": "Anthony",
+                "last_name": "Noto",
+                "company_name": "SoFi Technologies Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "christopherlapointe": {
+                "id": "christopherlapointe",
+                "first_name": "Christopher",
+                "last_name": "Lapointe",
+                "company_name": "SoFi Technologies Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "kylepeterson": {
+                "id": "kylepeterson",
+                "first_name": "Kyle",
+                "last_name": "Peterson",
+                "company_name": "Needham & Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "dandolev": {
+                "id": "dandolev",
+                "first_name": "Dan",
+                "last_name": "Dolev",
+                "company_name": "Mizuho Securities USA, LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "terryma": {
+                "id": "terryma",
+                "first_name": "Terry",
+                "last_name": "Ma",
+                "company_name": "Barclays Capital, Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johnhecht": {
+                "id": "johnhecht",
+                "first_name": "John",
+                "last_name": "Hecht",
+                "company_name": "Jefferies LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mihirbhatia": {
+                "id": "mihirbhatia",
+                "first_name": "Mihir",
+                "last_name": "Bhatia",
+                "company_name": "BofA Securities, Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "reggiesmith": {
+                "id": "reggiesmith",
+                "first_name": "Reggie",
+                "last_name": "Smith",
+                "company_name": "JPMorgan",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewjeffrey": {
+                "id": "andrewjeffrey",
+                "first_name": "Andrew",
+                "last_name": "Jeffrey",
+                "company_name": "William Blair & Company",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jeffadelson": {
+                "id": "jeffadelson",
+                "first_name": "Jeff",
+                "last_name": "Adelson",
+                "company_name": "Morgan Stanley & Co. LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:47",
+                                    "text": "Good morning or Good afternoon all."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:49",
+                                    "text": "My name is Adam, and I will be your conference operator today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:52",
+                                    "text": "At this time, I would like to welcome everyone to the SoFi Technologies Q4 and full-year 2024 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:58",
+                                    "text": "(Operator Instructions) With that, you may begin your conference."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:17",
+                                    "text": "Thank you and good morning."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:18",
+                                    "text": "Welcome to SoFi's fourth quarter and full-year 2024 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:24",
+                                    "text": "Joining me today to talk about our results and recent events are Anthony Noto, CEO; and Chris Lapointe, CFO."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:32",
+                                    "text": "You can find the presentation accompanying our earnings release on the Investor Relations section of our website."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:39",
+                                    "text": "Unless otherwise stated, we'll be referring to adjusted results for the fourth quarter and full year of 2024 versus fourth quarter and full year of 2023."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:51",
+                                    "text": "Our remarks today will include forward-looking statements that are based on our current expectations and forecasts and involve risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:01",
+                                    "text": "These statements include but are not limited to our competitive advantage and strategy, macroeconomic conditions and outlook, future products and services and future business and financial performance."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:16",
+                                    "text": "Our GAAP consolidated income statement and all reconciliations can be found in today's earnings release and the subsequent 10-K filing which will be made available next month."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:29",
+                                    "text": "Our actual results may differ materially from those contemplated by these forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:36",
+                                    "text": "Factors that could cause these results to differ materially are described in today's press release and our subsequent filings made with the SEC including our upcoming Form 10-K."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:49",
+                                    "text": "Any forward-looking statements that we make on this call are based on assumptions as of today."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:54",
+                                    "text": "We undertake no obligation to update these statements as a result of new information or future events."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:01",
+                                    "text": "And now, I'd like to turn the call over to Anthony."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:04",
+                                    "text": "Thank you and good morning, everyone. 2024 was undoubtedly SoFi's best year ever."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:11",
+                                    "text": "Our ability to consistently deliver durable growth and strong returns was once again, the direct result of our relentless focus on innovation and brand building."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:20",
+                                    "text": "I'll begin by covering our key results for 2024, which significantly exceed our expectations heading into the year."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:27",
+                                    "text": "Starting with our durable growth."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:30",
+                                    "text": "Members and products are leading drivers of our performance and we achieved record growth on both fronts."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:35",
+                                    "text": "SoFi has more than 10 million members, that's up 34% year over year and up 10x over the past five years."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:43",
+                                    "text": "We had another record quarter of new member ads in the fourth quarter at 785,000 new members."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:50",
+                                    "text": "In Q4, we also had another record quarter of new product adds at 1.1 million new products resulting in 32% year over year growth to over 14.7 million."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:02",
+                                    "text": "Financial services products drove over 89% of our total product growth."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:06",
+                                    "text": "This reflects the deliberate diversification of our business towards more capital light fee based revenue sources which we expect to continue in 2025."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:18",
+                                    "text": "Our strong member and product growth powered record revenue growth in 2024."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:24",
+                                    "text": "Adjusted net revenue was $2.6 billion, up 26% year over year."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:30",
+                                    "text": "Together our financial services and technology platform segments generated $1.2 billion of revenue, up 54% year over year."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:40",
+                                    "text": "These two segments accounted for 47% of our adjusted net revenue up from 38% last year."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:47",
+                                    "text": "It's safe to say SoFi is not just a lender anymore, and we continue to see significant growth opportunity across our financial services and technology platform segments."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:58",
+                                    "text": "In our lending segment, adjusted net revenue grew 11% to nearly $1.5 billion, well ahead of our initial expectations of being flat to down."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:08",
+                                    "text": "This strong growth was driven by record originations of over $23 billion, up 33% from the prior year."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:16",
+                                    "text": "Our total fee based revenue across our business was a record $970 million for the year, up 74% from the prior year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:25",
+                                    "text": "This was driven by strong performance from our origination fees, loan platform business, referrals, as well as interchange and brokerage."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:34",
+                                    "text": "Importantly, improved monetization continues its strong contribution to growth."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:39",
+                                    "text": "Financial services revenue per product increased from $59 in the fourth quarter of '23 to $81 in the fourth quarter of '24."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:48",
+                                    "text": "That's up 37% and we see continued upside as our newer products mature."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:55",
+                                    "text": "In addition to delivering durable growth, we delivered strong returns and profitability."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:00",
+                                    "text": "In 2024, adjusted EBITDA was a record at over $665 million."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:07",
+                                    "text": "All three of our segments achieved record contribution profit at strong margins."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:12",
+                                    "text": "In fact, financial services posted its first full year of profitability and we are still just scratching the surface of the massive opportunity that exists."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:21",
+                                    "text": "Our margin for the year was 26% of nearly 500 basis points year over year."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:28",
+                                    "text": "This improvement was driven by an incremental margin of 44% well above our target of around 30%."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:36",
+                                    "text": "Net income was $499 million or $227 million excluding non-recurring benefits related to deferred taxes which Chris will discuss momentarily."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:48",
+                                    "text": "Even without these benefits, 2024 was our first full year of GAAP profitability and we have now delivered five consecutive profitable quarters."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:58",
+                                    "text": "While we remain focused on achieving our long term aspirations, we continue to deliver strong performance each day in each quarter."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:05",
+                                    "text": "Earnings per share were $0.39 or $0.15, when excluding non-recurring benefits related to deferred taxes."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:13",
+                                    "text": "And tangible book value ended the year at $4.9 billion, a year-over-year increase of nearly $1.4 billion, this includes $271 million from non-recurring benefits related to deferred taxes."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:27",
+                                    "text": "Our strong financial performance is the direct result of our investment in innovation and brand building."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:33",
+                                    "text": "These investments attract new members and clients into our ecosystem and lead them to adopt more products over time."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:40",
+                                    "text": "This fuels our growth and ultimately our returns as we scout."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:44",
+                                    "text": "Looking ahead, our opportunity scale remains massive and it feels like it's day one of our journey."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:50",
+                                    "text": "People want innovative solutions delivered seamlessly and digitally, yet most traditional financial services firms are encumbered by physical locations, internal bureaucracy and outdated technology."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:02",
+                                    "text": "They've struggled to evolve."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:04",
+                                    "text": "Since day one, technology and innovation have been part of our DNA."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:09",
+                                    "text": "It's how we built and scaled products more rapidly creating the digital one-stop shop for financial services in just seven years."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:16",
+                                    "text": "Our members often come to us for a specific product then adopt others over time."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:21",
+                                    "text": "As satisfied members do more with us, it creates a flywheel that we call our financial services productivity loop."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:28",
+                                    "text": "Here's how we know it's working."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:30",
+                                    "text": "In 2024, 30% of new products were opened by existing SoFi members and nearly 40% of new members opened a second product in the first 30 days."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:42",
+                                    "text": "More recent cohorts are taking a second product even faster than what we've seen in the past."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:47",
+                                    "text": "This performance is a clear indication of our success in getting members to the right product and a validation of our one stop shop model."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:56",
+                                    "text": "Bringing new members into our productivity loop starts by having a trusted household brand name."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:02",
+                                    "text": "A key part of our marketing strategy is working with like-minded partners that help us reach new audiences and build awareness of how we help our members get their money, right."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:11",
+                                    "text": "For example, we recently unveiled a first of its kind partnership where our brand is presented side by side with the sports leagues brand in TGL, presented by SoFi, a new tech driven golf league broadcasted live on ESPN from the new State of the Art SoFi Center in South Florida."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:31",
+                                    "text": "Even SoFi is part of the league's brand, we get millions of impressions everywhere the TGL brand goes, allowing us to reach a broader audience over and over."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:41",
+                                    "text": "Overall, our brand building efforts are yielding strong results."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:45",
+                                    "text": "In 2024, our unaided brand awareness reached its highest ever level at over 7% of nearly 170 basis points from last year."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:56",
+                                    "text": "We're also innovating to strengthen and diversify our business so we can serve more members with less balance sheet risk supporting both our growth and returns over the long term."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:06",
+                                    "text": "Our loan platform business or LPB is one example."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:11",
+                                    "text": "Over the years, we've built a powerful lending platform with strong member acquisition, underwriting and servicing capabilities."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:19",
+                                    "text": "But prior to 2024, we had two options; hold loans on our balance sheet to generate net interest income or to sell loans to manage our balance sheet size risk and capital."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:30",
+                                    "text": "This past year, we created greater optionality to meet the strong demands from our members and capital markets buyers through LPB."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:39",
+                                    "text": "Here's how it works."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:40",
+                                    "text": "We partner with buyers like Fortress to originate loans, fitting their predefined criteria and we earn fee income as we fill the orders."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:49",
+                                    "text": "These loans are originated on the buyer's behalf, so they don't sit on our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:53",
+                                    "text": "And importantly, we keep the servicing rights."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:56",
+                                    "text": "This model is a game changer."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:58",
+                                    "text": "It allows us to serve more members including people that we might have otherwise declined for a variety of factors without taking on incremental risk or capital."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:08",
+                                    "text": "It further diversifies our revenue with additional fee based income and because we keep the relationship, we have the opportunity to provide the members with additional products and services."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:19",
+                                    "text": "In 2024, we originated $2.1 billion of loans through LPB, which brought our total company loan originations to $23 billion."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:29",
+                                    "text": "Beyond LPB, we've continued to build and enhance products in our financial services segment."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:35",
+                                    "text": "In just a few weeks, we'll introduce a variety of new benefits across our one stop shop and a new fee based subscription option for SoFi plus."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:44",
+                                    "text": "Our premium membership tier SoFi plus has been incredibly popular but only available to members who enroll in direct deposit."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:52",
+                                    "text": "For the first time members can access our highest APY, a 1% match in recurring invest deposits, extra cash back on SoFi travel, interest rate discounts and more for a low monthly fee."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:06",
+                                    "text": "We will provide SoFi plus members with more than $1000 of value annually unlocked by paying a monthly subscription or doing a monthly direct deposit."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:15",
+                                    "text": "In Q4, our investments expanded access to alternative investments through partnerships with three new private market funds including the Templum Cosmos Fund which offers sole exposure to SpaceX; and through our new Robo advisor platform developed in partnership with Blackrock, having access to alternative investments is a top priority for many retail investors, and one way we're helping our members achieve their ambitions."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:40",
+                                    "text": "SoFi has 2.5 million invest products with 70% of the growth coming from existing SoFi members."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:47",
+                                    "text": "We continue to iterate on the value proposition which is driving two dimensions of growth, engagement and monetization, both of which we believe will double in the intermediate term."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:58",
+                                    "text": "In credit card, we continue to thoughtfully position our business for future growth."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:02",
+                                    "text": "We improved our underwriting and rolled out two new products tailored to our member's needs."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:07",
+                                    "text": "The everyday cash rewards and essential credit cards, helping more members earn rewards and build their credit."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:14",
+                                    "text": "Our financial services segment also operates as a marketplace where we connect members to third parties and collect referral fees."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:21",
+                                    "text": "For example, we make loan and banking referrals for borrowers."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:25",
+                                    "text": "We don't currently serve including small and medium sized businesses."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:29",
+                                    "text": "We also refer members to partner insurance carriers through our protect product, while still small in the context of SoFi these referral revenue streams that are high margin grew significantly in 2024."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:41",
+                                    "text": "That takes me to SoFi Money, our most successful financial services product which serves as an example of what these other businesses can become."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:50",
+                                    "text": "Since 2020, money has scaled significantly."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:54",
+                                    "text": "Products grew from 646,000 to 5.1 million products today and increased 51% just this year."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:03",
+                                    "text": "Money helped drive nearly a 9x increase in revenue per product for financial services overall."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:09",
+                                    "text": "Since acquiring our bank license in 2022, we've grown our deposits to $26 billion by iterating, learning and iterating to make our product, marketing and service better every day."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:22",
+                                    "text": "For example, we know that frictionless money movement is top of mind for our members."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:27",
+                                    "text": "So in 2024, we introduced Zelle and improved our self-service wire transfers."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:33",
+                                    "text": "We believe invest is the next business to follow the footsteps of money, and we plan to allocate greater resources in 2025 to scale this business."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:43",
+                                    "text": "Turning now to tech platform, another fee-based segment."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:47",
+                                    "text": "Our tech platform gives a broad range of clients from banks to fintechs to consumer brands, the ability to create, launch and run financial products."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:56",
+                                    "text": "In 2024, tech platform reached 168 million total accounts, increasing 15% year over year."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:04",
+                                    "text": "Entering 2025, we are seeing strong demand from new potential partners."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:10",
+                                    "text": "Let me give a few examples from the few months that demonstrate the diversity of our client base and the strength of our offering."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:16",
+                                    "text": "First, we recently were selected by the US Department of Treasury for Direct Express, a prepaid debit card program that approximately 3.4 million people use to access their federal benefits."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:29",
+                                    "text": "This is a testament to our tech platform's differentiated offering as well as our strength and reliability."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:35",
+                                    "text": "We're excited about the integration that will take place in 2025, and the financial impact that we will see in 2026."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:42",
+                                    "text": "Second, we just signed a large US based financial service provider that offers short-term consumer loans, card services, check cashing and other financial products."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:54",
+                                    "text": "They've built a large, loyal and highly active debit card portfolio over the past two decades and will now rely on our technology to power existing and new capabilities."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:05",
+                                    "text": "Once they fully transition to our platform in early 2026, they will be a TOP10 client on a revenue basis."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:12",
+                                    "text": "Third, we've signed a partnership with a leading hotel rewards brand for a co-branded debit card program launching in the first half of '25."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:21",
+                                    "text": "This is a new differentiated offering that will expand our footprint among consumer brands."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:26",
+                                    "text": "These deals represent more predictable revenue from larger established brands with notably higher average deal sizes."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:33",
+                                    "text": "We're excited about these wins and would note that the implementation and the integration cycles will be gradual and the revenue impacts will most likely be felt in 2026."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:43",
+                                    "text": "As you can see, 2024 was a tremendous year overall."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:47",
+                                    "text": "Our record revenue, profit, members, products and returns all demonstrate the success of our innovation and brand building and are a testament to the absolute grit of our team."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:59",
+                                    "text": "I have never been prouder of a year-long performance than I am of 2024."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:04",
+                                    "text": "Even with how great 2024 was, the future has never been brighter for SoFi than it is in 2025."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:11",
+                                    "text": "The operating environment is the strongest it has been since I joined with interest rates, strong employment, active capital markets, and we have a vibrant brand and the only digital one-stop shop offering in the US, resulting in a diversified business model that is well positioned to capture the opportunity ahead."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:30",
+                                    "text": "With that, let me turn the call over to Chris to provide more detail about the quarter and year, and to share our detailed guidance for '25."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:38",
+                                    "text": "Thank you, Anthony. 2024 was indeed our best year ever and we finished strong with an exceptional fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:45",
+                                    "text": "Adjusted net revenue for the quarter was a record at $739 million, up 24% year over year and 7% sequentially."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:54",
+                                    "text": "Adjusted EBITDA was also a record at $198 million with a 27% margin."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:00",
+                                    "text": "Excluding the non-recurring benefits related to deferred taxes, adjusted net income was $61 million and adjusted EPS was $0.05."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:10",
+                                    "text": "This was our fifth consecutive profitable quarter and first profitable year."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:15",
+                                    "text": "As noted our fourth-quarter GAAP results included non-recurring tax benefits of $271 million."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:23",
+                                    "text": "These were primarily related to the release of the majority of the valuation allowance against our deferred tax assets."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:30",
+                                    "text": "Each quarter, we assess the recoverability of our net deferred assets, most of which are related to net operating loss and tax credit carry forwards from prior years."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:40",
+                                    "text": "The timing of this release was due to our recent strong financial performance and forecast of continued profitability."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:47",
+                                    "text": "Moving forward, we expect a normalized effective tax rate of approximately 26% which can be impacted by future discrete tax items and mix of income."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:58",
+                                    "text": "Turning now to our segment performance starting with our non-lending segments which comprised a record 49% of total adjusted net revenue during the quarter, reflecting the continued diversification of our business."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:11",
+                                    "text": "Starting with financial services."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:13",
+                                    "text": "For the fourth quarter, net revenue was $257 million, up 84% year over year."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:19",
+                                    "text": "Contribution profit was $115 million, up 4.6x year over year."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:25",
+                                    "text": "Contribution margin improved significantly to 45%, up from 18% last year."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:32",
+                                    "text": "Net interest income for the segment was $160 million, up 47% year over year, which was primarily driven by growth in consumer deposits."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:42",
+                                    "text": "Importantly, noninterest income grew 3.2x to $96 million in the quarter, which equates to nearly $385 million in annualized revenue."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:53",
+                                    "text": "In Q4, our LTV business generated $63 million in fees driven by $1.1 billion of personal loans originated on behalf of third parties as well as referrals."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:04",
+                                    "text": "Additionally, LPB generated $4 million in servicing cash flow, which is recorded in our lending segment."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:11",
+                                    "text": "In total, our loan platform business added $67 million to our adjusted net revenue across these two segments."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:19",
+                                    "text": "We are off to a strong start in Q1 as well."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:21",
+                                    "text": "Our loan platform business recently agreed to initial terms with Blue Owl Capital Funds for up to $5 billion of personal loans over two years."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:30",
+                                    "text": "Once finalized, this arrangement will represent our largest LPB agreement to date."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:36",
+                                    "text": "In addition to our LPB revenue, we continued to see healthy growth in interchange, up 63% year over year driven by $14 billion in total annualized spend in the quarter across money and credit card."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:49",
+                                    "text": "Shifting to our tech platform."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:51",
+                                    "text": "For the fourth quarter, we delivered net revenue of $103 million, up 6% year over year."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:57",
+                                    "text": "Contribution profit was $32 million at a contribution margin of 31%."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:03",
+                                    "text": "Revenue growth was driven by continued monetization of existing clients, along with new deals signed in new client segments."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:11",
+                                    "text": "Our recent client wins have been more diverse, including major consumer and commercial brands as well as large enterprise in Latin America."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:19",
+                                    "text": "Turning to our Lending segment."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:22",
+                                    "text": "For the fourth quarter, adjusted net revenue was $423 million, up 22% from the same period last year."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:29",
+                                    "text": "Contribution profit was $246 million with a 58% adjusted margin."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:35",
+                                    "text": "These strong results were primarily driven by growth in net interest income, which increased 31% year over year to $345 million."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:45",
+                                    "text": "This included a 23% increase in average interest earning assets and a 68 basis point decrease in cost of funds, which was mostly offset by a 62 basis point decrease in average yields."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:21:58",
+                                    "text": "During the quarter, we achieved record loan originations of $7.2 billion, up 66% year over year."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:06",
+                                    "text": "Personal loan originations were a record at $5.3 billion, of which $1.1 billion was originated on behalf of third parties through LPB."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:16",
+                                    "text": "Collectively, personal loan originations were up 63% year over year."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:21",
+                                    "text": "Student and home loan lending both had their best quarter since 2021."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:25",
+                                    "text": "Student loan originations were $1.3 billion, up 71% from the same period last year."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:31",
+                                    "text": "Home loan originations were $577 million, an 87% year over year increase."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:39",
+                                    "text": "The fourth quarter was our best quarter of capital markets activity since going public."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:43",
+                                    "text": "Overall, we sold or transferred through LPB over $3.4 billion of personal loans, home loans and secured loans."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:51",
+                                    "text": "In terms of personal loans, we closed $950 million of sales in [whole] loan form and a blended execution of 105.5%."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:00",
+                                    "text": "We also closed a $525 million private ABS transaction that included significantly lower WACC collateral relative to our balance sheet, an execution of 102.3%."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:13",
+                                    "text": "All deals had similar structures to other recent personal loan sales with proceeds at or near par, and the majority of the premium consisting of contractual servicing fees that are capitalized."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:23:26",
+                                    "text": "These sales included a small loss share provision that is above our base assumption of losses and immaterial relative to the exposure we would have otherwise had if we held the loans."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:23:36",
+                                    "text": "In terms of home loan sales, we closed $507 million at a blended execution of 100.7%."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:23:45",
+                                    "text": "Additionally, we sold $90 million of late-stage delinquent personal loans."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:23:50",
+                                    "text": "By selling these loans, we're able to generate positive incremental value over time versus selling after they charge, both from our improved recovery capabilities and by maintaining servicing."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:02",
+                                    "text": "Finally, we sold $243 million of secured loans at a par execution, while also executing $199 million of new secured financing."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:12",
+                                    "text": "Net-net, inclusive of all new issuances, paydowns and loans sold in period, our secured loan balance decreased by $189 million sequentially."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:23",
+                                    "text": "Turning to credit performance."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:25",
+                                    "text": "The health of our consumer remains strong."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:27",
+                                    "text": "Our personal loan as have a weighted average income of $158,000 and a weighted average FICO score of 744, while our student loan borrowers have a weighted average income of $134,000 with a weighted average FICO score of 765."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:45",
+                                    "text": "Our credit trends continue to improve after seeing delinquencies peak in the first quarter of 2024."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:24:51",
+                                    "text": "For personal loans, the on-balance sheet 90-day delinquency rate was 55 basis points in the quarter, a slight decrease from 57 basis points in Q3."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:02",
+                                    "text": "The annualized charge-off rate declined to 3.37% versus 3.52% in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:10",
+                                    "text": "And we not sold any late-stage delinquencies, we estimate that including recoveries, we would have had an all-in annualized net charge-off rate for personal loans of approximately 4.9% versus 5.0% last quarter."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:24",
+                                    "text": "For student loans, the on-balance sheet 90-day student loan delinquency rate remained flat sequentially at 12 basis points, while our annualized charge-off rate decreased 7 basis points to 62 basis points from 69 basis points last quarter."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:38",
+                                    "text": "The data continues to support our 7% to 8% maximum life alone loss assumptions for personal loans, in line with our underwriting tolerance, although we continue to trend below these levels."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:51",
+                                    "text": "Our recent vintages originated from Q4 2022 to Q1 2024 have net cumulative losses of 3.8% with 45% unpaid principal balance remaining."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:04",
+                                    "text": "This is well below the 5.25% observed at the same point in time for the 2017 vintage, the last vintage that approached our 7% to 8% tolerance."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:15",
+                                    "text": "The gap between newer cohort curve and the 2017 cohort curve widened by 15 basis points, demonstrating continued improvement."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:24",
+                                    "text": "Additionally, looking at our Q1 2020 through Q3 2024 originations, 58% of principal has already been paid down with 6.5% in net cumulative losses."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:37",
+                                    "text": "Therefore, for life-of-loan losses on its entire cohort of loans to reach 8%, the charge-off rate on the remaining 42% of unpaid principal would need to exceed 10%."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:49",
+                                    "text": "This would be well above past levels, further underscoring our confidence in achieving loss rates below our 8% tolerance."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:57",
+                                    "text": "Turning to our fair value marks and key assumptions."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:00",
+                                    "text": "As a reminder, we mark our loans at fair value each quarter, which considers a number of factors, including, the weighted average coupon, the constant default rate, the conditional prepayment rate and the discount rate comprised of benchmark rates and spreads."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:16",
+                                    "text": "At the end of the fourth quarter, our personal loans were marked at 104.9%, down 80 basis points from the end of the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:24",
+                                    "text": "This change was a function of the discount rate increasing by 51 basis points to 5.29%, mostly due to the underlying benchmark rate increasing by 63 basis points, partially offset by 12 basis points from spreads tightening."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:40",
+                                    "text": "As we've previously noted, both of these changes are empirical based on the actual market data, not assumptions."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:48",
+                                    "text": "Additionally, any fair value impacts that result from interest rates increasing were offset nearly one for one by hedge gains."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:56",
+                                    "text": "Furthermore, we saw a 10 basis point decrease in the weighted average coupon."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:01",
+                                    "text": "Slightly offsetting those negative impacts, we had a slight decrease in our conditional prepayment rate from 26.1% to 26.0%, which has an immaterial impact on the overall change in the mark."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:14",
+                                    "text": "When a borrower prepays, we are still capturing the principal and the impact to the value of the asset is only based on the premium above par at a given point in time which is very small relative to the principal outstanding."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:28",
+                                    "text": "At the end of the fourth quarter, our student loans are marked at 104.1%, down 133 basis points from the end of the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:37",
+                                    "text": "This change was a function of the discount rate increasing by 41 basis points to 4.4%, driven by the underlying benchmark rate increasing by 76 basis points, partially offset by 35 basis points from spreads tightening."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:52",
+                                    "text": "Additionally, we saw a 28 basis point increase in the conditional prepayment rate from 10.7% to 11.0%."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:29:01",
+                                    "text": "There were no material changes to the weighted average coupon rate or the conditional prepayment rate."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:29:07",
+                                    "text": "Turning to our balance sheet, we remain very well capitalized."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:29:11",
+                                    "text": "In the fourth quarter, total assets grew by $1.9 billion, driven by approximately $910 million of loan growth, approximately $830 million of growth in other assets and approximately $80 million of growth in cash, cash equivalents and investment securities."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:29:28",
+                                    "text": "Total liabilities grew by $1.5 billion."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:31",
+                                    "text": "This was driven by member deposit growth of $2.6 billion quarter over quarter, while non-member deposits were reduced by $1.2 billion."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:40",
+                                    "text": "Total deposits reached nearly $26 billion in the quarter."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:45",
+                                    "text": "Over the past year, our strong organic deposit growth has further strengthened our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:50",
+                                    "text": "Currently, there is a 193 basis point difference between the interest we pay on deposits and the interest we pay on warehouse lines, which translates to approximately $500 million in annualized interest expense savings from growing our deposit base over the past year."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:30:07",
+                                    "text": "We continue to benefit from the mix shift towards deposit funding, along with our ability to sustain healthy deposit versus lending betas."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:13",
+                                    "text": "As a result, we reported an average net interest margin of 5.91% for the quarter, up 34 basis points sequentially."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:24",
+                                    "text": "This is a function of maintaining asset yields and reducing our overall cost of deposits."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:29",
+                                    "text": "This continues to be in line with our expectation of maintaining NIM above 5% for the foreseeable future."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:37",
+                                    "text": "In terms of our regulatory capital ratios, our total capital ratio of 16.2% at year-end remains comfortably above the regulatory minimum of 10.5%."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:48",
+                                    "text": "Tangible book value grew $465 million sequentially to $4.9 billion, including the nonrecurring benefits related to deferred taxes."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:58",
+                                    "text": "While these are nonrecurring benefits, it is value retained in the business."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:31:03",
+                                    "text": "Tangible book value per share at year-end is $4.47, up from $3.61 a year ago."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:31:11",
+                                    "text": "Looking forward to 2025, after a year of bolstering our capital base, reaching GAAP profitability as well as the scale required to drive continued profitability, we want to better tilt our incremental revenue growth toward investment."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:31:24",
+                                    "text": "We have significant untapped addressable markets in front of us, and we have proven that the more we invest, the more we produce durable growth and strong returns."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:31:33",
+                                    "text": "In 2025, we plan to manage towards an incremental EBITDA margin of around 30% as we reinvest in the business to drive that durable growth of 25% again in 2025 and, ultimately, strong returns well into the future."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:31:48",
+                                    "text": "Let me finish by providing our outlook for 2025, starting with the macro assumptions that underpin our financial guide."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:31:55",
+                                    "text": "In line with market expectations, our assumptions are as follows; an interest rate outlook consistent with the forward curve and just north of 1.5 rate cuts, GDP expansion of 1% to 2%, normalization of unemployment in the 5% range, and continuation of normalized credit spread across capital markets and stabilization of consumer credit."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:32:17",
+                                    "text": "Now for our specific guidance."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:32:20",
+                                    "text": "For the full-year 2025, we expect to add at least 2.8 million members, which represents at least 28% year-over-year growth."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:32:28",
+                                    "text": "We expect adjusted net revenue of $3.20 billion to $3.275 billion, which equates to year-over-year growth of approximately 23% to 26%."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:32:40",
+                                    "text": "We expect an adjusted EBITDA of $845 million to $865 million, which equates to an incremental EBITDA margin of approximately $0.30, in line with our investment philosophy that I just outlined."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:32:53",
+                                    "text": "We expect adjusted GAAP net income in the range of $285 million to $305 million, which equates to an incremental margin of 20% when excluding the 2024 net gain of $63 million related to the exchange of a portion of our 2026 convertible notes for equity."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:33:12",
+                                    "text": "We expect adjusted GAAP EPS in the range of $0.25 to $0.27 per share."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:33:18",
+                                    "text": "As I mentioned, this guidance assumes a tax rate of 26%, which we currently believe to be our effective tax rate in 2025."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:33:27",
+                                    "text": "We expect growth in tangible book value of $550 million to $575 million for the year, and to end the year with a total capital ratio above 15%."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:33:37",
+                                    "text": "For the first quarter of 2025, we expect to deliver adjusted net revenue of $725 million to $745 million, adjusted EBITDA of $175 million to $185 million, GAAP net income of $30 million to $40 million and GAAP EPS of $0.03."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:33:55",
+                                    "text": "It's important to note two items when comparing Q1 2025 to Q4 2024."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:34:01",
+                                    "text": "First, we expect to have a 26% effective tax rate versus an immaterial impact from taxes on pretax income prior to releasing our valuation allowance."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:34:11",
+                                    "text": "This translates to approximately $15 million of expected taxes in Q1."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:34:17",
+                                    "text": "Second, each year we have seasonal payroll taxes during the first 2.5 quarters of the year."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:34:22",
+                                    "text": "This translates to approximately $10 million of incremental operating expenses in each of the first two quarters."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:34:29",
+                                    "text": "Looking beyond 2025, we now expect to exceed our medium-term guidance of delivering 20% to 25% compounded annual revenue growth through 2026, and we remain confident in delivering 2026 EPS in the range of $0.55 to $0.80 per share."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:46",
+                                    "text": "Moreover, we are well positioned to deliver 20% to 25% annual EPS growth beyond 2026."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:54",
+                                    "text": "Overall, 2024 has been a remarkable year for SoFi."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:34:58",
+                                    "text": "We are proud of the strong results we delivered and remain confident in our ability to build on this momentum as we move into the year ahead."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:35:06",
+                                    "text": "With that, let's begin the Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:35:07",
+                                    "text": "(Operator Instructions) Kyle Peterson, Needham and Co."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kylepeterson",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:35:32",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:35:33",
+                                    "text": "Thanks guys."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:35:34",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:35:35",
+                                    "text": "Appreciate you taking the question."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:35:36",
+                                    "text": "Want to start on the funding side of the equation that really helps."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:35:42",
+                                    "text": "And then this quarter, you guys added quite a few deposits."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:35:46",
+                                    "text": "It looks like you've taken a little more action, the deposit side in terms of lowering AP wise compared to some of your competitors, but they're still, growing at a really nice clip here."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:35:58",
+                                    "text": "So just wanted to see if you could give any more color on how you guys have been able to drive back the costs a little more than, some peers, despite, perception that we might be in a higher for longer type of environment than it looks like even, three or four months ago."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:36:18",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:36:18",
+                                    "text": "I'm not sure I understand the question."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:36:20",
+                                    "text": "So clarify if I get it right."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:36:22",
+                                    "text": "I think the first part of your question was we've lowered interest rates on our APYs for SoFi Money, and what impact does that have and how do we think about our funding costs overall and maintaining them."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:36:35",
+                                    "text": "First, on the APY, we want to have a top-tier APY."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:36:38",
+                                    "text": "It's an important element of value proposition."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:36:40",
+                                    "text": "SoFi Money has been a phenomenal product."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:36:43",
+                                    "text": "It's the [gobal] standard of what we're going to do with each one of our businesses."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:36:47",
+                                    "text": "When we started, we had negative unit economics, then we got the variable profitability."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:36:52",
+                                    "text": "And then from there, we scaled the variable profitability above our contribution, our cost, the positive contribution margin."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:36:59",
+                                    "text": "And now it's really cranking, and we're acquiring a significant number of customers."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:37:04",
+                                    "text": "Obviously, the payback period is not instant, so we're funding that within the business and still driving right margin."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:37:10",
+                                    "text": "We are seeing really strong trends in growth with our APY changes that we've made, both in terms of members and deposits, and we think we can maintain really strong member growth even if our deposit growth slows as we think about managing our assets and liabilities on the balance sheet and our funding costs."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:37:26",
+                                    "text": "I'll let Chris add some additional color on the funding side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:37:29",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:37:30",
+                                    "text": "So what I would say is we're now currently at the point where we're close to our long term funding target of 85% to 90%."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:37:37",
+                                    "text": "That's been a rate that we've talked about consistently over the course of the last few years."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:37:42",
+                                    "text": "So while being eco, we'd like to grow deposits at a similar pace to our overall loans, which we expect to be in the single digit billions in 2025, which will be slightly less than what we did in 2024."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:37:56",
+                                    "text": "However, as Anthony just noted, if we're seeing exceptionally strong member demand, we can grow a bit faster and deploy that funding through incremental loans or other assets."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:38:06",
+                                    "text": "Additionally, we have other ways to obviously manage deposits on the balance sheet through pricing and other means."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:38:13",
+                                    "text": "Finally, the only other point I would note is that we're still expecting really strong member growth north of 28% and that's going to be a function of the continued momentum that we're seeing in money, but also an acceleration in credit card invest and other financial services products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:38:28",
+                                    "text": "And I would just make one other point about SoFi Money and its role strategically in our overall strategy."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:38:34",
+                                    "text": "It's the tip of the sword, so to speak, in the first product many of our members take and then they gain that trust liability with SoFi and then they take on other products."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:38:44",
+                                    "text": "So the lifetime value from a money member grows over time as they use more products and services, which is also a consideration when we think about that product."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:38:53",
+                                    "text": "The last thing I'd say is what we've seen is that the value prop of SoFi Money is much more than the APY."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:39:00",
+                                    "text": "Having Zelle was really critical."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:39:01",
+                                    "text": "People want a safe, secure way to be able to send money person to person."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:39:05",
+                                    "text": "We also provide person-to-person payments via just a phone number or e-mail in addition to bill pay, free overdraft, the two day early paycheck, and we'll add other features and functionalities to make that really valuable."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:39:18",
+                                    "text": "The reason for SoFi Plus in the subscription is to actually provide more than $1,000 of value annually through subscription of [$999] or through direct deposit."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:39:29",
+                                    "text": "And so that value prop will just continue to increase because we have lower cost, better margin that we can reinvest in a greater appeal."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:39:39",
+                                    "text": "Dan Dolev, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dandolev",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:39:46",
+                                    "text": "Hey guys."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:39:48",
+                                    "text": "Great results here."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:39:50",
+                                    "text": "And I was going to ask you a question about the lending platform, but we are getting a lot of questions this morning from investors regarding your medium term EPS guidance."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:39:59",
+                                    "text": "So maybe -- I just, it's really great to see you reiterate the guidance."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:40:04",
+                                    "text": "But now given that you're leaning into investments, can you give us some examples of like operating leverage items that you have -- that would you know, maybe increase the confidence on investor side that EPS target can be actually be, that would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:40:28",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:40:28",
+                                    "text": "So I'm going to take a step back and elevate out for a second to give people perspective."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:40:33",
+                                    "text": "We think the winning formula is to drive durable growth and strong returns, and we do that by driving innovation and brand building."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:40:40",
+                                    "text": "We couldn't be more confident in the long-term margins of the business."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:40:43",
+                                    "text": "What we said historically is that our EBITDA margin long term will be 30% and our net income margin long term will be 20%, and we believe we can drive to a very high ROE well above other financial institutions with those margins, and our high fee-based business as well as we think about the capital elements of the business."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:41:02",
+                                    "text": "In 2023, we had set guidance with a 30% incremental EBITDA margin."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:41:08",
+                                    "text": "We said our margins long term will be 30%."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:41:11",
+                                    "text": "So in that time period, we wanted to show evidence of that and manage the balance of growth and profitability by delivering a 30% incremental margin."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:41:19",
+                                    "text": "You do that over time, some topically, your margins recover"
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:41:23",
+                                    "text": "(inaudible)"
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:41:23",
+                                    "text": "In 2024, we took a very conservative stance at the same point last year relative to others based on interest rates, the economy, inflation, geopolitical, et cetera, and because we took that very conservative assessment, we drove margin expansion at the expense of revenue growth."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:41:40",
+                                    "text": "And we grew well more than 30% incremental EBITDA margins which is evidence that we can do that and maintain growth having just grown 25%, which is well above the revenue expectations that we established last year in January."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:41:53",
+                                    "text": "So we couldn't be more confident that our long-term margins are 30% for EBITDA and 20% for net income."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:42:00",
+                                    "text": "And in 2025, we're just tilting the balance back to where we were in '23, which is a 30% incremental EBITDA margin, because it allows us to ensure we're investing today to drive durable growth beyond today into the future in revenue, in products and in members."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:42:16",
+                                    "text": "The thing that's most important about our guidance, which we just provided, our revenue expectations are higher in '25 than the Street had and what we had previously had, and our revenue expectations for growth into '26 are now higher as well."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:42:28",
+                                    "text": "And that's possible because the resource we have to invest in the business and the open opportunity in front of us."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:42:34",
+                                    "text": "So we couldn't be more confident in long-term outlook for the company from a margin standpoint and want to make sure we're taking a long-term view to drive revenue growth for as long as we can and when it slows, then will drive the margin growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:42:50",
+                                    "text": "Terry Ma, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terryma",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:42:56",
+                                    "text": "Hey, thank you."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:42:57",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:42:58",
+                                    "text": "I just want to ask about the lending business overall."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:43:00",
+                                    "text": "Your originations in the fourth quarter are quite a bit ahead of our estimates."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:43:04",
+                                    "text": "So I'm just curious, how are you thinking about the lending business in 2025 with respect to originations and balance sheet growth."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:43:13",
+                                    "text": "And then also what what's kind of contemplated in your guide with respect to the loan platform business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:43:21",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:43:23",
+                                    "text": "In terms of the overall revenue growth for our lending business, what we expect for 2025 is that we're going to grow low double digits to teams as we continue to see strong borrower demand across both our personal and student loans, and we start to scale our home loans business in a more meaningful way."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:43:43",
+                                    "text": "We now have our back end fulfillment capabilities in place and we have a full suite of products that we're able to work with."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:43:51",
+                                    "text": "And then in terms of our medium term guide for the lending business, we're still on track to hit that mid-teens of compound -- mid-teens growth compounded 2023 to 2026."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:44:03",
+                                    "text": "As I mentioned before, as it relates to our balance sheet, we're expecting to grow the balance sheet modestly in terms of single digit billions."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:44:15",
+                                    "text": "But that doesn't mean that we won't be able to grow other parts of the business at a more rapid pace through all of our fee based income streams."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:44:24",
+                                    "text": "In terms of how we're thinking about the loan platform business going forward, we couldn't be more optimistic about it."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:44:32",
+                                    "text": "We believe the business is just getting started today."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:44:35",
+                                    "text": "We have that $2 billion agreement that we signed with fortress last quarter, and that relationship continues to expand and we also agreed to terms for a $5 billion two year deal with Blue Owl capital funds as well as having commitments for the rest of 2025 with other partners including top investment banks as well as private equity funds."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:44:57",
+                                    "text": "We're obviously one of the very few partners who have the marketing and operational capabilities to deliver assets at scale with the characteristics and return profile that investors are seeking."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:45:08",
+                                    "text": "So really good momentum and demand that we're seeing from loan buyers there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:45:20",
+                                    "text": "John Hecht, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnhecht",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:45:25",
+                                    "text": "Morning guys."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:45:25",
+                                    "text": "Thanks very much for taking my question."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:45:28",
+                                    "text": "I guess just a little bit of attack on from the last response, Chris, the loan platform business obviously really strong results, really good growth, but I also pretty supportive capital markets."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:45:43",
+                                    "text": "How do you guys think about that in a more volatile interest rate or a volatile kind of capital markets environment?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:45:52",
+                                    "text": "Thanks, John."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:45:54",
+                                    "text": "So I would say is we have good visibility into the appetite for our paper as well as loan buyer demand is remaining extremely strong."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:46:02",
+                                    "text": "As I just mentioned, we have commitments for the rest of 2025 from Fortress Blue Owl and some of the others that I mentioned."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:46:10",
+                                    "text": "More broadly speaking, though we've built a resilient diversified business with multiple avenues for borrower loan demand, including loans, holding loans on our balance sheet, selling loans either through whole loan format or through ABS structures and referring loans to third parties."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:46:27",
+                                    "text": "So we're really confident that we'll be able to efficiently monetize the demand that we're seeing from borrowers today."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:46:33",
+                                    "text": "Additionally, we have other ways that we can drive fee income growth."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:46:37",
+                                    "text": "You'll continue to see strong growth in interchange, which ended up increasing 63% this quarter."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:46:45",
+                                    "text": "Also the brokerage business as we continue to improve our monetization with invest, and then fees related to tech platform and fees from our new SoFi Plus offering that Anthony discussed during the prepared remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:46:57",
+                                    "text": "And one of the things that we broke out in the prepared remarks, in case (inaudible) is that, we now providing a perspective on our total fee-based revenue was across all of our businesses."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:47:08",
+                                    "text": "And for the year, it was $970 million, which was up 74%."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:47:14",
+                                    "text": "And again, that's driven by origination fees, loan platform business, referrals as well as interchange and brokerage."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:47:20",
+                                    "text": "And for those that may not be familiar with the accounting, the loan platform business is cash upfront as opposed to gain-on-sale accounting."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:47:28",
+                                    "text": "So it has an additional characteristic to it that's very favorable for us, especially on the credit and capital side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:47:39",
+                                    "text": "Mihir Bhatia, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mihirbhatia",
+                            "segments": [
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:47:46",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:47:47",
+                                    "text": "Thank you for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:48",
+                                    "text": "I was just wondering if you could provide, as we think about 2025 maybe provide a little bit more on your expectations at a segment level, both from a revenue but also a contribution margin standpoint, particularly curious about the financial services segment where I think Anthony said might be in the invest business, there's going to be some investment there."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:48:09",
+                                    "text": "So just trying to understand how those evolve next year?"
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:48:12",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:48:15",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:48:15",
+                                    "text": "So, overall, we're expecting 23% to 26% revenue growth this year, we now expect to exceed our medium term guidance that we laid out at the beginning of last year of 20% to 25% compounded annual growth."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:48:27",
+                                    "text": "So we're really optimistic about the opportunity that we have ahead of us."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:48:31",
+                                    "text": "In terms of the specific segment level guidance for financial services, we're expecting very strong growth in the range of 60% to 65% as we continue to grow products and overall monetization."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:48:43",
+                                    "text": "We're currently trending well ahead of our medium term 23% to 26% guide of 50% annually."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:48:50",
+                                    "text": "And now we expect closer to around 65% over that same period."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:48:56",
+                                    "text": "For lending, as I just mentioned, we're expecting to grow 2025 low double digits to teens, as we continue to see good demand both on the personal loans and student loan side and we start scaling home loans in terms of the medium term guide for lending, we're still on track for the mid-teens growth 2023 through 2026."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:49:16",
+                                    "text": "And then for tech platform, we expect to grow 2025 low double digits to teens and given that lead times and implementation cycles have been longer than expected."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:49:28",
+                                    "text": "We now expect to grow revenue at a mid-teens CAGR from 2023 to 2026."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:49:34",
+                                    "text": "In terms of margin -- the margin profile you can expect financial services, we're at about a 45% margin and $81 of annualized revenue per product."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:49:46",
+                                    "text": "We're still under monetized and invest."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:49:49",
+                                    "text": "So there's and we're starting to scale our loan platform business which is generating margins around 50% slightly north of that."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:49:58",
+                                    "text": "So you could expect to see continued margin expansion in that business."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:50:02",
+                                    "text": "Within lending, we've been consistently in the mid-50s to mid-60s range."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:50:07",
+                                    "text": "You could expect that trend to persist going forward."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:50:11",
+                                    "text": "And then from a tech platform perspective, we expect healthy margins in the 30% range in the medium term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:50:18",
+                                    "text": "And then just elaborating on the investments that we're going to make in the financial services."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:50:22",
+                                    "text": "We announced, obviously launching at the end of this month, SoFi Plus, that's going to expand the availability of this great value equation of more than $1,000 in annual value to more people, especially those that may have direct deposit capabilities because they're self-employed, but also other people that are younger and aren't actually in the workforce today."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:50:44",
+                                    "text": "It's a great value for the price point on a monthly basis, and you more than recoup your subscription fee for the year."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:50:50",
+                                    "text": "So that will have a significant amount of investment."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:50:52",
+                                    "text": "In addition to that, we really want to accelerate our growth in Invest."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:50:57",
+                                    "text": "We think it's the next business like money to follow the same path."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:51:00",
+                                    "text": "It's well on its way."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:51:03",
+                                    "text": "But it's still really early days."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:51:04",
+                                    "text": "We've seen great growth in all the key metrics there in terms of account openings, fundings, average deposits per account, average assets per account and our monetization is also improving there, so we'll continue to get those dual drivers of growth."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:51:19",
+                                    "text": "In addition to that, we've invested in small, medium business capabilities over -- in 2024."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:51:25",
+                                    "text": "We fully integrated the application process into our app, the SoFi app, and we're using partners to fulfill that demand for loans and that's grown quite nicely."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:51:35",
+                                    "text": "Similar approach to our insurance business, which we call Protect."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:51:39",
+                                    "text": "Home, auto and life, also a big contributor where we want to grow much faster than it saw a really good growth in '24."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:51:45",
+                                    "text": "Small growth relative to SoFi overall, but a big area for us."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:51:48",
+                                    "text": "And then last, our credit card business we'll be very methodical about our approach there."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:51:52",
+                                    "text": "We think we have the right formula."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:51:54",
+                                    "text": "But it is a business that you have to really manage methodically given the J-curve investment, and so we'll continue to be losing significant amounts of money in the tens of millions of dollar range."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:52:05",
+                                    "text": "So significant investment to make sure we have continuous S curves of growth beyond 2025."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:52:10",
+                                    "text": "And the former is really working on the call that 30% of our products are from existing members and 40% of our members take a second product within 30 days."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:52:20",
+                                    "text": "So we want that flywheel to keep flying."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:52:28",
+                                    "text": "Reggie Smith, JP Morgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "reggiesmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:52:33",
+                                    "text": "Hey, good morning."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:52:35",
+                                    "text": "Thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:52:36",
+                                    "text": "I wanted to dig into the loan platform business a little bit."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:52:39",
+                                    "text": "I think you guys said that those are primarily loans that did not meet SoFi standards, at least today."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:52:47",
+                                    "text": "Was curious if this could become a channel where you do sell loans that are higher quality to partners?"
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:52:54",
+                                    "text": "And then secondarily, do you charge origination fees on those platform loans?"
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:53:03",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:53:06",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:53:07",
+                                    "text": "Well, let me answer the first one, and I'll turn it over to Chris."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:53:10",
+                                    "text": "It should be clear to everyone that we are actually selling loans that are high quality, but we're also selling loans that are outside our credit box, and they are also high quality."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:53:19",
+                                    "text": "So there are two things that caused us to do the loan platform business."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:53:22",
+                                    "text": "One, someone wants a credit profile that's actually within our credit box, but it's at volumes that we wouldn't otherwise produce."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:53:30",
+                                    "text": "And so once we have them for them, we'll go out and originate that volume, leveraging our origination platform, our underwriting platform, marketing and servicing platform and get paid a fee for that."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:53:40",
+                                    "text": "So there's two things that drive it."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:53:42",
+                                    "text": "One, someone will want above what we would actually produce ourselves and look to sell, that's within our credit box."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:53:48",
+                                    "text": "And two, things are outside of credit box."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:53:51",
+                                    "text": "So it's both of those criteria."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:53:52",
+                                    "text": "And in our view, they're all high quality."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:53:54",
+                                    "text": "Some of them are more high quality, i.e., prime profile which is, what our profile is."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:54:01",
+                                    "text": "I'll turn to Chris on the fee side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:54:03",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:54:03",
+                                    "text": "In terms of how we think about structuring these deals, all the deals where we're doing originations on behalf of third parties consists of two components."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:54:13",
+                                    "text": "We have the flat fee per loan that we receive up front at time of transfer."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:54:18",
+                                    "text": "We not only get the flat fee from the -- those that we're originating on behalf of, but we also charge origination fees for a portion of the loans that we're originating."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:54:30",
+                                    "text": "And then we also get a modest servicing fee that gets capitalized at the time of transfer."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:54:35",
+                                    "text": "Both of those are recognized under non-interest income."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:54:44",
+                                    "text": "Andrew Jeffrey, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewjeffrey",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:54:50",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:54:50",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:54:51",
+                                    "text": "I appreciate you taking the question."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:54:53",
+                                    "text": "Anthony, great to see the mix shift in revenue and the rise in fees as a percent of the total."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:54:59",
+                                    "text": "Can you sort of looking longer term talk about perhaps where you'd like to see fees as a percent of the total, given your long term ROE aspirations and what the composition of that fee based business might look like, say, either in an intermediate term time frame or even a little longer time frame?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:55:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:55:23",
+                                    "text": "It's really hard to give you a specific number, given it's being driven by five different sources of revenue."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:55:31",
+                                    "text": "We would want it to be very significant."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:55:33",
+                                    "text": "We recognize that it's capital light, it's less credit risk obviously, and it's cash up front, so it's also a high ROE."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:55:42",
+                                    "text": "We want to grow it as large as we can."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:55:44",
+                                    "text": "One of the things that we contemplate is could we push all of our lending into the loan platform business over time."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:55:51",
+                                    "text": "And I'm not opposed to that at all."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:55:52",
+                                    "text": "The economics are very attractive."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:55:54",
+                                    "text": "The velocity is much higher, that capitals lower, you have a lighter balance sheet it would really support high ROE."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:56:01",
+                                    "text": "Listen, we're students of the industry, and we see -- what drives high multiples, whether it's revenue or earnings or book value, whatever they multiple would be, it's high ROE."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:56:10",
+                                    "text": "So we have, I think, a great mix of businesses that we've told you will have a high ROE."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:56:16",
+                                    "text": "The more we can drive fee revenue, the more visible that will be come to you."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:56:19",
+                                    "text": "So it was [$975 million] in the year."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:56:22",
+                                    "text": "I hope it continues to increase as a percent of the mix, which I think it will, based on our outlook."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:56:27",
+                                    "text": "So you'll continue to see it increase and the benefit that I just mentioned."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:56:36",
+                                    "text": "Jeff Adelson, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffadelson",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:56:42",
+                                    "text": "Hey Good morning, Anthony and Chris, you've talked a lot already about the opportunity in SoFi invest to follow in the footsteps of SoFi Money."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:56:51",
+                                    "text": "And it sounds like the SoFi Plus enhancements are a key part of that strategy."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:56:56",
+                                    "text": "But any other specifics into your plans to really ramp up that business, like, is it really just about allocating more marketing and generating more awareness or are there any other features there we should be expecting?"
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:57:07",
+                                    "text": "And maybe just talk a little bit about, sizing the monetization, like I think you're only doing on a quarterly basis about $6 million of brokerage revenues there."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:57:16",
+                                    "text": "And then just sort of related to that, does that include any potential plans for maybe a re-entry into crypto?"
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:57:22",
+                                    "text": "Just given the current administration's thinking around that?"
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:57:25",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:57:28",
+                                    "text": "So first, I would say the same thing about investors to the rest of our business, the biggest gate to our growth is awareness and becoming a household trusted brand name."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:57:38",
+                                    "text": "And so we're super focused on driving unaided brand awareness of the business overall and for each one of the products."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:57:44",
+                                    "text": "And SoFi Invest itself. 70% of SoFi Invest products -- growth in the quarter are coming from existing members."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:57:51",
+                                    "text": "So the biggest driver for SoFi Invest is investing in broader awareness to our existing members but also outside the platform."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:57:59",
+                                    "text": "And so it's a great value proposition."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:58:02",
+                                    "text": "We're differentiating them fast on selection, on content and convenience, and we'll keep iterating on those four variables, as well as products working better together."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:58:10",
+                                    "text": "But the biggest driver of growth, given we do have a really attractive value prop, is driving more awareness of the product to members and non-members."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:58:20",
+                                    "text": "We have over 10 million members now."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:58:21",
+                                    "text": "You can see how many products we have in Invest."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:58:24",
+                                    "text": "We haven't even penetrated our member base the way that I think we can in addition to going outside the walls."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:58:30",
+                                    "text": "But we will continue to add more and more selection."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:58:32",
+                                    "text": "This quarter, we added more alternative assets."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:58:35",
+                                    "text": "Alternative assets were originally launched at the beginning of '24."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:58:39",
+                                    "text": "It had a pretty big impact on the growth of both accounts, funded accounts and AUM."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:58:44",
+                                    "text": "Because like a grocery store, people come in for the milk and they see everything else that's there, and so it has an indirect benefit that's really paid dividends."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:58:51",
+                                    "text": "And so we'll continue to invest in that business, both directly as well as part of SoFi Plus."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:58:57",
+                                    "text": "And there's a lot of features and functional that we don't offer today that will continue to add value and differentiation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherlapointe",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:59:06",
+                                    "text": "And then on your point on your question, on crypto, listen when we architected SoFi invest one of our differentiators was we wanted to SoFi invest to be a one stop shop on its own."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:59:17",
+                                    "text": "So, we launched with no commission equities."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:59:20",
+                                    "text": "We pioneered fractional shares."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:59:22",
+                                    "text": "We created ETF at a $10 price point because we wanted our members to have a diverse portfolio."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:59:28",
+                                    "text": "They can invest in the dollar cost way and $10 was a great price point to do that in S&P 500 types of index and ETFs."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:59:36",
+                                    "text": "In addition to that, we have our Robo accounts."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:59:38",
+                                    "text": "We pioneered IPOs in a turnkey way."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:59:42",
+                                    "text": "We've added alternative assets when we launched, we really debated, do we need crypto?"
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:59:47",
+                                    "text": "Do we not need crypto?"
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:59:48",
+                                    "text": "We went out to our member base back in 2018 to the survey member base and they absolutely wanted crypto and we provided it in a safe and sound way in a responsible way."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:59:59",
+                                    "text": "As the regulation change changes we will be incred aggressive tied to crypto and being as many businesses that we can be across the entire platform."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "01:00:08",
+                                    "text": "Previously, we're just doing trading."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "01:00:11",
+                                    "text": "You can see us go well beyond that, depending on the regulation, including costing and clearing, trading platforms, asset backed lending and so many other areas."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "01:00:20",
+                                    "text": "So we hope the administration and the regulators come up with clarity on what the outlook will be, but we'll move as aggressively as anyone else once that is determined."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L472",
+                                    "time": "01:00:33",
+                                    "text": "At this time, I would like to turn the call back over to Anthony Noto for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anthonynoto",
+                            "segments": [
+                                {
+                                    "sync_id": "L473",
+                                    "time": "01:00:39",
+                                    "text": "Thank you, and thank you for everyone for joining the call today."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "01:00:42",
+                                    "text": "Over the past seven years, we faced challenge after challenge in the internal environment impacting our business, our members and our team."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "01:00:50",
+                                    "text": "In each time, through our innovation and (inaudible) we'll be able to run to daily and come out even stronger than before."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "01:00:57",
+                                    "text": "The result is a more diversified, resilient, battle-tested business and most importantly a gritty team that finds a way to win."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "01:01:06",
+                                    "text": "As I've said before, we love hard."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "01:01:09",
+                                    "text": "Hard is the path to durability."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "01:01:11",
+                                    "text": "Hard is the path to differentiation."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "01:01:13",
+                                    "text": "And hard is the path of being the absolute best."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "01:01:15",
+                                    "text": "We entered 2025, with the best business environment we've had in my time at SoFi."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "01:01:20",
+                                    "text": "But regardless of that outlook, rest assured, we are battle ready."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "01:01:24",
+                                    "text": "And while I'm confident our best days are yet to come, you should rest assured we will work harder and smarter than ever before to be the best in everything we do and to continue to build the SoFi way."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "01:01:35",
+                                    "text": "Thank you for your interest and support in our great company."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L485",
+                                    "time": "01:01:41",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "01:01:43",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

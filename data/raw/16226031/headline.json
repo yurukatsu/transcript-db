@@ -1,0 +1,59 @@
+{
+    "EventId": 16226031,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 SBI Life Insurance Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-19T16:51:22",
+    "Duration": {
+        "StartDateTime": "2025-01-17T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SBI Life Insurance Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBIL.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801101",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE87752C-626F-4199-85F6-6B471DA49D19"
+    },
+    "Transcript": {
+        "TranscriptId": "0596CC3E-E196-4A76-A222-7222CE1D1089",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

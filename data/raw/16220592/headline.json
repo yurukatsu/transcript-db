@@ -1,0 +1,71 @@
+{
+    "EventId": 16220592,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Interstate Bancsystem Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-06-06T14:40:05.127000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Interstate Bancsystem Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FIBK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005498228",
+        "Password": "47891",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9EF25CF-D2F7-4B4D-959F-1BE77FF02DD4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F94C3DBA-8005-4BBF-B157-82B3422ABCED"
+    },
+    "Transcript": {
+        "TranscriptId": "96CDC5CE-65D2-452D-A87E-7DDEEC2B714F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

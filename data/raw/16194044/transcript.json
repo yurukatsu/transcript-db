@@ -1,0 +1,1724 @@
+{
+    "event_id": "16194044",
+    "last_edited": "2025-01-10T08:37:21",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140910411839\nEvent Name: Q4 2024 Danske Bank A/S Pre-Close Call\nEvent Date: 2025-01-07T12:00:00 UTC\n\nC: Claus Jensen;Danske Bank A/S;Head of Investor Relations\nP: Jan Gjerland;ABG Sundal Collier;Analyst\nP: Namita Samtani;Barclays Capital;Analyst\nP: Sofie Peterzens;J.P. Morgan;Analyst\nP: Johannes Thormann;HSBC Continental Europe S.A.;Analyst\nP: Martin Birk;SEB Enskilda Equities;Analyst\nP: Riccardo Rovere;Mediobanca Securities;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "clausjensen": {
+                "id": "clausjensen",
+                "first_name": "Claus",
+                "last_name": "Jensen",
+                "company_name": "Danske Bank A/S",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "jangjerland": {
+                "id": "jangjerland",
+                "first_name": "Jan",
+                "last_name": "Gjerland",
+                "company_name": "ABG Sundal Collier",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "namitasamtani": {
+                "id": "namitasamtani",
+                "first_name": "Namita",
+                "last_name": "Samtani",
+                "company_name": "Barclays Capital",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sofiepeterzens": {
+                "id": "sofiepeterzens",
+                "first_name": "Sofie",
+                "last_name": "Peterzens",
+                "company_name": "J.P. Morgan",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johannesthormann": {
+                "id": "johannesthormann",
+                "first_name": "Johannes",
+                "last_name": "Thormann",
+                "company_name": "HSBC Continental Europe S.A.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "martinbirk": {
+                "id": "martinbirk",
+                "first_name": "Martin",
+                "last_name": "Birk",
+                "company_name": "SEB Enskilda Equities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "riccardorovere": {
+                "id": "riccardorovere",
+                "first_name": "Riccardo",
+                "last_name": "Rovere",
+                "company_name": "Mediobanca Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:04",
+                                    "text": "Good afternoon, and welcome to the Danske Bank Q4 2024 pre-close call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:10",
+                                    "text": "My name is Claus Ingar Jensen, and I'm Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:15",
+                                    "text": "With me, I have Nicolai Tvern\u00c3\u00b8 and Lewis West from our IR team and please note that this call is being recorded for compliance reasons, and the script used for this call will be published on the Investor Relations website after the call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:31",
+                                    "text": "(Operator instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:31",
+                                    "text": "In today's call, I will highlight relevant public data and macroeconomic trends in our markets before the start of the sign-in period of January 17, ahead of publication of our Q4 '24 report on February 7."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:02",
+                                    "text": "I will go through the P&L statement line by line and comment on capital at the end."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:09",
+                                    "text": "Afterwards, we will open up for a Q&A session."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:13",
+                                    "text": "And for the sake of good order, I would also like to highlight the following."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:17",
+                                    "text": "I will only answer questions related to already disclosed information as well as publicly available information unless otherwise noted."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:27",
+                                    "text": "Connected to this, I wish to highlight that developments in specific indices may not always have the same effect on our performance."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:37",
+                                    "text": "But before going through the income lines, I would like to start with a brief comment on the most recent macroeconomic developments based on our Nordic outlook from December."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:49",
+                                    "text": "During '24, we have seen inflation gradually approaching normalized levels across the Nordics and the shift towards economic growth across our markets."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:59",
+                                    "text": "We have seen stronger-than-expected growth in Norway and Denmark with stable unemployment rates and wage development."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:08",
+                                    "text": "Specifically in Denmark, the macroeconomic indicators look particularly healthy, though growth continues to be supported by the strong performance of the pharmaceutical industry."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:19",
+                                    "text": "Consumption has grown slowly driven by good consumption and we expect that this will pick up, supported by rising real wages and declining interest rates."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:30",
+                                    "text": "The restoration of consumer purchasing power is also helping the housing market recover somewhat albeit from a low level."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:39",
+                                    "text": "This is observed in the initial Q4 trends for the housing market by Danske Research based on data from our subsidiary home."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:49",
+                                    "text": "In general, the outlook is relatively positive, though, of course, a risk of downturn continues and uncertainty persists driven by the geopolitical environment."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:02",
+                                    "text": "Now let's have a look at net interest income."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:06",
+                                    "text": "Let me start off by highlighting the changes to the central bank policy rates that we have seen in the Nordic countries in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:16",
+                                    "text": "The central bank in Denmark cuts a policy rate by 25 basis points with effect from October 18, and then again with another 25 basis points with the effect from December 13, mirroring similar rate decisions by the ECB."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:32",
+                                    "text": "The Swedish central bank, Riksbanken, has lowered its policy rates with 50 basis points with effect from November 13, and then on December 19, with 25 basis points effective on January 8, this year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:48",
+                                    "text": "Following the rate cuts by the ECB and the Danish central bank, Danske Bank has lowered our retail customer rates."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:56",
+                                    "text": "Immediately after the October rate cut, we lowered our front book lending rates by 50 basis points, while we lowered our rates on saving accounts by 50 basis points with effect from December 1."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:12",
+                                    "text": "Notably, we have kept the rate on regular transaction accounts on 25 basis points in Denmark for up to DKK50,000 in deposits."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:24",
+                                    "text": "In Sweden, the transaction account has already been lowered to 0% in the beginning of September, while saving rates have broadly been lowered by 75 basis points."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:36",
+                                    "text": "Rates on business customer products have, in general, been lowered in tandem with central bank cuts with varying effective dates."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:45",
+                                    "text": "Regarding recent volume development, we refer to publicly available data."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:50",
+                                    "text": "In terms of lending, we know that overall, our credit demand remained generally muted for private borrowing as well as corporate lending in Denmark across -- according to the latest statistics."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:04",
+                                    "text": "Please note that Q4 has the same number of interest days as the third quarter."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:09",
+                                    "text": "The day effect is estimated to be around DKK70 million."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:15",
+                                    "text": "As always, please be mindful of currency fluctuations in the markets where we operate."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:21",
+                                    "text": "Pound sterling appreciated around 1% in the fourth quarter while SEK was approximately 1% lower and the NOK roughly flat against the DKK."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:34",
+                                    "text": "Looking at funding costs, we note that CIBOR, STIBOR, and NIBOR have decreased during the quarter with CIBOR lower by 54 basis points, STIBOR lower by 70 basis points, and NIBOR lower by around 5 basis points all based on quarterly averages."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:54",
+                                    "text": "In terms of wholesale funding, we issued around DKK15 billion in the fourth quarter, reaching a total of around DKK75 billion for the full year, completing our full-year funding plan of DKK70 billion to DKK85 billion of debt issuance across instruments."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:14",
+                                    "text": "In November, we issued EUR500 million benchmark being a 12 non-call 7 green tier 2 priced a three-month Euribor plus 158 basis points, which was well received by the market."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:28",
+                                    "text": "Additionally, we remind you of the EUR500 million 3 non-call 2 preferred senior, priced at three-month Euribor plus 45 basis points and $1 billion 6 non-call 5 nonpreferred senior priced at 114 basis points in euro equivalent, which we have done in late September but didn't settle until early October."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:52",
+                                    "text": "Please visit danskebank.com debt section for further details on terms and pricing for each issuance."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:00",
+                                    "text": "Finally, as stated in the Q3 conference call, we still believe that a full-year 2024 NII of around DKK36.5 billion is a fair estimate."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:13",
+                                    "text": "With respect to our NII sensitivity, we note that balance sheet effects continue to have impact."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:19",
+                                    "text": "Additionally, we reiterate our guidance of approximately plus, minus DKK500 million per 25 basis points change across all currencies on average, over the next 100 basis points within a 12-month period."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:34",
+                                    "text": "Please note that by far most of our sensitivity relates to DKK and euro in that order."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:42",
+                                    "text": "In respect to fee income, we will start by noting that development is, as always, subject to conditions in the financial markets, housing market activity, and general activity level among our customers."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:56",
+                                    "text": "Let's then look at investment business, which naturally are impacted by the development in asset under management as well as the investment activity among our customers."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:06",
+                                    "text": "Global equity markets, we have seen positive trends for the year, however, with some mixed development in Q4 between markets."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:14",
+                                    "text": "In the rates market, our fixed income funds, in particular, have had a strong performance at the end of Q3 compared to a three-year average."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:23",
+                                    "text": "Please also recall the seasonality around our performance fee booking in Q4."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:29",
+                                    "text": "For reference, we booked DKK0.3 billion in Q4 of '23."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:36",
+                                    "text": "Turning to activity-driven fees."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:40",
+                                    "text": "According to the latest consumer spending monitor from Danske Bank Research, we have seen an increase in spending in real terms of 3.1% in November, confirming the positive trends from October, albeit after a subdued period."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:58",
+                                    "text": "Consumer sentiment in Denmark, as measured by Statistics Denmark, however, remains in negative territory."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:05",
+                                    "text": "Please also remember that in the third quarter, activity-driven fee income was affected by a catch-up partnership payment."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:13",
+                                    "text": "Turning to fees from our lending activities."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:15",
+                                    "text": "We note that we have seen some positive signs in the Danish housing market even though overall activity remains subdued."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:23",
+                                    "text": "In November, we had refinancing auctions of adjustable-rate mortgages."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:29",
+                                    "text": "As a reference, income related to Q4 2023 refinancing actions amounted to approximately DKK80 million."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:37",
+                                    "text": "In addition, we can add that remortgaging activity has remained low in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:44",
+                                    "text": "And finally, with respect to capital markets activity."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:48",
+                                    "text": "In debt capital markets, we have seen a continuation of a strong performance throughout the year, including several landmark deals though at a somewhat slower pace."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:59",
+                                    "text": "Primary equity capital markets and M&A activity has likewise been positive relatively to low levels we witnessed in the first nine months of the year."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:11",
+                                    "text": "Now turning our focus to trading income."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:14",
+                                    "text": "Market conditions and customer activity has been somewhat subdued in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:19",
+                                    "text": "Overall, with regard to the fixed income markets, we have seen spreads widened significantly on callable mortgages and longer-end noncallable bonds due to weakness in euro sovereigns and SSAs."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:33",
+                                    "text": "The 3.5% coupon bond opened for issuance after the 4% coupon exceeded par value at the end of November."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:44",
+                                    "text": "Also, Danish government bonds have continued the performance versus Germany in Q4 as they have tightened 20 basis points further in the 10-year segment."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:53",
+                                    "text": "Currently, the 10-year spread is around minus 25 basis points and it is the first time since the sovereign debt crisis that occurred more than 10 years ago, we have seen negative spreads in that magnitude."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:10",
+                                    "text": "And then let me turn to Danica."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:12",
+                                    "text": "Please be our -- income from insurance business."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:16",
+                                    "text": "Please be aware that Danica's result are always subject to developments in the financial markets and in the health and accident business."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:25",
+                                    "text": "For Q4, we expect an effect from model updates in the health and accident business with an expected negative impact for the insurance result."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:35",
+                                    "text": "Thus, we expect the full-year result at the lower end of our soft guided range for normalized net income from insurance business of between DKK1.4 billion to DKK1.5 billion per year -- sorry, DKK1.4 billion to DKK1.6 billion per year."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:55",
+                                    "text": "And other income -- during the year other income has been affected by low value of assets available for resale in our leasing business."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:04",
+                                    "text": "With further reduction of electrical vertical prices, we expect asset values to decline further in the fourth quarter and thus have a negative effect on other income."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:16",
+                                    "text": "As previously communicated, the sale of the personal customers business in Norway to Nordea also included the management of 15 Danske Invest funds, which will have a positive effect in other income booked in Q4 of between DKK0.1 billion, DKK0.2 billion."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:36",
+                                    "text": "We have no specific comments on costs."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:42",
+                                    "text": "Regarding the quarterly development, we reiterate our outlook for full-year expenses around DKK25.8 billion."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:53",
+                                    "text": "And then turning to impairments and credit quality."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:57",
+                                    "text": "In the third quarter, we guided that we expect a full-year loan impairment charges to be around zero due to continued strong credit quality."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:06",
+                                    "text": "We have no specific comments in respect to the fourth quarter other than to note that the solid macroeconomic environment continues to support credit quality and no single name exposure related to renewables or other industries have led to a revision of our impairment guidance."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:25",
+                                    "text": "We have no comments in respect to tax."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:29",
+                                    "text": "And in respect to one-offs, there is no one-offs for Q4 other than the income related to the sale of Danske Invest funds to Nordea, as I highlighted under other income."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:42",
+                                    "text": "For year-over-year comparison, please observe that in the fourth quarter of 2023, we booked a one-off related tax line of DKK85 million."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:55",
+                                    "text": "On capital, we reiterate the comment made at the release of the interim report for the first nine months of 2024 that we expect the CET1 ratio to be around 30 basis points lower at the end of the year, all else being equal in connection with the divestment of our personal customers business in Norway."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:17",
+                                    "text": "To be clear, this includes the extraordinary dividend paid out on December 11, as well as the relief from lower risk exposure amount."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:27",
+                                    "text": "In terms of REA, you should be mindful around the standard procedure in Q4 of calibrating operational risk REA, which will likely lead to an impact from our higher level of profitability."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:14:44",
+                                    "text": "And for reference, the REA increase observed in Q4 2023 was DKK6 billion."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:50",
+                                    "text": "Concerning market risk REA, we note that it remains subject to market volatility."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:56",
+                                    "text": "Finally, please note that as communicated previously, we have front-loaded the expected Basel IV impact from January 2025 with DKK20 billion increase in REA in the second quarter."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:14",
+                                    "text": "This concludes our initial comments in this pre-close call."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:17",
+                                    "text": "Before we move on to the Q&A session, I would like to highlight that we enter our silent period on January 17, and we will shortly start the collect consensus estimates with a contribution deadline on Tuesday, January 14, i.e., next week."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:15:36",
+                                    "text": "Please note that we will publish our Q4 result on February 7, at 7:30 AM CET and that the conference call for investors and analysts will take place at 8:30 AM as usual."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:54",
+                                    "text": "(Event instructions)"
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:54",
+                                    "text": "I think there is a question from Jan Erik from ABG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:16:14",
+                                    "text": "Thank you for taking my question."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:16:15",
+                                    "text": "I have two, if I may."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:16:17",
+                                    "text": "The first one is on the asset management sale, which you did."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:21",
+                                    "text": "The investment fee level in Q4 will be impacted by the sale, but it -- when did the sale actually happen?"
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:28",
+                                    "text": "Was it as in connection with the translation as you did with the rest of the banks?"
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:33",
+                                    "text": "Or it will be limited effects for Q4 when it comes to assets under management?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:38",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:16:39",
+                                    "text": "It was."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:43",
+                                    "text": "It was a package, you can say."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:45",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:46",
+                                    "text": "So we should use that date for it."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:50",
+                                    "text": "When it turns to this payment and the fee income line when it comes to spending, et cetera."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:59",
+                                    "text": "I didn't catch the full the payment you paid or you got last year or something from a partnership."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:08",
+                                    "text": "How much was that number if you can give us that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:12",
+                                    "text": "That was a double digit."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:17:13",
+                                    "text": "I think it was around DKK50 million."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:15",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:20",
+                                    "text": "I think that was all for now."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:22",
+                                    "text": "Let's see if I've more."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:23",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:24",
+                                    "text": "Okay, next question, Namita."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:27",
+                                    "text": "Hi, Claus."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:30",
+                                    "text": "Just on the net interest income for 2024, like you're saying DKK36.5 billion."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:37",
+                                    "text": "Does that include stripping out the Norwegian business, which was sold to Nordea?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:44",
+                                    "text": "Yes, it does."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:47",
+                                    "text": "I think the income or the NII impact from the Norwegian business was around DKK0.6 billion per year."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:56",
+                                    "text": "So then you can do the math."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:58",
+                                    "text": "So this was essentially half a quarter that will impact NII in Q4, and that is included in the number I've gave you before."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:08",
+                                    "text": "Okay, cool."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:09",
+                                    "text": "And how much -- have you said how much of the costs come out of the cost base from the sale?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:17",
+                                    "text": "It's around DKK0.5 billion. which was the annual cost for PC Norway."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:24",
+                                    "text": "Okay, cool."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:26",
+                                    "text": "And just my final question."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:28",
+                                    "text": "Can you just explain again why there's a negative impact in the Danica Pension division?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:35",
+                                    "text": "Yeah, because we are doing a model update, the model that essentially dictates the amount of provisions we should take in respect to the Health and Accident business."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:48",
+                                    "text": "That calculation turns out to have a negative impact in Q4, and that's the reason why I made the statement that we expect a full-year result in the lower end of our guided range of between DKK1.4 billion to DKK1.6 billion."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:06",
+                                    "text": "Okay, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:09",
+                                    "text": "And then I think we have Sofie Peterzens on the line."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:14",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:15",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:15",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:17",
+                                    "text": "So just on the Nordea, so DKK600 million in terms of net interest income, how much did you say the fee line was and were costs around DKK0.5 billion per year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:34",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:34",
+                                    "text": "And I didn't say anything around fee."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:37",
+                                    "text": "But I think the fee income is probably below DKK100 million."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:44",
+                                    "text": "I think it's around DKK70 million you had in fee income."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:49",
+                                    "text": "And did I mishear it, but was the capital impact going to be 30 basis points lower in the fourth quarter given that you do the dividend?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:59",
+                                    "text": "Yes, that is correct."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:03",
+                                    "text": "All else equal, of course."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:06",
+                                    "text": "And in terms of your rate sensitivity, the DKK0.5 billion per 25 basis points, does that include the hedging you have in place?"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:18",
+                                    "text": "Or should we think about the hedging separately?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:21",
+                                    "text": "No, the hedge is always included in our NII sensitivity."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:26",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:28",
+                                    "text": "So I mean, considering we have had quite a lot of rate cuts, I guess your kind of guidance implies a very limited decline in net interest income now in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:43",
+                                    "text": "It also includes, I mean, if you adjust back the Nordea, then it implies even less."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:52",
+                                    "text": "How come the rate sensitivity so small in the fourth quarter, given that we have seen quite significant cuts in the rates and deposit rates haven't really been reduced that bunch?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:07",
+                                    "text": "No, I think the rate sensitivity, you can say the Norwegian impact is fairly limited."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:22",
+                                    "text": "And, of course, even if the number from Norway were a smaller double-digit amount, we would not adjust our rate sensitivity just because of that."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:33",
+                                    "text": "So the rate sensitivity should serve as an overall guidance for how our NII will be impacted under the assumption of certain behavioral trends among our customers and our own pricing policy assumptions."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:56",
+                                    "text": "And these are essentially unchanged from what we have seen in the third quarter, and that's why we continue to stick to the same NII sensitivity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:10",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:10",
+                                    "text": "I was more thinking, given that you say or -- is that -- is CIBOR was down 54 basis points on average quarter on quarter, STIBOR even more."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:20",
+                                    "text": "So I was just wondering like if you take the DKK500 million per 25, that would be DKK1 billion per year, that would imply kind of DKK250 million per quarter."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:33",
+                                    "text": "But given your guidance, it would imply that NII is not going to decline anywhere close to DKK250 million per quarter."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:42",
+                                    "text": "I was just wondering what the offset for this is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:46",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:47",
+                                    "text": "I mean, of course, in Q4, you will continue to see that the vintage effects from our deposit hedge will still have an impact."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:00",
+                                    "text": "And please also be aware that the majority of the rate sensitivity sits with our deposits."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:10",
+                                    "text": "And for the lending business, it is to a very large extent just the pass-through business where lower levels on CIBOR, STIBOR, NIBOR will be mirrored almost immediately."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:28",
+                                    "text": "So I think that's the way to think about it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sofiepeterzens",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:31",
+                                    "text": "Okay, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:35",
+                                    "text": "And then a question from Johannes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johannesthormann",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:23:42",
+                                    "text": "Yes, hi there."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:23:44",
+                                    "text": "Two questions from my side, please."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:23:45",
+                                    "text": "First of all, a follow-up on the insurance result."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:23:49",
+                                    "text": "Could this even imply a negative insurance result in the fourth quarter, if we go to the very low end of the range?"
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:58",
+                                    "text": "And how sustainable or one-off is this model effect?"
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:05",
+                                    "text": "That's my first question."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:06",
+                                    "text": "And the second question is what -- how much of a Swedish banking taxes and Danish and other resolution front cost will be in the Q4 results?"
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:18",
+                                    "text": "What total amount do you expect?"
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:20",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:21",
+                                    "text": "I wouldn't expect any season -- to take your last question first, Johannes, I wouldn't expect any seasonality on our payments of different bank taxes and resolution fund contributions that is spread out over the year, more or less."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:41",
+                                    "text": "And when it comes to your first question around the insurance result, I think you are aware how much year-to-date number was at the end of the third quarter."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:54",
+                                    "text": "And given what I have indicated here, I'm sure that we can both use the same calculator to get to where a potential Q4 could be on insurance income."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johannesthormann",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:07",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:07",
+                                    "text": "And I think Jan Erik is back with the question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:15",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:15",
+                                    "text": "I had two more, sorry."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:25:17",
+                                    "text": "The level of hedges, which Sofie pointed to, what is the number now, and for how many years do you have it on the duration?"
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:27",
+                                    "text": "And are you still buying it constantly, so are you still buying it on the way down, so to speak?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:33",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:33",
+                                    "text": "The deposit hedge is unchanged around DKK150 billion, of course, due to the fact that it is a bond portfolio that serves as a deposit hedge."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:43",
+                                    "text": "There can be some fluctuations around quarter ends in respect to redemptions and so on."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:50",
+                                    "text": "But it is our policy to keep it around DKK150 billion."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:55",
+                                    "text": "Previously, it has been placed entirely within the hold-to-maturity book, but we have now started to reinvest deposit hedges into the hold-to-available and sales portfolio, the one we back in the days call the available-for-sale book."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:12",
+                                    "text": "And that's why you saw in Q3 that the number on the hold-to-maturity book was DKK144 billion."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:20",
+                                    "text": "So that would probably continue to go down, but you can just add the difference from the available for sale and then you will end up at DKK150 billion."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:30",
+                                    "text": "So that is how we are going to do it going forward."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:35",
+                                    "text": "So the fact that you cannot find the DKK150 billion sitting in the hold-to-maturity book is not because we shrink the hedge, absolutely not."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:47",
+                                    "text": "But you should be aware that there is a different capital treatment."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:51",
+                                    "text": "The hold-to-maturity book or the hold to collect, there, the capital reservation takes place over the Pillar 2 add-on as part of the interest rate risk for the banking book."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:05",
+                                    "text": "In the available-for-sale book or the hold-to-collect and sale book, it goes via other comprehensive income, meaning that any value adjustments on that portfolio will go directly into the capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:23",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:23",
+                                    "text": "So it will not show in the -- yeah, it will show in the OCI actually, the change in the value."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:29",
+                                    "text": "It will gradually show in the OCI, when we are doing reinvestments from this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:39",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:39",
+                                    "text": "So not on a day-to-day basis, but on a reinvestment level side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:46",
+                                    "text": "Yeah, you can say the part of the hold-to-collect and sale book that is coming from the deposit hedge that will gradually increase."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:57",
+                                    "text": "And that's why any value adjustments will, of course, also mean more and more on the capital, although I have to say that we are still talking about very, very small numbers so far."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:10",
+                                    "text": "Just on the asset quality, you mentioned that you sort of guided to zero."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:15",
+                                    "text": "You had a net reversal now by nine months."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:19",
+                                    "text": "You have peers, a very small peer though, coming out with a earnings upgrade when it comes to asset quality."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:30",
+                                    "text": "Is it anything, should we read anything into the numbers rather than that zero is between 0.5 high and 0.5 low somewhere?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:41",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:42",
+                                    "text": "I think we made an adjustment to our net profit outlook to Q3."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:47",
+                                    "text": "And we have no further comments."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:53",
+                                    "text": "If we were to change it, that would not be my role to do that on a pre-close call, of course."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:00",
+                                    "text": "But not as I can -- I don't see any changes to the third quarter, right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:05",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:06",
+                                    "text": "Just final insurance on this Health and Accident portfolio."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:29:09",
+                                    "text": "Is that -- should we treat that separately from the other treatment?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:29:14",
+                                    "text": "Or is the lower end of DKK1.4 billion to DKK1.6 billion for the whole book, including the Health and Accident book?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:29:21",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:21",
+                                    "text": "The soft guidance we give is a normalized income from insurance between DKK1.4 billion and DKK1.6 billion."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:29",
+                                    "text": "And that was what I made a reference to."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:33",
+                                    "text": "And I think there was also a question before around why we are doing these provisions and why now?"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:43",
+                                    "text": "I think we have a regular model update, and the model update essentially dictates the provision level for our Health and Accident business."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:53",
+                                    "text": "And I think it's very clear to everyone who is participating in this call that the Health and Accident business has been and continues to be challenged due to the level of new cases and also the fact that the customers' recovery periods also tends to be longer."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:18",
+                                    "text": "And this is not something new as it has been for a while."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:22",
+                                    "text": "And now we have been doing this update in Q4 and it essentially turns out that we probably need to do more provisions on that front."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jangjerland",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:35",
+                                    "text": "Very clear."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:36",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:36",
+                                    "text": "That's all from my side."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:38",
+                                    "text": "Thank you for your answers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:38",
+                                    "text": "You're welcome."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:41",
+                                    "text": "And then Martin Birk is back."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:43",
+                                    "text": "Hello, Martin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinbirk",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:44",
+                                    "text": "Hey, Claus."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:48",
+                                    "text": "Just two questions from my side, small ones."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:51",
+                                    "text": "The first one being perhaps rather strange, but Novo Nordisk is down 25% over Q4."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:58",
+                                    "text": "What does that mean to your investment fees?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:31:01",
+                                    "text": "And then my second question is a couple of years ago, the Danish FSA, they specified that the guidance for the coming year was internal knowledge and should be disclosed to the market as soon as possible."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:31:16",
+                                    "text": "Will Danske Bank be sending out a 2025 guidance here in the coming weeks?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:31:23",
+                                    "text": "No, that is not our plan."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:26",
+                                    "text": "Any guidance, of course, needs to be approved by the Board and the process that leads up to that, the internal calculation processes and so on, does not allow us for any pre-release of the outlook for next year and please also be aware that we have a longer-term guidance, we have our financial targets for 2026, and they are unchanged."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:55",
+                                    "text": "And then you had a question around the Novo impact on investment fees."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:32:01",
+                                    "text": "I completely agree, Martin."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:32:03",
+                                    "text": "It looks quite dramatic with this share price decline we have seen in Novo."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:32:10",
+                                    "text": "It only has a small impact on investment, I have to say."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinbirk",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:32:18",
+                                    "text": "Okay, thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:32:22",
+                                    "text": "And then I think so far, the final question from -- comes from Riccardo from Mediobanca."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "riccardorovere",
+                            "segments": [
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:32:29",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:31",
+                                    "text": "Thanks, Claus, for taking my question."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:32",
+                                    "text": "Just a quick one."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:34",
+                                    "text": "And the post-model adjustments which were created during COVID, those has been -- since then remained fairly stable, DKK100 million more or less."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:45",
+                                    "text": "Could it be the case at some point, those will have to be -- final decisions will have to be taken on this extra amount that you charge since '19?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:57",
+                                    "text": "Or will they stay forever, given that uncertainty remains?"
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:33:05",
+                                    "text": "I mean, just any thoughts you may share with us on this."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:33:08",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:33:08",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:09",
+                                    "text": "I guess we are talking about the post-model adjustments or as part of the allowance account."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:16",
+                                    "text": "Is that what you are referring to?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "riccardorovere",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:18",
+                                    "text": "Yes, exactly."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:19",
+                                    "text": "Those that were kind of DKK4 billion in '19 and between DKK6.5 billion or whatever it is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:24",
+                                    "text": "Yeah, it was around DKK4 billion back in time, then came the pandemic then we increased that by approximately DKK2 billion."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:32",
+                                    "text": "Then we have made some reclassification of that when the fear of COVID slowly disappearing in the market."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:43",
+                                    "text": "We reclassified it into global tensions, and unfortunately, the level of global tensions seems to be pretty high."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:58",
+                                    "text": "But it is not a static book."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:34:01",
+                                    "text": "And we have also at Q3 released some of the post-model adjustments."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:34:11",
+                                    "text": "But I would not create any expectation that there will be any major changes in the way we look at the world and the way that we also look at our post-model adjustments over the next coming period, no."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "riccardorovere",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:34:28",
+                                    "text": "Thanks, Claus."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:34:29",
+                                    "text": "Thanks a lot."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "clausjensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:34:32",
+                                    "text": "Okay, I think that's it."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:34:34",
+                                    "text": "I don't see more questions here on my screen."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:38",
+                                    "text": "So, thank you so much, everybody, for participating and looking forward to talk to you again in connection with Q4."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:48",
+                                    "text": "In the meantime, silent period starts on 17."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:52",
+                                    "text": "So if you have any questions whatsoever, please don't hesitate to call me or my team."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:57",
+                                    "text": "Have a nice day."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:58",
+                                    "text": "Goodbye."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16221972,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Live Oak Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T14:43:26",
+    "Duration": {
+        "StartDateTime": "2025-01-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Live Oak Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LOB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005498228",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "911D3280-B12E-462F-801C-AD4FF5462E57"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "13137860-2D22-4CD6-984E-42B516709DD0"
+    },
+    "Transcript": {
+        "TranscriptId": "E00767A7-006E-4554-8ACF-CE206EE8D535",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

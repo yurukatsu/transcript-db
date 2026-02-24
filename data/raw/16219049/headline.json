@@ -1,0 +1,71 @@
+{
+    "EventId": 16219049,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Heritage Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T16:22:41.407000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Heritage Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HFWA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "817868",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C080C0CB-1D53-4DAB-AB7D-AA88B1D15BF3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FB16DA79-A672-46EC-A162-ACF6CBC0E3FE"
+    },
+    "Transcript": {
+        "TranscriptId": "F77E0B21-5440-4261-B994-02DB25404351",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16217503,
+    "EventType": "ConferencePresentations",
+    "Name": "Laurentian Bank of Canada at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-07T21:55:53.940000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T19:35:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T19:35:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Laurentian Bank of Canada",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LB.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T19:35:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T21:35:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AD5CE2E4-C9C5-4D3B-AA94-2889CED6982E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T21:35:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E5DBF499-6426-4B7C-A45C-EBFDDD98AE79"
+    },
+    "Transcript": {
+        "TranscriptId": "97036DC4-CA0C-4FE3-BCE9-0B91ED4098D4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

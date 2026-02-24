@@ -1,0 +1,60 @@
+{
+    "EventId": 16221119,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bread Financial Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-18T22:42:40.063000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bread Financial Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BFH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D2D1F0FD-6BA0-4ABA-BA56-2F98CEA52ACE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "517B45B8-FF4F-4EBA-8516-D9A2F5288BE0"
+    },
+    "Transcript": {
+        "TranscriptId": "3B90DE5B-B014-402D-9C7A-7C4CB5CD8861",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

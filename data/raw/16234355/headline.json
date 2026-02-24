@@ -1,0 +1,59 @@
+{
+    "EventId": 16234355,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Federal Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-12T09:15:48",
+    "Duration": {
+        "StartDateTime": "2025-01-28T03:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T03:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Federal Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FED.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T03:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T03:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91- 2262801270",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T05:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "903D32BD-C1AD-43CC-873D-A605336DA667"
+    },
+    "Transcript": {
+        "TranscriptId": "1333C699-1196-4848-B1A2-CF0CDA18BA27",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

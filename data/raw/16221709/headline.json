@@ -1,0 +1,71 @@
+{
+    "EventId": 16221709,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2025 Pathward Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T10:43:40",
+    "Duration": {
+        "StartDateTime": "2025-01-21T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pathward Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CASH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "228214",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA313E22-78FE-4751-B75B-A3759CAE1EE1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-22T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54CFE338-4DE3-4189-A406-87C30723179C"
+    },
+    "Transcript": {
+        "TranscriptId": "83088F50-8EA1-40C9-BC5B-D5E3EBA5D69C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

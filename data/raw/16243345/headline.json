@@ -1,0 +1,60 @@
+{
+    "EventId": 16243345,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Union Bank of India Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-04T09:45:25",
+    "Duration": {
+        "StartDateTime": "2025-01-28T06:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T06:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Union Bank of India Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UNBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T06:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T08:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F3C3852B-B332-43E4-A0A9-B4F49444E6E1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5798CE4-5C9E-4A3F-82EA-7DB9108235CE"
+    },
+    "Transcript": {
+        "TranscriptId": "E83DBC99-C3F1-496E-85FC-A4F87979112C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

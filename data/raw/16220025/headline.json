@@ -1,0 +1,48 @@
+{
+    "EventId": 16220025,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Full Year 2024 Bank Negara Indonesia (Persero) Tbk PT Earnings Call",
+    "CountryCode": "ID",
+    "LastUpdate": "2025-01-29T19:49:02",
+    "Duration": {
+        "StartDateTime": "2025-01-22T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T10:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank Negara Indonesia (Persero) Tbk PT",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BBNI.JK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T16:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4F9B85ED-7FB3-4A33-8A8E-4C331CCF7E13"
+    },
+    "Transcript": {
+        "TranscriptId": "BFF8D4C0-C9AC-4623-AB87-979010446A78",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

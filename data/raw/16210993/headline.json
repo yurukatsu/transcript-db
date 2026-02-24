@@ -1,0 +1,75 @@
+{
+    "EventId": 16210993,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Travelers Companies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T15:10:16",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "61A5BC9E-C4A3-4747-8D85-DAB1932056D2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Travelers Companies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRV.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8884406281",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "351DFB95-AE29-4346-8CA9-FA68FCB68093"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5708CC9-046B-4FAF-BC0D-3FB47961367B"
+    },
+    "Transcript": {
+        "TranscriptId": "A0F7C15D-9F63-4FDB-8230-D8283F2629B9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

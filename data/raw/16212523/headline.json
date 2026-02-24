@@ -1,0 +1,60 @@
+{
+    "EventId": 16212523,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Timberland Bancorp Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T21:37:33",
+    "Duration": {
+        "StartDateTime": "2025-01-28T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Timberland Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TSBK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67AE8AFA-D127-4A59-A1D5-1F41126041E6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0558E956-BC1D-4A81-8637-AE84A8C71764"
+    },
+    "Transcript": {
+        "TranscriptId": "49BD2A89-C30A-4923-B799-F70D5171A55E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

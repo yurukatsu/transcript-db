@@ -1,0 +1,678 @@
+{
+    "event_id": "16231482",
+    "last_edited": "2025-06-09T15:10:36",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137069949000\nEvent Name: Q2 2025 Provident Financial Holdings Inc Earnings Call\nEvent Date: 2025-01-28T17:00:00 UTC\n\nP: Operator;;\nC: Donavon Ternes;Provident Financial Holdings Inc;President, Chief Executive Officer\nP: Andrew Liesch;Piper Sandler & Co.;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "donavonternes": {
+                "id": "donavonternes",
+                "first_name": "Donavon",
+                "last_name": "Ternes",
+                "company_name": "Provident Financial Holdings Inc",
+                "position": "President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "andrewliesch": {
+                "id": "andrewliesch",
+                "first_name": "Andrew",
+                "last_name": "Liesch",
+                "company_name": "Piper Sandler & Co.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Hello and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "My name is Bella and I will be your conference operator today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:06",
+                                    "text": "At this time, I would like to welcome everyone to the Provident Financial Holdings second quarter of fiscal 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:37",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:37",
+                                    "text": "I would now like to turn the conference over to Donavon Ternes, President and Chief Executive Officer."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:44",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "donavonternes",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:45",
+                                    "text": "Thank you, Bella."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:48",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:49",
+                                    "text": "This is Donavon Ternes, President and CEO of Provident Financial Holdings."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:55",
+                                    "text": "And on the call with me is Tam Nguyen, our Senior Vice President and Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:02",
+                                    "text": "Before we begin, I have a brief administrative item to address."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:07",
+                                    "text": "Our presentation today discusses the company's business outlook and will include forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:14",
+                                    "text": "Those statements include descriptions of management's plans, objectives, our goals for future operations, products, our services forecast of financial or other performance measures and statements about the company's general outlook for economic and business conditions."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:33",
+                                    "text": "We also may may make forward-looking statements during the question-and-answer period."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:39",
+                                    "text": "Following management's presentation, these forward-looking statements are subject to a number of risks and uncertainties and actual results may differ materially from those discussed today."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:53",
+                                    "text": "Information on the risk factors that could cause actual results to differ from any forward-looking statement is available from the earnings release that was distributed earlier this morning from the annual report on Form 10-K for the year ended June 30, 2024 and from the Form 10-Qs and other SEC filings that are filed subsequent to the Form 10-K."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:20",
+                                    "text": "Forward-looking statements are effective only as of the date that they are made and the company assumes no obligation to update this information."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:30",
+                                    "text": "To begin with, thank you for participating in our call."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:34",
+                                    "text": "I hope that each of you has had an opportunity to review our earnings release distributed earlier this morning which describes our second quarter fiscal 2025 results."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:46",
+                                    "text": "As a Southern California Bank, I wanted to take a moment during our call this morning to thank the firefighters and first responders fighting the fires in Los Angeles."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:57",
+                                    "text": "Our thoughts are with those affected by the fires."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:00",
+                                    "text": "We are actively monitoring the situation and have identified $23.7 million or 2.2% of our loans held for investment portfolio located in zip codes within the fire evacuation and evacuation warning zones."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:21",
+                                    "text": "We are aware of two homes with a combined loan balance of $658,000 with minor damage."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:31",
+                                    "text": "We believe both homes are fully insured."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:35",
+                                    "text": "We will continue to monitor the fluid situation and we'll work with these borrowers during this challenging time."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:43",
+                                    "text": "In the most recent quarter, we originated $36.4 million of loans held for investment, an increase from $28.9 million in the prior sequential quarter."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:55",
+                                    "text": "During the most recent quarter, we also had $34.3 million of loan principal payments and payoffs, which is up slightly from $34 million in the September-2024 quarter."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:09",
+                                    "text": "Currently, it seems that real estate investors have reduced their activity as a result of higher mortgage and other interest rates, although we continue to see moderate activity in loans held for investment."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:24",
+                                    "text": "Additionally, we're seeing more consumer demand for single family adjustable rate, mortgage products as a result of higher fixed rate, mortgage interest rates."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:35",
+                                    "text": "We have loosened a few of our underwriting requirements within certain loan segments to encourage higher loan origination volume."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:44",
+                                    "text": "Additionally, our single family and multi-family loan pipelines are similar in comparison to last quarter."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:52",
+                                    "text": "Suggesting our loan originations in the March 2025 quarter will be similar to the December-2024 quarter and around the high end of the range of recent quarters, which has been between $19 million and $36 million."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:09",
+                                    "text": "For the three months ended December 31, 2024, loans held for investment increased by approximately $5 million when compared to the quarter ended September 30, 2024, with increases in the single-family and commercial business loans, partly offset by decreases in the multifamily commercial real estate and construction loans."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:35",
+                                    "text": "Current credit quality continues to hold up very well, and you will note that non-performing assets increased to just $2.5 billion December 31, 2024, which is up from $2.1 million on September 30, 2024."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:53",
+                                    "text": "Additionally, there were no early-stage delinquencies at December 31, 2024."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:00",
+                                    "text": "We continue to monitor commercial real estate loans, particularly loans secured by office buildings but are confident that based on our the underwriting characteristics of our borrowers and collateral that these loans will continue to perform well."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:18",
+                                    "text": "We have outlined these characteristics on slide 13 of our quarterly investor presentation which shows that our exposure to loans secured by various types of office buildings is approximately $40.4 million or 3.8% of loans held for investment."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:38",
+                                    "text": "You should also note that we have just six CRE loans for $3.2 billion maturing in calendar 2025."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:50",
+                                    "text": "We recorded a $586,000 provision for credit losses in the December-2024 quarter."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:58",
+                                    "text": "The provision for credit losses recorded in the second quarter was primarily attributable to a longer estimated life of the loan portfolio resulting from increased market interest rates and lower loan prepayment estimates a slightly higher balance of nonperforming and classified loans and a small increase in the outstanding balance of loans held for investment."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:25",
+                                    "text": "The allowance for credit losses to gross loans held for investment increased 5 basis points to 66 basis points at December 31, 2024, as compared to 61 basis points at September 30, 2024."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:43",
+                                    "text": "Our net interest margin increased to 2.91% for the quarter ended December 31, 2024, compared to 2.84% for the sequential quarter ended September 30, 2024."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:58",
+                                    "text": "The net result of a 3-basis point increase in the average yield on total interest earning assets and a 5-basis point decrease in the cost of total interest-bearing liabilities."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:13",
+                                    "text": "Notably, our average cost of deposits declined to 123 basis points down by 4 basis points for the quarter ended December 31, 2024, compared to no change in the prior sequential quarter."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:30",
+                                    "text": "In addition, our cost of borrowing decreased by 21 basis points in the December-2024 quarter compared to the September-2024 quarter."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:42",
+                                    "text": "The debt interest margin this quarter was negatively impacted by approximately 2 basis points as a result of higher net deferred loan costs associated with loan payoffs in the December-2024 quarter compared to the average net deferred loan cost amortization of the previous five quarters."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:06",
+                                    "text": "New loan production is being originated at higher mortgage interest rates than the weighted average of the existing loan portfolio."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:15",
+                                    "text": "But some of our adjustable-rate loans may be repricing at interest rates that are lower than their current interest rates."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:25",
+                                    "text": "For example, we have approximately $124.3 million of loans repricing in the March 2025 quarter to an interest rate currently forecast to be 5 basis points lower to a weighted average interest rate of 7.51% from 7.56%."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:52",
+                                    "text": "Conversely, we also have approximately $96.3 million of loans repricing in the June 2025 quarter to an interest rate currently forecast to be 57 basis points higher to a weighted average interest rate of 7.35% from 6.78%."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:10:18",
+                                    "text": "I would point out that there is tremendous opportunity to reprice maturing wholesale funding downward as a result of current market conditions where interest rates have moved lower across all terms excluding overnight borrowings."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:10:34",
+                                    "text": "We have approximately $85.5 million of federal home loan bank advances and brokered certificates of deposits maturing in the March 2025 quarter at a weighted average interest rate of 4.50%."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:10:53",
+                                    "text": "Given market conditions, we would expect to reprice these maturities to a lower weighted average cost of funds."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:11:01",
+                                    "text": "All of this suggests a continued expansion in the March 2025 quarter but at a slower pace than that experienced in the current quarter, we continue to look for operating efficiencies throughout the company to lower operating expenses."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:11:22",
+                                    "text": "Our FTE count at December 31, 2024, increased to 162, compared to 160 on the same date last year."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:11:35",
+                                    "text": "You will note that operating expenses were $7.8 million in the December 2025 quarter, an increase from the $7.5 million in the September-2024 quarter."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:11:50",
+                                    "text": "The increase over the expected run rate of $7.5 million was due to non-recurring or intermittent expenses, particularly the $100,000 of executive search agency costs and $167,000 of retirement plan benefit expenses that are not anticipated in future periods."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:12:15",
+                                    "text": "As a result for fiscal 2025 we continue to expect a run rate of approximately $7.5 million per quarter."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:12:27",
+                                    "text": "Our short-term strategy for balance sheet management is somewhat more growth oriented than last fiscal year."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:12:34",
+                                    "text": "We believe that disciplined growth of the loan portfolio is the best course of action at this time."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:12:40",
+                                    "text": "As we recognize that the Federal Open Market Committee has recalibrated the looser monetary policy and the inverted yield curve has begun to reverse back to an upwardly sloping yield curve."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:12:54",
+                                    "text": "We were partly successful in the execution of the strategy this quarter with loan origination volume at the high end of the quarterly range and loan prepayments similar to the prior sequential quarter, the composition of total interest earning assets improved with a higher percentage of loans receivable to total interest earning assets and a lower percentage of interest of investment securities to total interest earning assets."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:13:24",
+                                    "text": "Although the composition of total interest-bearing liabilities deteriorated with a decrease in the average balance of deposits and an increase in the average balance of borrowing."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:13:37",
+                                    "text": "We exceed well capitalized capital ratios by a significant margin allowing us to execute on our business plan and capital management goals without complications."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:13:50",
+                                    "text": "We believe that maintaining our cash dividend is very important."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:13:54",
+                                    "text": "We also recognize that prudent capital returns to shareholders through stock buyback programs is a responsible capital management tool and we repurchased approximately 64,000 shares of common stock in the December-2024 quarter."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:14:13",
+                                    "text": "For the fiscal year-to-date, we have distributed approximately $1.9 million of cash dividends to shareholders and repurchased approximately $2.4 million worth of common stock through our stock repurchase plan."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:14:30",
+                                    "text": "Accordingly, our capital management activities have resulted in a 154% distribution of fiscal 2025 net income."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:14:42",
+                                    "text": "Today, you should also note that the Board of Directors approved a new stock repurchase plan last week."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:14:51",
+                                    "text": "We encourage everyone to review our December 31 investor presentation posted on our website."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:14:58",
+                                    "text": "You will find that we included slides regarding financial metrics, asset quality and capital management, which we believe will give you additional insight on our solid financial foundation supporting the future growth of the company."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:15:13",
+                                    "text": "Bella, we will now entertain any questions that participants may have regarding our financial results."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:15:21",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:15:21",
+                                    "text": "Andrew Liesch, Piper Sandler."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewliesch",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:15:50",
+                                    "text": "Donavon, a question the loan growth commentary here."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:15:55",
+                                    "text": "It seems like production is going to be again towards the higher end."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:16:00",
+                                    "text": "I guess if you look out, I mean, is this going to be like this 50 to 60 basis points a quarter?"
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:16:07",
+                                    "text": "How do you think or when do you think growth can accelerate from this path?"
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:16:11",
+                                    "text": "What needs to happen for that to occur?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "donavonternes",
+                            "segments": [
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:16:15",
+                                    "text": "Well, ultimately, mortgage interest rates need to decline from current levels to see a large acceleration with respect to growth in the loan portfolio."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:16:28",
+                                    "text": "Although the flip side of that, if we do see lower mortgage interest rates, we would also expect more loan pre-payment with respect to refinance activity."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:16:44",
+                                    "text": "So I think this quarter it was approximately a 1.9% annual growth rate with respect to the loan portfolio, we would like to see that percentage grow as we look down the second half of our fiscal year and as we look toward our new fiscal year beginning July 1, certainly, we think there's more opportunity in calendar 2025 with respect to growth than what we've seen in the past."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:17:19",
+                                    "text": "And part of that is as well, a flattening and upward -- upwardly sloping yield curve where it makes more sense for us to be more aggressive with respect to what it is we are doing and populating loan growth than when the curve was inverted."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:17:41",
+                                    "text": "And it didn't make as much sense for us to be populating loan growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewliesch",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:17:46",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:17:47",
+                                    "text": "That makes sense."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:17:49",
+                                    "text": "And then on the margin now that the bringing up the yield curve, it seems like there's still quite a bit of opportunities on the, on the funding side and you have some fixed rate assets that might be adjusting higher or reaching their adjust period."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:18:06",
+                                    "text": "So that trend continue."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:18:07",
+                                    "text": "I mean, maybe we don't see 7 basis points of expansion, but should the margin be in an uptrend here from now on unless we see something different from the fed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "donavonternes",
+                            "segments": [
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:18:17",
+                                    "text": "Yes, I think we've reached that inflection point in the September quarter."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:18:22",
+                                    "text": "We expanded margin by 10 basis points."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:18:26",
+                                    "text": "In the December quarter, we expanded margin by 7 basis points, we would anticipate that margin will expand in future quarters as well."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:18:37",
+                                    "text": "The interesting component that is a little bit different today than it was in the September and the December quarters."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:18:47",
+                                    "text": "Those loans that we are expecting to reprice in the March quarter are being forecast to reprice downward by 5 basis points in the March or in the December and the September quarters, the loans that were repricing."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:19:04",
+                                    "text": "We actually re-pricing up from their current interest rate."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:19:10",
+                                    "text": "So, that's a flat or a little bit of a headwind with respect to margin."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:19:17",
+                                    "text": "But on the flip side of that, our interest-bearing liabilities, as we described,$ 85.5 million of wholesale funding should be repricing downward in the March quarter."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:19:33",
+                                    "text": "It's currently or those liabilities are currently priced at 4.5%."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:19:38",
+                                    "text": "And we think we can reprice those liabilities into the high threes or low fours."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:19:46",
+                                    "text": "So there's still a tail wind with respect to our funding costs as it relates to net interest margin."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:19:54",
+                                    "text": "But there's not as much of a tailwind as it relates to the loan portfolio and what is going on with repricing there."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:20:04",
+                                    "text": "Although again, as we've described the June quarter, we actually see and can forecast the loan portfolio adjusting upward, so perhaps it swings to a tailwind again the June quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewliesch",
+                            "segments": [
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:20:18",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:20:20",
+                                    "text": "Yeah, makes sense."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:20:21",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:20:22",
+                                    "text": "Thanks for taking the questions."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:20:23",
+                                    "text": "I'll step back."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:20:40",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:20:40",
+                                    "text": "I will now turn the call back over to Donavon Ternes for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "donavonternes",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:46",
+                                    "text": "I'd like to thank everybody for joining our call this quarter and I look forward to our call next quarter."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:56",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:21:00",
+                                    "text": "Ladies and gentlemen, that concludes today's call."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:21:03",
+                                    "text": "Thank you, all, for joining."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:21:04",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16232192,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Prudent Corporate Advisory Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T18:34:52.160000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T05:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T05:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Prudent Corporate Advisory Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PRUE.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T05:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T05:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801144",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36B797D6-FC84-4FAB-B3EE-2F66D8ABC42E"
+    },
+    "Transcript": {
+        "TranscriptId": "0C8140BB-000C-4AF6-9AB1-DC3FC3E52335",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

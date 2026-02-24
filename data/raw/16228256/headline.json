@@ -1,0 +1,48 @@
+{
+    "EventId": 16228256,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Jammu and Kashmir Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-22T12:32:28.550000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T11:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T11:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Jammu and Kashmir Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JKBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3B2573F-81A8-4A73-8870-E49212A5A8D3"
+    },
+    "Transcript": {
+        "TranscriptId": "5A18EFD0-146B-4737-8C94-CC0750ED5CD7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

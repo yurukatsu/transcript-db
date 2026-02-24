@@ -1,0 +1,75 @@
+{
+    "EventId": 16191033,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bank of New York Mellon Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-12-21T12:43:30.153000",
+    "Duration": {
+        "StartDateTime": "2025-01-15T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6F4B3C9E-F538-4960-9683-7E4501441593",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Bank of New York Mellon Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003905696",
+        "Password": "200200",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B67112A6-3335-49C3-941D-D8ED995DAFD5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-15T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E2E52A13-199A-4308-98A2-7156F457DA15"
+    },
+    "Transcript": {
+        "TranscriptId": "A2EB2A38-78CB-4B6D-BF28-93B7925D97B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

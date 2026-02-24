@@ -1,0 +1,75 @@
+{
+    "EventId": 16227797,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Annaly Capital Management Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-26T13:01:23.497000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2C9127F6-D68F-47AD-BC0D-CB15D55F59B8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Annaly Capital Management Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NLY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8447353317",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A7E833F1-E14F-4609-9C12-B7452568D264"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8B2AD79D-9485-4B9B-BA6B-EAC5973CC704"
+    },
+    "Transcript": {
+        "TranscriptId": "574D3F0C-ADD5-4A74-9F6F-C505FCF3758F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

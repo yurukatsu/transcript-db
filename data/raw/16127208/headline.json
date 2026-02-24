@@ -1,0 +1,60 @@
+{
+    "EventId": 16127208,
+    "EventType": "OtherCorporate",
+    "Name": "Full Year 2024 Partners Group Holding AG Assets Under Management Call",
+    "CountryCode": "CH",
+    "LastUpdate": "2025-01-14T21:29:39.640000",
+    "Duration": {
+        "StartDateTime": "2025-01-14T17:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-14T17:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Partners Group Holding AG",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PGHN.S"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T17:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-14T19:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4290317C-7283-47EA-B7CB-C4715975B38F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T19:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-14T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD7E7F5B-CE6F-428B-9150-A681DC850718"
+    },
+    "Transcript": {
+        "TranscriptId": "451B899C-AB4F-48CF-9FB6-96CC5339FC2C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,48 @@
+{
+    "EventId": 16241004,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Half Year 2025 Credit Corp Group Ltd Earnings Presentation (Pre-recorded)",
+    "CountryCode": "AU",
+    "LastUpdate": "2025-02-03T16:24:59.287000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-30T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Credit Corp Group Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CCP.AX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-28T12:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B11DE297-ACCE-4E53-8C3C-F72B8B83A8AA"
+    },
+    "Transcript": {
+        "TranscriptId": "341FAF3A-7679-40AE-B730-BA55473F264F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

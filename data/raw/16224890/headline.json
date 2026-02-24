@@ -1,0 +1,59 @@
+{
+    "EventId": 16224890,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 AU Small Finance Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-04-10T15:34:02.780000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AU Small Finance Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AUFI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801549",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A9BFBF71-6602-410D-95AC-CD9ABFEF67F1"
+    },
+    "Transcript": {
+        "TranscriptId": "31A1D65B-ED51-4F50-ACDE-A5EF9C8E7EAC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

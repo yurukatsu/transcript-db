@@ -1,0 +1,64 @@
+{
+    "EventId": 16219265,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Nasdaq Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T14:41:06",
+    "Duration": {
+        "StartDateTime": "2025-01-29T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C7C1E7E9-D8DF-41FA-9C1A-BE082FD95AC8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Nasdaq Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NDAQ.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A5855EE2-9A17-4AE0-9331-C0C26A025F77"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9D3C3F11-0963-4EE4-929F-2FBD4FD8A1FA"
+    },
+    "Transcript": {
+        "TranscriptId": "957DE512-8790-47AF-95A6-5468B77EE6EA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

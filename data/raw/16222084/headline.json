@@ -1,0 +1,60 @@
+{
+    "EventId": 16222084,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Navient Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T14:30:20",
+    "Duration": {
+        "StartDateTime": "2025-01-29T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Navient Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NAVI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "536F04F0-1D82-4487-8CAD-C7C4AD63C4C3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4CC972E4-16E8-4EFF-A155-75489DD16614"
+    },
+    "Transcript": {
+        "TranscriptId": "D4AFF04C-FF1F-479F-ADD4-ED492FFA349A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

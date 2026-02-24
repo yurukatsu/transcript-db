@@ -1,0 +1,60 @@
+{
+    "EventId": 16226694,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Five Star Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T19:34:54.267000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Five Star Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FSBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ACA532D3-1FBF-4C66-9235-EE9F1E64E97E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-04-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F6FBE754-1241-4455-A3E0-9DAB331145E3"
+    },
+    "Transcript": {
+        "TranscriptId": "AF9FCCB6-7BA9-4F17-879A-B98AD53FA7A6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

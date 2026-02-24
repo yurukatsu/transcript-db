@@ -1,0 +1,59 @@
+{
+    "EventId": 16241313,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Aavas Financiers Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-06-06T14:21:32.600000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Aavas Financiers Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AVAS.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1309",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2972DAFB-A4F0-475B-AE2E-6C43884F7205"
+    },
+    "Transcript": {
+        "TranscriptId": "27382C9F-1CE1-44A1-8007-653837A3FBC3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

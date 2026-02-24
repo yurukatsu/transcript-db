@@ -1,0 +1,59 @@
+{
+    "EventId": 16245398,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Suryoday Small Finance Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-18T00:49:58",
+    "Duration": {
+        "StartDateTime": "2025-01-24T05:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T05:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Suryoday Small Finance Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SURO.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T05:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T05:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801466",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0EBA8400-C61D-45A5-B54F-C720FE116588"
+    },
+    "Transcript": {
+        "TranscriptId": "73669CCA-49F9-4A9E-BC65-394B4041DA30",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

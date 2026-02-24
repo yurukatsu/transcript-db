@@ -1,0 +1,71 @@
+{
+    "EventId": 16225091,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Preferred Bank Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-28T22:27:39.910000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Preferred Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448263037",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "855679BC-DE09-4E17-AE00-C58A61365314"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36C940B6-CDC3-4549-B9B3-14FF1071DE72"
+    },
+    "Transcript": {
+        "TranscriptId": "CDC3FF32-8580-44F1-81F8-2A6E5C080859",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

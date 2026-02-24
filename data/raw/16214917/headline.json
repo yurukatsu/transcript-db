@@ -1,0 +1,60 @@
+{
+    "EventId": 16214917,
+    "EventType": "ConferencePresentations",
+    "Name": "National Bank of Canada at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-09T11:14:39.920000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T17:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T18:15:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "National Bank of Canada",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NA.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T17:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T19:40:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "84231CF1-E093-4388-8DCA-96F3B2F8D20A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T19:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AEC4E91D-56D1-4FB5-B0EA-921B45163CAD"
+    },
+    "Transcript": {
+        "TranscriptId": "332C111C-7C20-4CDB-8064-6E088848B6A6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

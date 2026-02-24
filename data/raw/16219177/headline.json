@@ -1,0 +1,71 @@
+{
+    "EventId": 16219177,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Trustmark Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-12-16T05:32:08.347000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Trustmark Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRMK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8773173051",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3459F995-C3EE-4FEB-90C0-927EF91F882B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E5B5A532-080A-4CDB-8890-5B189858B97F"
+    },
+    "Transcript": {
+        "TranscriptId": "EC5AD3EC-0ECA-48D6-98DB-BE1C5551D984",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

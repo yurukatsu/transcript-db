@@ -1,0 +1,60 @@
+{
+    "EventId": 16211699,
+    "EventType": "ConferencePresentations",
+    "Name": "Toronto-Dominion Bank at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-09T15:57:49.690000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T14:20:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T14:20:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Toronto-Dominion Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TD.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T14:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T16:20:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F3DB82D1-B599-4751-9051-6374777251FC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T16:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "536DD300-2D43-4B93-9870-12EBA939A15A"
+    },
+    "Transcript": {
+        "TranscriptId": "65B0F4A7-4506-48B2-9D34-C111DFC114AF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

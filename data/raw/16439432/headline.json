@@ -1,0 +1,60 @@
+{
+    "EventId": 16439432,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Amalgamated Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-25T12:36:48.310000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Amalgamated Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMAL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B40C4D01-77B8-4777-83C4-28CB8600EE5F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "906C6B44-20A3-4FCD-ABE2-BDF17DF527A9"
+    },
+    "Transcript": {
+        "TranscriptId": "57A0DF3E-5C9F-401B-AA71-D981CFE74CD2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16221141,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Northern Trust Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T22:44:50.670000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "08FAD6E4-3924-4782-9843-F03E9AF4DF69",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Northern Trust Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NTRS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "18A3A3FA-C6A6-40E4-B32F-06333941226C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BEAB506E-89A6-413D-BEAD-98842AEE85FA"
+    },
+    "Transcript": {
+        "TranscriptId": "12BF8260-6EEF-4F6E-A7A0-B08CD0B5312E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

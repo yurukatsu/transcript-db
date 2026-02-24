@@ -1,0 +1,60 @@
+{
+    "EventId": 16222278,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 CaixaBank SA Earnings Call",
+    "CountryCode": "ES",
+    "LastUpdate": "2025-01-31T13:59:22.277000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Caixabank SA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CABK.MC"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T12:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "94C3A263-E89E-4AD2-9067-AF4E8935FAA4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-30T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A0541C4-926C-4F87-9BF1-E9A2A517D6BC"
+    },
+    "Transcript": {
+        "TranscriptId": "2AA8A455-E5D8-476D-9056-AB70BC0B377B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

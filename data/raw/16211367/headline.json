@@ -1,0 +1,71 @@
+{
+    "EventId": 16211367,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Home BancShares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-06-20T17:25:05.460000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Home BancShares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOMB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "107042",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D1263549-4788-4779-B033-0C1A33AC1E31"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "12CEA421-B482-4C59-9AE3-0713B5307067"
+    },
+    "Transcript": {
+        "TranscriptId": "42924A1E-4ED3-4F59-9EBE-AD77EF6AA18B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

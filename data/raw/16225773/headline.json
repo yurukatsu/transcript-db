@@ -1,0 +1,60 @@
+{
+    "EventId": 16225773,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Customers Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T15:08:41",
+    "Duration": {
+        "StartDateTime": "2025-01-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Customers Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CUBI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B8D91567-1043-49E3-9735-243584D03E3F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DB2D7D64-DC42-4FFF-A25A-B9E7647B3495"
+    },
+    "Transcript": {
+        "TranscriptId": "BFF97725-37C1-4309-ACB6-E49D1F3A2FED",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

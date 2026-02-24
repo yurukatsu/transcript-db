@@ -1,0 +1,71 @@
+{
+    "EventId": 16242030,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Banco Bilbao Vizcaya Argentaria SA Earnings Call",
+    "CountryCode": "ES",
+    "LastUpdate": "2025-01-31T16:33:57.687000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T08:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T08:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banco Bilbao Vizcaya Argentaria SA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BBVA.MC"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T08:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+34-919 01 16 44",
+        "Password": "796173",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T10:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C1DAD7F-40A4-4451-B681-2F99AB204E3E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CAC97BEE-F35B-4515-9DCC-1E2A855FF951"
+    },
+    "Transcript": {
+        "TranscriptId": "908D3E49-5DA5-4F88-A2EE-2994A4A96D79",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

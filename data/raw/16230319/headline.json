@@ -1,0 +1,47 @@
+{
+    "EventId": 16230319,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 HDFC Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-22T13:45:19",
+    "Duration": {
+        "StartDateTime": "2025-01-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "HDFC Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HDBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801329",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "CF142386-72EC-4594-9B93-E608AE3DD381",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

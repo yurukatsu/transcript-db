@@ -1,0 +1,48 @@
+{
+    "EventId": 16213224,
+    "EventType": "ConferencePresentations",
+    "Name": "Royal Bank of Canada at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-19T07:13:19",
+    "Duration": {
+        "StartDateTime": "2025-01-07T13:40:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T14:15:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Royal Bank of Canada",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RY.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T15:40:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-04-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "043EA8FF-0F76-4DDF-B43F-E7EA2137592D"
+    },
+    "Transcript": {
+        "TranscriptId": "7DB07AAF-E34B-41F1-BB19-B7911525951B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

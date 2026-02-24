@@ -1,0 +1,71 @@
+{
+    "EventId": 16226987,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Hanmi Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T00:12:43.673000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hanmi Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HAFC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079039",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F9D9D07-7555-48B7-97D3-FA53454F82DC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F3239235-5FBD-48BD-9D3F-1CF7231409DD"
+    },
+    "Transcript": {
+        "TranscriptId": "DBF4525B-E718-463C-856D-FB2E27CDCE4F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

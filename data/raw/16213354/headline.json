@@ -1,0 +1,71 @@
+{
+    "EventId": 16213354,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Community Financial System Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T12:53:25.830000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Community Financial System Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CBU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336300464",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "29E92404-1E46-46BF-936D-88EFC26938CC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3E11FE06-9A36-4EB3-854D-5690C50CF34C"
+    },
+    "Transcript": {
+        "TranscriptId": "858E0C9E-2DD8-4B25-92BF-E5538663D20A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

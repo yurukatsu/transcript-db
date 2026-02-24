@@ -1,0 +1,60 @@
+{
+    "EventId": 16230499,
+    "EventType": "BrokerageAnalystCalls",
+    "Name": "Intrum AB Update on Recapitalisation Process Webinar Hosted by Nordea",
+    "CountryCode": "FI",
+    "LastUpdate": "2025-01-22T16:54:34.647000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T15:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nordea Bank Abp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NDAFI.HE"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "28DB0FB7-E673-4B3C-B22E-6182ABC7F9BA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A1911F95-A958-40A6-93FA-374F13AFFAAC"
+    },
+    "Transcript": {
+        "TranscriptId": "5924B357-E7E5-42BE-AB5A-71F399799CB0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

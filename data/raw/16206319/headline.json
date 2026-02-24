@@ -1,0 +1,75 @@
+{
+    "EventId": 16206319,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 State Street Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T16:58:40.957000",
+    "Duration": {
+        "StartDateTime": "2025-01-17T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E8546CBC-227A-41FF-9821-2DC61CAAC888",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "State Street Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007171738",
+        "Password": "30802",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0C18D3C3-99F8-41A5-AE20-60185D06D983"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4FBC24DA-ADCC-4F8D-ADB2-A84C5C54B7CD"
+    },
+    "Transcript": {
+        "TranscriptId": "99F1C663-7B3E-4DFD-A807-2FE90C14A474",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

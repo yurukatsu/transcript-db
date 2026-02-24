@@ -1,0 +1,59 @@
+{
+    "EventId": 16231082,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 DCB Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T07:47:44",
+    "Duration": {
+        "StartDateTime": "2025-01-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "DCB Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DCBA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8667462133",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DFC51405-6FB3-4057-8A34-981D438514F0"
+    },
+    "Transcript": {
+        "TranscriptId": "09B32DBF-C8EF-405C-ACFE-FAD6E43F5BBE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

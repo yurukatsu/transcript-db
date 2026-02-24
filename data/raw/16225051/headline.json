@@ -1,0 +1,71 @@
+{
+    "EventId": 16225051,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 TrustCo Bank Corp NY Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T15:56:02.067000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "TrustCo Bank Corp NY",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "645488",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E7986F6A-DBA7-47AE-A374-4E7F90AE8F55"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "247192F5-53F8-4233-8F7F-54376C465CC5"
+    },
+    "Transcript": {
+        "TranscriptId": "B49CA847-CBE5-4251-80EB-92BC35DDA1DA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

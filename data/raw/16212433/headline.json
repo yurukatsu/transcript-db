@@ -1,0 +1,71 @@
+{
+    "EventId": 16212433,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Flushing Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T19:00:53.077000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Flushing Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FFIC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8775095836",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47A42438-FCAD-49C7-B693-30A5230F5996"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D93B6F28-29C3-4747-A8F7-4FE182ABCADF"
+    },
+    "Transcript": {
+        "TranscriptId": "337E3934-044C-40A4-83F2-0C121DF2432B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

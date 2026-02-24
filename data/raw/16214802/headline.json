@@ -1,0 +1,75 @@
+{
+    "EventId": 16214802,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 East West Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T15:58:52",
+    "Duration": {
+        "StartDateTime": "2025-01-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0A9F969A-7ABF-4220-8AAA-04301FA7E5EF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "East West Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EWBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1- 8775066399",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EA3764C1-22CF-47B1-A58A-D650F62268BD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-04-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DB226466-C80E-4C31-9B7E-4830542EC866"
+    },
+    "Transcript": {
+        "TranscriptId": "8ED65F91-60CC-49F6-99BD-33055187BED7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

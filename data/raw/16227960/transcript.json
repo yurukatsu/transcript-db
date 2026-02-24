@@ -1,0 +1,1031 @@
+{
+    "event_id": "16227960",
+    "last_edited": "2025-01-21T11:12:27",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139326571448\nEvent Name: Q3 2025 5Paisa Capital Ltd Earnings Call\nEvent Date: 2025-01-20T09:00:00 UTC\n\nC: Gaurav Seth;5Paisa Capital Ltd;Chief Executive Officer, Managing Director\nC: Gourav Munjal;5Paisa Capital Ltd;Chief Financial Officer\nP: Unidentified Participant 1;;Moderator\nP: Nemin Doshi;Geojit Financial;Analyst\nP: Unidentified Participant 2;;\n  ",
+    "transcript": {
+        "speakers": {
+            "gauravseth": {
+                "id": "gauravseth",
+                "first_name": "Gaurav",
+                "last_name": "Seth",
+                "company_name": "5Paisa Capital Ltd",
+                "position": "Chief Executive Officer, Managing Director",
+                "identified": true,
+                "organizer": true
+            },
+            "gouravmunjal": {
+                "id": "gouravmunjal",
+                "first_name": "Gourav",
+                "last_name": "Munjal",
+                "company_name": "5Paisa Capital Ltd",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "unidentifiedparticipant1": {
+                "id": "unidentifiedparticipant1",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "Moderator",
+                "identified": false,
+                "organizer": false
+            },
+            "nemindoshi": {
+                "id": "nemindoshi",
+                "first_name": "Nemin",
+                "last_name": "Doshi",
+                "company_name": "Geojit Financial",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant2": {
+                "id": "unidentifiedparticipant2",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good afternoon, ladies and gentlemen."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "I'm Palsy, moderator for the conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:06",
+                                    "text": "Welcome to 5Paisa Capital Limited Q3 FY25 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:12",
+                                    "text": "We have with us today Mr. Gaurav Seth, MD and CEO; and Mr. Gaurav Munjal, Whole Time Director and CFO; and Mr. Ameya Agnihotri, Whole Time Director and CTO from 5Paisa Capital Limited."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:45",
+                                    "text": "(Event Instructions) Please note that this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:54",
+                                    "text": "I would now like to hand over the floor to Mr. Gaurav Seth."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:57",
+                                    "text": "Thank you and over to you, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:01",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:03",
+                                    "text": "Thank you, everyone."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:03",
+                                    "text": "Thanks for joining."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:05",
+                                    "text": "Good to have all of you with us and wishing you a very happy new year."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:10",
+                                    "text": "So I'll get straight to it and focus on our last quarter results."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:16",
+                                    "text": "So Q3 FY25 has been a challenging quarter for the entire stock broking industry."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:22",
+                                    "text": "On one side, regulated changes have impacted client participation, and exchange turnover, and business income."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:29",
+                                    "text": "While on the other hand, the index corrected by about 10% during the quarter and has affected new client participation."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:37",
+                                    "text": "Overall, the industry acquired INR99 lakh new customers in Q3 FY25 compared to INR1.31 crore in the previous quarter; so a significant drop of 24%."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:51",
+                                    "text": "Regulators continue to focus on protecting investor interests and enhancing transparency among investors."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:57",
+                                    "text": "One of the notable changes that SEBI has done as part of its norms is the true-to-label regulation aimed at improving transparency around charges for investors and others impacted our allied income."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:10",
+                                    "text": "Additionally, SEBI introduced segment reforms for the F&O market starting December 1, 2024 for the first month of the last quarter."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:19",
+                                    "text": "And these reforms include measures such as limiting the number of weekly expiry dates for auction contracts, increasing lot sizes, and acquiring higher margins on expiry dates."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:29",
+                                    "text": "These changes affected exchange on our volume, subsequently impacting our broken income as well."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:35",
+                                    "text": "While these changes may have a temporary effect, we believe they are ultimately empowering investors and support the long-term sustainable growth of the market and our business as well."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:44",
+                                    "text": "On the acquisition front last quarter, which was Q3 FY25, we acquired INR1.11 lakh that new customers bringing our total customer base to INR47.4 lakh."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:55",
+                                    "text": "Compared to last quarter, acquisition has slowed down and new customer acquisition reflects broader industry trends."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:01",
+                                    "text": "Our ADT or average daily turnover declined to INR3.03 trillion, 20% QoQ drop, primarily due to regulatory changes as explained before."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:10",
+                                    "text": "Our client funding book grew to INR265 crore which is an 8% quarter-on-quarter increase."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:16",
+                                    "text": "And Mutual Fund AUM reached INR1,386 crore which was a [73%] year-on-year growth."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:23",
+                                    "text": "Our financial performance: broken revenue dropped 8% quarter on quarter to INR43.9 crore primarily due to new regulations related to true-to-label norms; allied income decreased by 39% quarter on quarter to INR16 crore impacted by the true-to-label regulation; and our total revenues stood at about INR85.3 crore reflecting a 15% year-on-year decline."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:44",
+                                    "text": "On the expense front, our expenses have been in line with what we budgeted."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:49",
+                                    "text": "And other expenses decreased by 14% driven by reduced client acquisition costs and also ongoing cost-optimization efforts."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:58",
+                                    "text": "With this, Q3 FY25 profit after tax grew 8% year on year to INR16.2 crore with profit after tax margin of 19%."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:07",
+                                    "text": "For the nine months ended FY25, profit grew by 20% year on year."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:14",
+                                    "text": "Now on the products that we made significant progress."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:19",
+                                    "text": "And some of the things that we've done as part of in the last quarter and the month preceding that, we revamped our web platform, React JS, for enhanced performance, scalability, and cutting edge trading experience."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:34",
+                                    "text": "Complemented by an all-in-one dashboard for multi-asset management."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:38",
+                                    "text": "Our revamped Flutter-based mobile app is now 100% live for all users on Android as well as the iOS platform."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:44",
+                                    "text": "It delivers faster feature experiences, including FnO 360, for advanced derivative trading and an upgraded MTF journey as well which is for higher-ticket transactions."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:55",
+                                    "text": "New trading tools like VTT OCO Position Grouping and Integrated Option Chain Positions empower users with greater control and efficiency."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:02",
+                                    "text": "As well as Flutter-driven onboarding and streamline Online REKYC processes to ensure faster and secure activations, boosting user engagement, satisfaction, and retention."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:12",
+                                    "text": "Together, these innovations solidify position as a leader in seamless tech-driven trading solutions."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:18",
+                                    "text": "Additionally, we have made significant efforts in optimizing platforms for lower latencies, increased throughput, and reducing expenses."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:27",
+                                    "text": "And finally, I think in conclusion, I would say that we remain committed to announcing our product and deliver superior customer experience."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:36",
+                                    "text": "We're confident that these efforts will drive revenue and profitability and growth for us in the coming quarters."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:42",
+                                    "text": "So that's a bit from me. [Going back] to add something, I guess we can start the question."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:49",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:49",
+                                    "text": "So over to you."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:53",
+                                    "text": "Thank you, sir."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:55",
+                                    "text": "Ladies and gentlemen, we will now begin the question and answer session."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:22",
+                                    "text": "(Event Instructions) Nemin Doshi, Geojit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:30",
+                                    "text": "I have two questions from my side."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:41",
+                                    "text": "Firstly, with respect to the payback period of our [CAC], how do we see this being affected in light of the change of the regulatory changes?"
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:50",
+                                    "text": "And secondly, is there any change in strategy from a customer acquisition perspective?"
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:57",
+                                    "text": "Given we see a sharp decline in FnO volumes industry wide."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:05",
+                                    "text": "Okay, thanks."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:08",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:08",
+                                    "text": "I think on the -- on your first question, if I read it rightly or heard it correct, you're talking about the payback period for client acquisition, right?"
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:21",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:22",
+                                    "text": "So currently, I think with a ballpark of about six months -- we see that going to eight months with some of these new changes."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:30",
+                                    "text": "And I think with the caveat that obviously we -- these changes are still too early to [trigger] initial estimates, too early to determine."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:39",
+                                    "text": "And I think your second question was about, is there a change in our client acquisition strategy in light of the new norm?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:47",
+                                    "text": "Yes, right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:50",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:50",
+                                    "text": "So I -- principally speaking, we want to be more thoughtful about our client acquisition strategy."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:57",
+                                    "text": "And, and I don't think we are changing anything drastically as well as the kind of customers or clients that we want to acquire."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:05",
+                                    "text": "We want to acquire people or customers who can benefit from our products in the long term and also being good customers for us, right?"
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:13",
+                                    "text": "If you look at the lifetime value and also the cost of acquisition, so those those basic principles of acquisition still remain the same."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:20",
+                                    "text": "Obviously, we would in -- depending upon, you know, how these norms playout, determine which are fine-tune the cohort we want to go after, et cetera."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:34",
+                                    "text": "Got it, got it."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:35",
+                                    "text": "And sir, lastly, if you can just throw some light on the cross-sell that we, from a customer acquisition perspective, how -- is there a cross-sell opportunity?"
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:47",
+                                    "text": "And how are we able to cross-sell the mutual fund products or different products across our value chain of the customers?"
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:54",
+                                    "text": "So any sort of color on that would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:59",
+                                    "text": "Yeah, certainly -- I mean we have -- I think we appreciate and actually understand the importance of cross-sell."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:05",
+                                    "text": "Also whether we are cross-selling, let's say a broken customer, mutual funds, or a mutual fund customer broken solution."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:12",
+                                    "text": "I mean, journey can start either way."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:15",
+                                    "text": "But I want to kind of, again, caveat it by saying that, we think that there is ample opportunity in this market in the investing and trading space."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:25",
+                                    "text": "So we're looking at cross-sell between these investing and trading products only, which is our current sort of bouquet of offerings."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:32",
+                                    "text": "And that is something that we would continue to focus on and track religiously."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:39",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:40",
+                                    "text": "Thanks and all the best for the next quarters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:44",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:15",
+                                    "text": "Caller ID 02268497499, please go ahead with your question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant2",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:45",
+                                    "text": "Hi, my name is [Oden], I am working with"
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:47",
+                                    "text": "[Investor capital]."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:47",
+                                    "text": "I had one question on the pricing."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:51",
+                                    "text": "Are you envisaging any change in your pricing policy due to these regulations?"
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:56",
+                                    "text": "Or to mitigate the impact of this regulations?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gouravmunjal",
+                            "segments": [
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:00",
+                                    "text": "So right now, we are not changing anything."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:02",
+                                    "text": "We are closely monitoring that -- how the volumes will go up or down in the near future and we will review the competitor and industry action towards the same."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:13",
+                                    "text": "And after all this, accordingly, we'll take action."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:15",
+                                    "text": "But until now, we haven't changed any pricing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant2",
+                            "segments": [
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:20",
+                                    "text": "Okay, sure."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:21",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:01",
+                                    "text": "That's it for me, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:14",
+                                    "text": "(Event Instructions)"
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:14",
+                                    "text": "Nemin Doshi, Geojit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:19",
+                                    "text": "Yeah, hi, sir."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:19",
+                                    "text": "Thanks for the follow up again."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:22",
+                                    "text": "Sir, firstly, from an MTF perspective, we have seen our book growing fast over the last few quarters."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:32",
+                                    "text": "So how should we think about this book in near future?"
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:36",
+                                    "text": "Especially in light of the changes that there could be a rate fall or rate will fall in coming quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:48",
+                                    "text": "So it's -- I think we, I mean, as a general one don't want to speculate."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:54",
+                                    "text": "I mean, as a business, we adjust."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:58",
+                                    "text": "Whether it is pricing, or product, or strategy based on market conditions, right?"
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:02",
+                                    "text": "And that's something that we would look to do."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:06",
+                                    "text": "It's very hard for us to say at this point in time where the rates are headed."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:12",
+                                    "text": "If you're saying that why did the book grow to a certain amount?"
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:16",
+                                    "text": "I mean, we obviously -- and MTF would be a focus but I would not -- I don't think so."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:22",
+                                    "text": "We would be able to speculate or determine at this point in time what impact interest rates will have on our book in the future -- it's too early to say."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gouravmunjal",
+                            "segments": [
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:36",
+                                    "text": "The overall impact of this industry would not be that much because anyway, it is more driven by the market correction and you know, market improvements."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:45",
+                                    "text": "So any reduction in half percentage or the 1% will not impact these kind of customers."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:51",
+                                    "text": "Because anyway, they are paying in between in the range of 17% to 18%."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:55",
+                                    "text": "So it's more of -- towards it more -- will, I mean, impacted by the market improvement."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:04",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:05",
+                                    "text": "So we won't be delving in aggressive pricing strategy so as to attract and grow our [debt] book."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gouravmunjal",
+                            "segments": [
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:12",
+                                    "text": "We are clear, right?"
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:15",
+                                    "text": "We have, in the last quarter, reduced 2.045% per day, which comes around 16.42%."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:22",
+                                    "text": "We had already reduced by 2% to 3% in last quarter."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:26",
+                                    "text": "Until now, we are not thinking about to reduce it more because it makes sense for us to get a spread of 4% to 5% at least."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:35",
+                                    "text": "Especially when the market is open for 240 days out of 365."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:40",
+                                    "text": "And yet we know that there are players who is competitive in this space and they may are burning from their own pocket."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:47",
+                                    "text": "But until now, we are not in a position to reduce it further and it is at [16.4%] as of now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:56",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:57",
+                                    "text": "And lastly sir, how do you see this broking environment?"
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:02",
+                                    "text": "Especially for [PIPEs] are panning out over the near term, especially in light of this regulatory changes."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:09",
+                                    "text": "Do we see any further changes in cost structures?"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:14",
+                                    "text": "Or do we just have to wait and watch until the situation settles down?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:20",
+                                    "text": "So I think -- excellent question."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:23",
+                                    "text": "Again, this is a more regulatory-driven environment, right?"
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:27",
+                                    "text": "And I think we are being an industry, used to dealing with regulation and complying."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:34",
+                                    "text": "I think, as I said that, we think this is a net-positive for the industry, even if you look a couple of years back to the peak margin environment, right?"
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:44",
+                                    "text": "When that ruling came in about 2021, the market had a temporary effect."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:49",
+                                    "text": "And then the new base was set and then they will grow from there."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:52",
+                                    "text": "So hopefully, these changes also pan out -- that I would not like to speculate."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:15:56",
+                                    "text": "But I think, overall, it's good long-term for the customer and for the market."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:03",
+                                    "text": "How our business will pan out and what decisions we take, I mean, we would have levers."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:06",
+                                    "text": "Like obviously we would -- there are decisions that we would take."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:10",
+                                    "text": "And the decisions based on what the competition is doing and the market is doing right in terms of pricing levers, and so on and so forth -- and you know, product composition."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:18",
+                                    "text": "And those are things that we would evaluate, if need be, in the next, let's say couple of months or quarters."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:25",
+                                    "text": "That's how we're looking at it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:28",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:28",
+                                    "text": "Sir, that would be a fair assumption that we have levers to play out and maintain our profitability."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:34",
+                                    "text": "Well, I mean yes, we do have."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:16:40",
+                                    "text": "We can think about the cost optimization in many areas."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:16:44",
+                                    "text": "But again, we need to take a bet between the profitability and the growth."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:16:48",
+                                    "text": "We need to maintain a balance between our acquisition, our infrastructure and IT spend, product development, as well as to get a market share along with the profitability."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:00",
+                                    "text": "We need to deep dive and come back with a good strategy."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:05",
+                                    "text": "But yes, we do have levers overall."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nemindoshi",
+                            "segments": [
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:09",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:10",
+                                    "text": "Thanks a lot."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:10",
+                                    "text": "That's it from my side, thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:07",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:13",
+                                    "text": "(Event Instructions) So we don't have any questions."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:20",
+                                    "text": "Now, I hand over the floor to the management for closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gauravseth",
+                            "segments": [
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:18:26",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:18:26",
+                                    "text": "So thank you for joining us on the call today."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:18:29",
+                                    "text": "I hope we've been able to answer all your queries."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:18:31",
+                                    "text": "If you have any further query or need any assistance, please feel free to get in touch with us."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:18:36",
+                                    "text": "You can mail us at ir@5paisa.com. Thank you again."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant1",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:18:45",
+                                    "text": "Thank you, sir."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:18:46",
+                                    "text": "Ladies and gentlemen, this concludes your conference for today."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:50",
+                                    "text": "Thank you for your participation and for using Dur Sabah's conference call service."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:55",
+                                    "text": "You may disconnect your lines now."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:57",
+                                    "text": "Thank you and have a good day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

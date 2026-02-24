@@ -1,0 +1,47 @@
+{
+    "EventId": 16232523,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 ICICI Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-08-09T13:01:23.057000",
+    "Duration": {
+        "StartDateTime": "2025-01-25T11:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-25T11:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ICICI Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ICBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-25T11:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801154",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "30781D5C-BC78-496C-8E2E-C0334FFDD801",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

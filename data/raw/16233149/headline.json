@@ -1,0 +1,60 @@
+{
+    "EventId": 16233149,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 PennyMac Mortgage Investment Trust Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-31T02:06:00.030000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T23:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T23:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PennyMac Mortgage Investment Trust",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PMT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-31T01:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "38D42579-0CB4-45F9-AC0C-7C0AF753159B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-31T01:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE4E65D3-8A89-4B10-B9F6-E3D967AB1B22"
+    },
+    "Transcript": {
+        "TranscriptId": "DC2A8A89-086D-4562-A223-7CDAA6E16746",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

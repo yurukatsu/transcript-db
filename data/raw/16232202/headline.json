@@ -1,0 +1,71 @@
+{
+    "EventId": 16232202,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Bajaj Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-30T14:05:32.840000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bajaj Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BJFN.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801565",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "148D8E49-CFF4-4A7E-B61A-EC7B815EBDCB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C38B9D51-1C60-4EF4-8267-56E9225D1F56"
+    },
+    "Transcript": {
+        "TranscriptId": "71B61A80-EDD2-4AF6-95F2-43DC3A20C00E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

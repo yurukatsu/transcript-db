@@ -1,0 +1,64 @@
+{
+    "EventId": 16221530,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 W R Berkley Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-27T23:15:09",
+    "Duration": {
+        "StartDateTime": "2025-01-27T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0637DE33-5610-4AB6-99B6-D74FC0056963",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "W R Berkley Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WRB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0484EA0E-DBD7-4BAB-B2BD-66705162B29D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7CE4EB05-CCAF-4F5F-8419-05B078234083"
+    },
+    "Transcript": {
+        "TranscriptId": "E48279D9-D348-4455-94F1-964B86D2047F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16217943,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Columbia Banking System Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T06:15:50.780000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BBAF4A7A-7C6B-494C-A618-DD88A7DD15F9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Columbia Banking System Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COLB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C7F71F4-9A2B-4C97-BD71-B20A2B686B6F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "40AE76A1-B3C0-449B-8577-9C733F022E5A"
+    },
+    "Transcript": {
+        "TranscriptId": "D468E8C7-9AB9-4A15-B587-4DE440CFAC51",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

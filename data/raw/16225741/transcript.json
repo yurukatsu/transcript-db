@@ -1,0 +1,632 @@
+{
+    "event_id": "16225741",
+    "last_edited": "2025-01-17T17:28:14",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139256980519\nEvent Name: Q3 2025 Jio Financial Services Ltd Earnings Call\nEvent Date: 2025-01-17T14:00:00 UTC\n\nC: Jill Deviprasad;Jio Financial Services Ltd;Group Head of Investor Relations\nC: Hitesh Sethia;Jio Financial Services Ltd;Chief Executive Officer, Managing Director, Director\nC: Abhishek Pathak;Jio Financial Services Ltd;Chief Financial Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "jilldeviprasad1": {
+                "id": "jilldeviprasad1",
+                "first_name": "Jill",
+                "last_name": "Deviprasad",
+                "company_name": "Jio Financial Services Ltd",
+                "position": "Group Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "hiteshsethia": {
+                "id": "hiteshsethia",
+                "first_name": "Hitesh",
+                "last_name": "Sethia",
+                "company_name": "Jio Financial Services Ltd",
+                "position": "Chief Executive Officer, Managing Director, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "abhishekpathak": {
+                "id": "abhishekpathak",
+                "first_name": "Abhishek",
+                "last_name": "Pathak",
+                "company_name": "Jio Financial Services Ltd",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "jilldeviprasad1",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:29",
+                                    "text": "Good evening, everyone."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:31",
+                                    "text": "My name is Jill Deviprasad, and I'm the Head of Investor Relations for Jio Financial Services Limited."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:38",
+                                    "text": "On the declaration of the results for the third quarter ended December 31, 2024, for FY24, '25, it gives me immense pleasure to welcome the analysts, investors, and colleagues to this virtual meeting."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:50",
+                                    "text": "We have with us today are MD and CEO, Mr. Hitesh Sethia; and our Group Chief Financial Officer, Mr. Abhishek Pathak."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:04",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:04",
+                                    "text": "The earnings presentation is uploaded on our website, www.jfs.in and on the stock exchanges."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:13",
+                                    "text": "Before I hand over the call, I would like to read out the Safe Harbor statement."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:18",
+                                    "text": "This presentation contains forward-looking statements, which may be identified by the use of words like plans, expects, estimates, or other words of similar meaning."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:29",
+                                    "text": "All statements that address expectations or predictions about the future, including, but not limited to, statements of our strategy for growth, product development, market position are forward statements. based on rational and data."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:44",
+                                    "text": "The actual results may vary materially given market circumstances."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:49",
+                                    "text": "I will now hand over the call to Hitesh to discuss the business in detail."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "hiteshsethia",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:55",
+                                    "text": "Thank you, Jill, and good evening, everyone."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:57",
+                                    "text": "Very warm welcome to all those joining this earnings call."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:01",
+                                    "text": "At the outset, I would like to wish all of you and your near and dear ones a very healthy, happy and a prosperous New Year."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:07",
+                                    "text": "Today, we shall discuss our business performance for Q3 FY25 and nine months ended December 31, 2024, which reflects, in my view, strong operational execution."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:21",
+                                    "text": "Our vision at JFSL is to simplify financial services by establishing ourselves as a trusted digital-first financial companion for the people of India, catering to their diverse financial needs by leveraging next-gen technology."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:36",
+                                    "text": "Our adjacency to an expansive customer base provides valuable insights, which combined with advanced data analytics enables us to identify what customers want, when they want it and how they want it."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:50",
+                                    "text": "This integration of technology, customer intelligence, and analytics empowers us to deliver and solutions while minimizing risks and maintaining the highest standards of governance and regulatory adherence."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:05",
+                                    "text": "In this slide, you can see a snapshot of the key operating highlights for the third quarter of FY25."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:13",
+                                    "text": "I'm happy to share that with a diversified product suite, enhanced distribution, and a modular and scalable tech stack, we are firmly in an expansion mode."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:24",
+                                    "text": "Having put the building blocks of the business in place, our focus is now widely on operational execution with an unwavering determination to craft best-in-class digital journeys for our customers, whether it is to buy a digital gold, open a payment bank account, avail loan on mutual funds, purchase two-wheeler insurance, or onboard a small merchant for payment solutions, customers can complete their journey within a matter of minutes to a seamless and end-to-end digital process."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:56",
+                                    "text": "Simultaneously, we are also focusing on enhancing our distribution channels across the businesses."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:03",
+                                    "text": "Jio Finance Limited or JFL, which is our NBFC, now has nine offices across seven cities for last mile fullfilment."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:13",
+                                    "text": "Jio Payment Bank Limited has expanded its business corresponding network to around 7,300 DCs across the country and Jio Payment Solutions Limited has embedded its payment solution with JioBharat, which allows us to onboard small merchants at scale commensurate to growing demand for affordable feature phones across the country."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:38",
+                                    "text": "We have now entered into a marketing tie to leverage the MyJio for customer acquisition."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:45",
+                                    "text": "The result of these strategic initiatives are beginning to reflect in our business performance."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:50",
+                                    "text": "The assets under management of JFL stood at INR4,199 crores in Q3 FY25 compared to INR1,206 crores in the preceding quarter."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:06:05",
+                                    "text": "The payment bank saw a robust 25% quarter-on-quarter increase in its customer base to 1.89 million CASA customers and all the digital properties of JFSL saw a combined monthly active user base of 7.4 million customers."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:06:24",
+                                    "text": "We have also taken concrete steps towards securing and applying for licenses necessary for scaling up our businesses further in the near future."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:35",
+                                    "text": "A positive development in the last quarter was Jio Payment Solutions Limited receiving the online payment aggregator license, which will allow to offer payment gateway services to merchants for online commerce."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:49",
+                                    "text": "On the asset management JV with BlackRock, after obtaining in-principle approval for its sponsors, JFSL and BlackRock."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:57",
+                                    "text": "Jio BlackRock Asset Management Private Limited, submitted an application to SEBI seeking final approval."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:07:04",
+                                    "text": "And Jio Finance platform and Service Limited has also filed for a third-party application provider, or TPAP license with NBCI for the Jio Finance app."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:07:16",
+                                    "text": "Finally, a quick look at the financial performance."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:07:19",
+                                    "text": "The consolidated profit after tax for Q3 FY25 stand at INR295 crores."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:25",
+                                    "text": "Abhishek, our Group CFO, will talk you through the detailed financial performance of the company in the second half of this presentation."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:34",
+                                    "text": "Moving forward, the Jio Finance app is our unified digital storefront for retail customers and a seamless, secure, and convenient platform for engaging with our financial products and services."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:48",
+                                    "text": "During Q3 FY25, the combined average monthly active users across all the digital properties of JFSL, including the Jio Finance app and our embedded offerings within the MyJio app stood at 7.4 million users."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:08:05",
+                                    "text": "Across the core -- four core financial needs of a customer, which is borrow, transact, invest, and predict, the Jio Finance app features a diverse and growing bouquet of products and services with relevance across (technical difficulty) on the auspicious location of Dhanteras, SmartGold, a convenient way of buying digital gold through safe, hassle-free, and transparent process went live on the Jio Finance app."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:08:34",
+                                    "text": "Customers can now buy digital gold either in lumpsum or through a systematic investment plan."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:08:41",
+                                    "text": "The app also saw the launch of My Money, a personal finance manager that allows customers to track and analyze their investments and expense."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:51",
+                                    "text": "During the quarter, we accelerated our targeted marketing efforts by offering tailored products to relevant customers on the MyJio app, leveraging the right customer funnel that MyJio offers."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:09:05",
+                                    "text": "We also integrated exciting ones with UPI and bill payments on our platform, which our customers receive with much enthusiasm."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:09:16",
+                                    "text": "Turning to our lending and leasing vertical through which we cater to both retail and corporate segments, offering a diverse range of products."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:09:25",
+                                    "text": "JFL is focused on driving loan book growth through a combination of internal synergies and external partnerships, including with the larger Jio ecosystem."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:09:35",
+                                    "text": "For instance, JFL's home loan products are being distributed by the physical network of our group ecosystem as well as through collaborations with external property portals and real estate developers."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:49",
+                                    "text": "In the loan against shares and mutual fund segment, JFL has established channel partnerships with wealth management firms and banks to serve high net worth individuals to a seamless physical model."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:10:03",
+                                    "text": "JFL is committed to empowering customers with quick and flexible access to loans backed primarily by either property or shares and mutual funds, thereby addressing the evolving financial needs of our customers."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:10:21",
+                                    "text": "On the payment front, our two verticals, the payment bank and payment solution company have emerged as key layers for deep customer engagement, as well as strategic levers for creating distribution strength by leveraging the group ecosystem."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:10:38",
+                                    "text": "JPBL's business correspondent network grew to about 7,300 BCs nationwide with new BCs added during the quarter."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:10:48",
+                                    "text": "This expanded network enhances JPBL's reach, particularly in rural areas, by supporting customers through an assisted digital channel."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:10:59",
+                                    "text": "JPSL also saw significant technology enhancements during the quarter."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:11:04",
+                                    "text": "The business has upgraded to a new robust SaaS-based platform for payment services that will support a diversified distribution strategy."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:11:14",
+                                    "text": "Small merchants can now be onboarded onto our payment solutions platform within five minutes by leveraging AI."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:11:22",
+                                    "text": "A large part of our population still uses feature phones and the integration with JioBharat will ensure that they don't miss out on convenient payment solutions for their small businesses just because they don't own a smartphone."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:11:35",
+                                    "text": "For JPSL this will translate into a much wider merchant base."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:11:43",
+                                    "text": "Jio Insurance Broking Limited, or JIBL's product portfolio is now complete with a range of insurance plans available from 31 leading insurance companies, across all categories and through its three primary distribution channels, direct-to-customer embedded and ecosystem sales, and institutional sales."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:12:03",
+                                    "text": "During the quarter, JIBL expanded its offerings by launching non-term life insurance through direct-to-customer channel."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:12:12",
+                                    "text": "Additionally, the number of plants available across auto, two-wheeler, health and life insurance categories more than doubled quarter-on-quarter to a total of 54 plans."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:12:24",
+                                    "text": "JIBL has also codeveloped and launched a range of sachet insurance products, including solar panel insurance and cyber insurance to address specific customer needs under its embedded insurance channel."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:12:39",
+                                    "text": "In the institutional channel, JIBL added 39 new corporate clients during the quarter and continue to witness sales momentum through a comprehensive suite of products spanning group term life, group medical, group personal accident and commercial insurance."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:12:58",
+                                    "text": "On partnership with BlackRock for investment solutions, Jio BlackRock Asset Management private limited submitted its application for final regulatory approval in December of 2024."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:13:07",
+                                    "text": "Concurrently, we are also in advanced stages of building a senior leadership and core business needs and are working to meet the technology platform and infrastructure operation."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:13:17",
+                                    "text": "Jio BlackRock Asset management is building a platform that will enable us to simplify the investment landscape in India while ensuring operational excellence and efficiency."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:13:28",
+                                    "text": "On the wealth management front, Jio BlackRock Investment Advisors Private Limited was formed in September 2024."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:13:35",
+                                    "text": "Recruitment for the senior leadership of the wealth management company is currently underway."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:13:41",
+                                    "text": "In conclusion, Q3 FY25 has been the quarter of robust execution and progress across all our businesses."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:13:48",
+                                    "text": "Our strong brand and ecosystem, a modern taste free of legacy, data analytics capabilities, cost levers, and a strong focus on governance gives us the right proven."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:13:59",
+                                    "text": "Our aspiration is to become one of the leading companies in financial services, both in terms of meaningful market share as well as return ratios."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:14:06",
+                                    "text": "And the journey towards this has begun well."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:14:09",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:14:10",
+                                    "text": "And with that, I now invite Abhishek Pathak, our Group CFO, to provide a detailed overview of our financial performance for Q3 FY25."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:14:19",
+                                    "text": "Over to you, Abhishek."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhishekpathak",
+                            "segments": [
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:14:26",
+                                    "text": "Thank you, Hitesh."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:14:27",
+                                    "text": "Good evening, everyone."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:14:28",
+                                    "text": "Let me take this opportunity to wish you all a wonderful new year and seasons greeting from all of us at JFSL."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:14:36",
+                                    "text": "Q3 FY25 has been a quarter of robust operational execution with a significant increase in our NBFC loan book and the launch of new products through the Jio Finance app, our direct-to-customer digital distribution channel."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:14:53",
+                                    "text": "In this context, we are pleased to share the financial highlights for the third quarter and nine months ended December 31, 2024."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:15:03",
+                                    "text": "Our financial results for this period are prepared in compliance with MDS as prescribed by the Ministry of Corporate Affairs."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:15:14",
+                                    "text": "This slide highlights our group structure."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:15:16",
+                                    "text": "JFSL is a holding company, which operates its financial services businesses through its customer facing with subsidiaries, JVs, and associates."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:15:28",
+                                    "text": "With a prudent risk management framework and strong governance structures in place, these entities are supported by multilayered products and business deals."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:15:38",
+                                    "text": "During the quarter, Jio BlackRock Asset Management Private Limited was incorporated as a 50-50 JV following JFSL and BlackRock receiving in-principle approval in September 2024, who sponsored a mutual fund."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:55",
+                                    "text": "JFSL and BlackRock have made an initial investment of INR82.5 crores each in this entity."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:16:04",
+                                    "text": "Jio BlackRock Asset Management has filed for final approval with the regulator in December 2024."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:16:13",
+                                    "text": "In addition, JFSL and BlackRock also made an initial investment of INR3 crores each in Jio BlackRock Investment Advisors Private Limited, another 50-50 JV for wealth management incorporated in September 2024."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:16:33",
+                                    "text": "Moving on to the financial performance now."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:16:36",
+                                    "text": "JFSL's consolidated total income for the quarter was INR449 crores versus INR414 crore in Q3 FY24, and INR694 crores in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:16:52",
+                                    "text": "Sequentially, total income declined as total income in Q2 FY25 included a dividend of INR241 crores received on the shares of Reliance Industries Limited, helped by Reliance Industrial Investments and Holdings Limited or RIIH, which is an investment holding company and a wholly owned subsidiary of JFSL."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:17:16",
+                                    "text": "The consolidated total income for Q3 FY25 comprised the following: interest income of INR210 crores, which includes interest on our loan book and income from our treasury operations; net gain on fair value changes on money market and liquid mutual funds of INR191 crores; and fees and commission income of INR37 crores on account of fees received by the insurance broking and the payment services businesses."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:17:55",
+                                    "text": "With respect to our treasury operations, I would like to highlight that our prudent cash management helped us navigate a challenging market environment."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:18:03",
+                                    "text": "The company's total expenses, including provisions for Q3 FY25 was INR131 crores as compared to INR98 crores in Q3 FY24 and INR146 crores in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:18:21",
+                                    "text": "Provisions on account of ECL increased to INR12 crores in Q3 FY25 from INR4 crores in Q2 FY25, excluding provisions, total expenses declined on a quarterly basis."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:18:37",
+                                    "text": "This was on account of annual CSR expense incurred in Q2 FY25 and pre-incorporation expenses attributable to new businesses in subsidiaries and JVs."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:18:51",
+                                    "text": "Shares of associates and joint ventures stood at INR59 crores in Q3 FY25 versus INR66 crores in Q3 FY24 and INR225 crores in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:19:07",
+                                    "text": "It may be noted that in Q2 FY25, Reliance Services and Holdings Limited, or RSHL received dividend on its investment in [RIL] shares."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:19:19",
+                                    "text": "RSHL is accounted for and associated of JFSL."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:19:25",
+                                    "text": "Consolidated profit after tax in Q3 FY25 stood at INR295 crores versus INR294 crores in Q3 FY24 and INR689 crores in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:19:38",
+                                    "text": "On a year-on-year basis, increase in total income was offset by higher expenses, including provisions and lower share of associates and joint ventures."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:19:51",
+                                    "text": "Now moving on to our standalone financial performance."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:19:55",
+                                    "text": "Standalone total income in Q3 FY25 was INR148 crores versus INR134 crores in Q3 FY24 and INR383 crores in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:20:09",
+                                    "text": "It is to be noted that in Q2 FY25, JFSL received dividend income of INR235 crores from RIIHL."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:20:17",
+                                    "text": "With the expenses including provisions for Q3 FY25 on standalone basis was INR48 crores as compared to INR36 crores in Q3 FY24, and INR55 crores in Q2, FY25."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:20:33",
+                                    "text": "The sequential decline in expenses was mainly due to CISR expense incurred in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:20:41",
+                                    "text": "On a standalone basis, the profit after tax of the company for Q3 FY25 was INR75 crores versus INR71 crores in Q3 FY24 and INR305 crore in Q2 FY25."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:20:57",
+                                    "text": "In conclusion, I would like to reiterate that we will continue to focus on our cost levers and aim to maintain best-in-class cost-to-income ratio driving benefits for all our stakeholders."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:21:10",
+                                    "text": "Thank you for your continued support as we pursue a sustainable path to value creation within the guardrails of our four guiding entities."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:21:20",
+                                    "text": "With this, I would like to hand over the call to Jill."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:21:23",
+                                    "text": "Thank you so much for your time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jilldeviprasad1",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:21:28",
+                                    "text": "Thank you, Hitesh and Abhishek, and thank you, everyone, for joining this call."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:21:33",
+                                    "text": "As we conclude our earnings call, we invite you to explore the detailed earnings presentation available on our website and the stock exchanges."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:21:43",
+                                    "text": "Have a good one."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:22:42",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16217532,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bank Ozk Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-06T13:11:18.203000",
+    "Duration": {
+        "StartDateTime": "2025-01-17T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9692C0FC-F3F4-43EC-8F47-9759B1A00A7F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Bank Ozk",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OZK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E136163C-6AAE-495C-B686-738F04E0EEDE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "89DA6A26-E38D-44A0-9688-5264DA7D6EFE"
+    },
+    "Transcript": {
+        "TranscriptId": "DAB7D7ED-3C56-4CE9-99F3-90DA6B652312",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

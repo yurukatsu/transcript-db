@@ -1,0 +1,60 @@
+{
+    "EventId": 16244053,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Kfin Technologies Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T09:29:23",
+    "Duration": {
+        "StartDateTime": "2025-01-24T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-24T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kfin Technologies Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KFIN.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T10:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-01-24T12:59:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "58482C7C-8F7D-45BB-999C-6F57EF9DE69F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-25T10:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CD1A2168-E596-41C3-856D-9E626146CC1F"
+    },
+    "Transcript": {
+        "TranscriptId": "22C04E93-02CA-4992-9DE8-FCC7BCBBADFB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

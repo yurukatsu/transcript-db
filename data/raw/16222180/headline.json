@@ -1,0 +1,60 @@
+{
+    "EventId": 16222180,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Eagle Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T15:54:31",
+    "Duration": {
+        "StartDateTime": "2025-01-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Eagle Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EGBN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C879BB92-790B-4C20-A8EF-433261920F64"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-07T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5A3814A-81DB-464F-B683-29925F617653"
+    },
+    "Transcript": {
+        "TranscriptId": "7201BB25-84E8-4D49-ACF4-C0CD452BE2E7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

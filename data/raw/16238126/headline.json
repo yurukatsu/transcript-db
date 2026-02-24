@@ -1,0 +1,59 @@
+{
+    "EventId": 16238126,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Share India Securities Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T08:16:28",
+    "Duration": {
+        "StartDateTime": "2025-01-30T09:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T09:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Share India Securities Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SCAC.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T09:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T09:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1102",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4D338663-3CBC-4FE4-9D28-14A842C0FBE8"
+    },
+    "Transcript": {
+        "TranscriptId": "FDC75606-91D3-47C8-87FF-107595B77AA2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

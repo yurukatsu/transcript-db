@@ -1,0 +1,64 @@
+{
+    "EventId": 16223654,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 SLM Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T23:58:53",
+    "Duration": {
+        "StartDateTime": "2025-01-23T22:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T22:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4859E6FA-CB0E-4BEC-BCAF-FB9632FEE3EF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SLM Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SLM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T00:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8B863581-BD32-4EC7-94AD-EC0BA1CD0B50"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T00:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F5732B8-6880-4924-8997-4D30AC669D62"
+    },
+    "Transcript": {
+        "TranscriptId": "1B45FEB0-880E-4848-8E20-4F9E1558DA1E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

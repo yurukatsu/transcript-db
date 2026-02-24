@@ -1,0 +1,71 @@
+{
+    "EventId": 16217947,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Banner Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T18:53:27.487000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banner Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BANR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "347551",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "196ED341-F271-4D70-9B73-80BE1DFE2293"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B9DBCB6E-3FC8-4B35-A6C8-7DCB861068F0"
+    },
+    "Transcript": {
+        "TranscriptId": "F13DBACA-8975-4CBB-BECC-A8B2220055C1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

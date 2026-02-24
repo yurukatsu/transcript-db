@@ -1,0 +1,2059 @@
+{
+    "event_id": "16214891",
+    "last_edited": "2025-04-08T13:05:17",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139046673672\nEvent Name: Canadian Imperial Bank of Commerce at RBC Capital Markets Canadian Bank CEO Conference\nEvent Date: 2025-01-07T15:10:00 UTC\n\nC: Victor Dodig;Canadian Imperial Bank of Commerce;President, Chief Executive Officer, Director\nP: Darko Mihelic;RBC Capital Markets;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "victordodig": {
+                "id": "victordodig",
+                "first_name": "Victor",
+                "last_name": "Dodig",
+                "company_name": "Canadian Imperial Bank of Commerce",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "darkomihelic": {
+                "id": "darkomihelic",
+                "first_name": "Darko",
+                "last_name": "Mihelic",
+                "company_name": "RBC Capital Markets",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "So before we begin, I'm just going to remind everybody that Victor's comments today may include some forward-looking statements, and actual results could differ materially from forecasts, projections or conclusions in these statements."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:10",
+                                    "text": "Listeners can find additional details in the public filings of CIBC."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:14",
+                                    "text": "So Victor, thanks again for joining us."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:18",
+                                    "text": "We've had some pretty wide-ranging discussions, a little bit macro."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:21",
+                                    "text": "But -- so I think in every discussion, I'm going to start it off a little bit differently."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:25",
+                                    "text": "And I think with your bank, what I really wanted to key in on because I've been getting a lot of questions on this from investors is how to think about your medium-term ROE target?"
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:37",
+                                    "text": "And you sort of went from 16% to 15% citing the higher capital levels."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:43",
+                                    "text": "So maybe we can talk a little bit about your outlook for 2025 on the ROE."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:49",
+                                    "text": "And maybe you can talk a little bit about some levers you can pull or not pull in attaining that ROE and or potentially going even higher than the ROE target."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:59",
+                                    "text": "So why don't I leave it as a very wide-open question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:04",
+                                    "text": "Sure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:05",
+                                    "text": "To start, and we can hear your thoughts and then I'll probably hit you with a few follow-ups."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:09",
+                                    "text": "It's a good way to start, Darko."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:11",
+                                    "text": "Let me just start by thanking all of you who have invested in our bank and those of you who are contemplating investments in our bank."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:18",
+                                    "text": "We are focused on the targets that we've laid out at our Investor Day a couple of years ago and monomaniacally focused on it."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:25",
+                                    "text": "And that would include ROE."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:27",
+                                    "text": "So two real things that we focus on our EPS growth targets that we've outlined and getting our ROE to be at a premium level."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:35",
+                                    "text": "And as you've stated, our ROE target is 15% plus."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:40",
+                                    "text": "At Investor Day, it was 16% plus, but that's because capital buffers were at a different level back then."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:01:46",
+                                    "text": "So on an adjusted basis, it's as good as that target was."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:01:50",
+                                    "text": "Question is, how do you get from the target where we are -- from where we are today to the target that we've outlined."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:01:57",
+                                    "text": "And how -- and what would the time be?"
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:00",
+                                    "text": "And I think it's always a medium-term target as I would define it."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:06",
+                                    "text": "And there's really a couple of key levers."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:09",
+                                    "text": "One is how we run the business."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:12",
+                                    "text": "That would include our outlook on margins over the medium term as well as our outlook on volume growth, both of which we would see as constructive."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:23",
+                                    "text": "Margins will be constructive this year in terms of improving over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:29",
+                                    "text": "That is a function of how we manage our treasury function, but also how we do business and our relationship-based approach to banking."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:02:37",
+                                    "text": "And the second piece would be volume growth and our ability to grow volumes in what we believe will be a relatively constructive market, recognizing there's lots of political uncertainty we're all dealing with."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:02:48",
+                                    "text": "So you take that operating model and then you ask yourself, well, where are you going with expenses?"
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:02:53",
+                                    "text": "And how are you thinking about operating leverage?"
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:02:56",
+                                    "text": "Our belief is that we've been through a decade-long investment at CIBC in transforming our bank."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:03",
+                                    "text": "The investments that we've made and we'll continue to make will be at this level that we have today, which is substantially higher than it was 4 or 5 years ago."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:14",
+                                    "text": "That will translate to expense growth in the mid-single digits and an attempt to deliver operating leverage that's positive on a consistent basis."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:27",
+                                    "text": "That, plus our view on credit and where we stand on credit in terms of our risk appetite and what we've been able to deliver to our shareholders, we see as constructive as well."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:38",
+                                    "text": "And all of that will contribute to a better ROE."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:03:41",
+                                    "text": "And the question is, well, what do you do with your capital, right?"
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:03:43",
+                                    "text": "You've got excess capital."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:03:45",
+                                    "text": "We do have excess capital."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:03:47",
+                                    "text": "And what we're doing is we're investing for that organic growth."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:03:51",
+                                    "text": "We are growing our dividends with growth."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:03:53",
+                                    "text": "We just announced that dividend increase in the fourth quarter for the year ahead."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:03:57",
+                                    "text": "We are buying back stock and operating capital right now, we're in that above 13 zone, being in the 12.5, 12.75 to 13 zone is ideal."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:13",
+                                    "text": "How do you get there?"
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:04:14",
+                                    "text": "Well, you get there by buying back your stock and by growing your business."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:04:18",
+                                    "text": "So that's kind of how we think about it."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:04:20",
+                                    "text": "And we think that, that in aggregate will help us achieve a premium ROE over time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:04:28",
+                                    "text": "So maybe we can unpack some of those."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:04:30",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:04:30",
+                                    "text": "A little bit there."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:04:31",
+                                    "text": "First and foremost, I wanted to touch on your view on margin and volume growth."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:04:38",
+                                    "text": "And within the context of Canada."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:04:39",
+                                    "text": "So, within Canada, the great renewal is coming up?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:04:42",
+                                    "text": "Right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:04:43",
+                                    "text": "Lots of mortgages going to renew."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:04:45",
+                                    "text": "It's been a pretty competitive space."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:04:51",
+                                    "text": "Some are suggesting that, hey, maybe margins can improve in mortgages."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:04:55",
+                                    "text": "What's your view on the profitability of mortgages today?"
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:04:59",
+                                    "text": "And how do you see yourself competing during this great renewal '25 and '26, frankly, this is going to be like."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:05:06",
+                                    "text": "At this moment in time, mortgages -- the mortgage margins are constructive, particularly relative to what we've seen in the last couple of years, that kind of volatility."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:05:16",
+                                    "text": "Our view on that business is it's anchored to the overall relationship we're trying to build with our clients."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:05:23",
+                                    "text": "If there's anything I can continue to emphasize with all of you, when we say we're building a relationship-based bank, when we say we have a relationship-based strategy, it is at the heart of everything that we do, whether that's in the personal bank and it's working with our clients on mortgage renewals and everything else that they do with us to the capital markets lending activities that we have and everything else that they do with us."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:05:48",
+                                    "text": "You can only achieve a premium ROE by running a bank that's relationship focused, that's mindful of what clients need and mindful what shareholders expect."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:05:58",
+                                    "text": "So that's my answer to you."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:06:00",
+                                    "text": "The question now is, how do you deal with a great renewal that's coming up?"
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:06:03",
+                                    "text": "We have, over the next three years, 200,000-plus mortgages renewing in each of these next three years."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:06:13",
+                                    "text": "We're confident that our renewal rates will be high."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:06:15",
+                                    "text": "We have a process in place to reach out to our clients at the five month mark before renewal."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:06:22",
+                                    "text": "We've invested in digital processes."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:06:24",
+                                    "text": "We've invested in mobile mortgage advisers."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:06:27",
+                                    "text": "All of that is meant to increase the level of renewal rate with our clients and build those deep relationships."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:06:33",
+                                    "text": "So yes, it will be competitive."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:06:35",
+                                    "text": "We live in a very competitive market."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:06:37",
+                                    "text": "The Premier League of banking as I see it, but we know that we can hold our own."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:06:42",
+                                    "text": "Our goal is to grow more or less with the market."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:06:45",
+                                    "text": "If the economics are not constructive, we look for the clients that understand the kind of relationship we want to build with them and work with them."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:06:53",
+                                    "text": "But more or less, you'll see us growing with market when it comes to the mortgage market overall."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:06:59",
+                                    "text": "When it comes to loan growth, look, it's anyone's kind of assessment as to what loan growth will look like."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:07:06",
+                                    "text": "Our view is that something in the 4% to 6% range across all our businesses over the course of the year is a reasonable expectation, recognizing that there are political uncertainties out there that we need to contend with."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:07:21",
+                                    "text": "I'm sure we'll talk about that in the course of today's discussion."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:07:25",
+                                    "text": "And would it be fair to say that, that volume growth is back ended towards the end of the year just because we have to wait for rates to come down a bit?"
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:07:32",
+                                    "text": "Or are you seeing good volumes today?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:07:35",
+                                    "text": "You're starting to see constructive volumes today."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:07:40",
+                                    "text": "Look, if rates continue to go down and the economic environment clears up and the political environment clears up, that should provide a tailwind to economic growth and to loan growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:07:53",
+                                    "text": "So why don't we touch on that?"
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:07:54",
+                                    "text": "I mean, why don't we touch on this tariff threat, some of the uncertainty here in Canada now, potentially having an election this year, not potentially, we will, question is the timing."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:08:03",
+                                    "text": "So how is that factoring into what your clients are doing, what you're seeing?"
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:08:07",
+                                    "text": "And what are you doing in response to some of this uncertainty?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:08:10",
+                                    "text": "Well, the most important thing in a relationship-oriented bank is to stay close to your clients to try to understand what the issues are and what's kind of on their mind."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:08:19",
+                                    "text": "You may see a world where tariffs get implemented and clients start drawing down on their lines and start managing through that difficult period of time."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:08:28",
+                                    "text": "I would like that not to happen because I don't think that will be good for Canada."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:08:32",
+                                    "text": "I don't think it will be good for the United States."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:08:35",
+                                    "text": "And I'm sure that sensible minds will prevail in terms of looking at the integrated nature of our economy and how do we move things forward for the benefit of American consumers and companies and Canadian consumers and companies."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:08:49",
+                                    "text": "But we'll be ready for any of that."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:08:51",
+                                    "text": "We don't own the strategy of what governments do."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:08:53",
+                                    "text": "We own the strategy of how we run our bank."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:08:56",
+                                    "text": "We have the capital."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:08:56",
+                                    "text": "We have the liquidity."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:08:59",
+                                    "text": "We have the deep client relationships, and we'll manage it through it just like we did during the pandemic."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:09:04",
+                                    "text": "We managed through it well."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:09:05",
+                                    "text": "We stayed close to our clients."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:09:07",
+                                    "text": "We help them."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:09:08",
+                                    "text": "We got answers to them quite quickly."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:09:12",
+                                    "text": "Am I concerned about the situation?"
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:09:16",
+                                    "text": "I'm concerned about it."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:09:18",
+                                    "text": "But Canadians and our Canadian government, regardless of the context that we're dealing with today, need to control the controllables."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:09:26",
+                                    "text": "We need to think about not what happens in the next 6 months, but what happens in the next 60 months."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:09:32",
+                                    "text": "We need to get a free trade agreement in our country."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:09:36",
+                                    "text": "That's -- economists would say that boosts your economy by $30 billion to $40 billion."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:09:41",
+                                    "text": "We'll take it."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:09:42",
+                                    "text": "But let's get the controllables right at home first."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:09:45",
+                                    "text": "Let's put policies in place that attract risk capital into our country that help companies grow and prosper."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:09:56",
+                                    "text": "Let's make sure that we have the talent in place."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:09:58",
+                                    "text": "There's a lot of talk around immigration."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:10:00",
+                                    "text": "I mean we need the talent to drive this economy."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:10:03",
+                                    "text": "We need the right talent coming in under the point system."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:10:07",
+                                    "text": "We need people with skilled trades."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:10:10",
+                                    "text": "We need people reskilling."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:10:12",
+                                    "text": "We need people in the construction trades, the hard skills to drive this economy forward."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:10:18",
+                                    "text": "And Canada is fortunately endowed with the greatest energy portfolio in the world."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:10:24",
+                                    "text": "Agriculture, intelligence, and we just now start thinking about how we control the controllables on our own."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:10:31",
+                                    "text": "Last thing I'll say is, as we think about defense spending, which is going to be another boost to the economy, let's make sure that Canada has a defense industry that we can all be proud of rather than just simply buying from abroad."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:10:45",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:10:45",
+                                    "text": "And so that's helpful to think about from a macro perspective, maybe we can shift gears a little bit then and think about how that macro feeds into the capital markets business and your wealth business."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:10:59",
+                                    "text": "And maybe you can talk a little bit about that outlook for us today."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:11:03",
+                                    "text": "And is it different on either side of the border?"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:11:05",
+                                    "text": "Do you think that there's one side of the border that has potentially a stronger case to be made for the capital markets business that you have?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:11:13",
+                                    "text": "Look, the capital markets business has been a real bright point in CIBC's portfolio."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:11:20",
+                                    "text": "If you look at what we've achieved as a leadership team over the past decade, it's got some of the highest ROEs in the Canadian banking industry, the lowest VaR per basis point of capital deployed, highly client-focused business, consistent, sustainable earnings, highly connected to the rest of the bank."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:11:41",
+                                    "text": "I keep going back to a relationship-oriented bank."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:11:45",
+                                    "text": "Over 1/3 of capital markets revenues come from a connection to our bank whether it's retail, commercial or wealth and/or other retail partnerships that we have around the world."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:11:57",
+                                    "text": "That's been based on relationships."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:11:58",
+                                    "text": "It's been based on technology investments and smart strategy."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:12:02",
+                                    "text": "When it comes to the capital markets business in Canada, we're kind of right up there with the leaders."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:12:06",
+                                    "text": "When it comes into the US strategy and our immediate Canadian peer group, we're in growth mode."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:12:13",
+                                    "text": "We're growing the business at double-digit levels."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:12:16",
+                                    "text": "The strategy is quite similar."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:12:18",
+                                    "text": "We follow our clients."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:12:19",
+                                    "text": "We follow our Canadian clients."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:12:21",
+                                    "text": "We are deep in the renewable space, in the project finance space as there's an energy transition going on."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:12:27",
+                                    "text": "We work very closely with the rest of our bank in terms of delivering our capital market services to our wealth management clients and our commercial banking clients in the United States."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:12:36",
+                                    "text": "So in Canada, it's about maintaining that leadership position amongst the Premier league, in the United States it's to continue to grow our capital markets business in a sensible and smart way."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:12:46",
+                                    "text": "When it comes to the other market-sensitive business being wealth management, wealth is a capital-light business."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:12:53",
+                                    "text": "We are, by all accounts, kind of two in the Canadian wealth space."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:12:59",
+                                    "text": "We continue to see encouraging outcomes in terms of our mutual fund flows, in terms of our private wealth business."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:13:07",
+                                    "text": "In the US we've been investing to get that wealth business to greater scale."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:13:12",
+                                    "text": "We're kind of knocking on the door of $100 billion in assets under administration."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:13:17",
+                                    "text": "That's not nearly enough in the US and that's why we're focused on organic investment, acquiring talent, opening up new offices, expanding our private banking capabilities and open up to tuck-in acquisitions in the wealth space in the US"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:13:31",
+                                    "text": "So, I think from a market-sensitive space, Darko, we're well positioned in terms of benefiting from any market dynamic that may be coming."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:13:41",
+                                    "text": "And so what we've seen from some of the other players, and I'm not afraid, I'll use names."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:13:48",
+                                    "text": "So for example, TD decided to acquire more cap markets business in the US and really build on it."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:13:55",
+                                    "text": "And we kind of saw BMO do that a few years ago as well."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:13:59",
+                                    "text": "And this gets back to when I think about your ROE and your target, and I think about what I've seen over the years with CIBC has been a very tight risk culture, producing a good ROE."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:14:13",
+                                    "text": "And I think to myself, is there room for more risk here, Victor?"
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:14:17",
+                                    "text": "Is there room for you to now tack on a little more risk, be it cap markets or somewhere else on the risk curve where you can maybe deploy some capital and go for higher return."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:14:34",
+                                    "text": "Well, one of the hallmarks of the bank that we run is a bank that's very risk-minded in its approach."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:14:40",
+                                    "text": "And I think on a risk-adjusted basis, our returns are quite good."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:14:45",
+                                    "text": "As we think about that world going forward, again, it goes back to being a relationship-oriented bank."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:14:51",
+                                    "text": "It's not just about deploying the balance sheet and making sure that we're using that capital for growth."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:14:57",
+                                    "text": "It's about how you grow, who you grow with, is there a prospect in the very immediate term of delivering returns that exceed your cost of capital so that we can build a better ROE."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:15:09",
+                                    "text": "That's how we think about things."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:15:10",
+                                    "text": "So is there room to grow?"
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:15:13",
+                                    "text": "Look, we have that excess capital to be ready for the uncertainty of the economic environment, but also to be ready for the resurgence of the economic environment."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:15:24",
+                                    "text": "And when that does occur, we'll be there."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:15:27",
+                                    "text": "Again, looking for clients that understand the way we like to bank them so that we can build those deep relationships and get that return that's commensurate with building a better ROE."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:15:38",
+                                    "text": "It's highly consistent strategy."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:15:40",
+                                    "text": "So your question, do we have it?"
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:15:42",
+                                    "text": "Yes, we do have that capital."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:15:43",
+                                    "text": "Are we willing to deploy it?"
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:15:44",
+                                    "text": "Yes, we do."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:15:45",
+                                    "text": "But we're going to deploy it with clients who understand the value of relationship banking."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:15:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:15:51",
+                                    "text": "Fair enough."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:15:53",
+                                    "text": "I wanted to touch on something that has become topical in Canada, anti-money laundering."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:16:01",
+                                    "text": "And I wanted to get your sense on the issue and how you think about it developing over time?"
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:16:14",
+                                    "text": "And if you can maybe touch on how you see the industry in Canada potentially tackling the AML issue because there is a sense out there that Canada has more work to do."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:16:28",
+                                    "text": "Maybe you see it differently."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:16:30",
+                                    "text": "So I'd be interested in your take on anti-money laundering."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:16:33",
+                                    "text": "Look, defense in banking, whether it's anti-money laundering or cyber defense, managing overall risks, operational risk, managing it horizontally, so you understand how these risks might interact with one another is super important."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:16:49",
+                                    "text": "I think we all know that."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:16:51",
+                                    "text": "It's become headline stuff for banks."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:16:54",
+                                    "text": "At CIBC, on the anti-money laundering front, we've been investing significantly over the past decade, in terms of our own capabilities."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:17:03",
+                                    "text": "It all sits within the risk management function, whether it's anti-money laundering, anti-terrorist financing, sanctions management, all of that sits within a highly coordinated group that's well resourced that has had a focus on making sure that our bank's defenses are working, not only in Canada, but wherever we operate in the world."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:17:24",
+                                    "text": "We have a CAMLO that's got global responsibilities in addition to the individual country-level CAMLOs that manage those responsibilities there."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:17:32",
+                                    "text": "Our Board has been very close to it."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:17:34",
+                                    "text": "It is something that every bank is focused on, and we at CIBC has been focused on consistently over the past decade in terms of improving those defenses."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:17:45",
+                                    "text": "From a regulatory framework, you have the Superintendent here a little later."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:17:51",
+                                    "text": "I suggest he'd be a good person to ask that question, but I know he's got that at the forefront in terms of how do we make sure that we're coordinated and managing the defense of the Canadian banking system in a coordinated way is really, really important."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:18:05",
+                                    "text": "This is where you don't get competitive advantage."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:18:08",
+                                    "text": "You can get competitive disadvantage."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:18:10",
+                                    "text": "But as a system, we need to work together to protect it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:18:14",
+                                    "text": "And I guess, in thinking about that, does it change anything for you?"
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:18:19",
+                                    "text": "I mean now that it's very topical, very -- does it change anything for you other than just that there's a spotlight on it and you're going to have to work harder."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:18:27",
+                                    "text": "What -- does it change your capital deployment?"
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:18:30",
+                                    "text": "Does it change expenses?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:18:31",
+                                    "text": "I think it just emphasizes the importance in banking of both being really good at offense, but being equally good at defense."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:18:40",
+                                    "text": "Banks like to grow."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:18:43",
+                                    "text": "We like to grow in our own defined way, as I've described to you."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:18:46",
+                                    "text": "But making sure that reputation, defense is at the forefront of how we protect our bank, how we protect our reputation, how we protect our ability to grow and earn that trust from our shareholders and clients is super important to us."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:19:00",
+                                    "text": "So, it just heightens the focus on both offense and defense that are equally important in our business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:19:08",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:19:08",
+                                    "text": "Fair enough."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:19:09",
+                                    "text": "I wanted to touch on -- because I haven't been asking too many questions on guidance because it was just happened in December."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:19:16",
+                                    "text": "But I think in this instance, I did want to touch on guidance for PCLs because there's a few noticeable things at CIBC."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:19:23",
+                                    "text": "One is that your guidance for 2025 on provisions for credit losses was to land in the mid-30s range and maybe trending lower end if economic uncertainty subside."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:19:35",
+                                    "text": "Maybe economic uncertainties just went up a little bit."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:19:37",
+                                    "text": "But apart from that, how should I think about the risk to that guidance to the upside or downside?"
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:19:49",
+                                    "text": "Because at the end of the day, the way I see that guidance is that, that number is actually higher than your fourth quarter PCL."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:19:58",
+                                    "text": "So I want to put that out there to talk about how you see the PCL developing over time?"
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:20:06",
+                                    "text": "And what are the -- what is it that could move it on either side of that range?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:20:11",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:20:11",
+                                    "text": "So we ended up the year at 32 basis points on the impaired side in fiscal 2024."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:20:18",
+                                    "text": "And Frank Guse, our Chief Risk Officer, has been pretty clear that looking at mid-30s into the year ahead."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:20:25",
+                                    "text": "And the question you have is, well, 32 to mid-30s seems like it's going up."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:20:31",
+                                    "text": "That, I think, reflects the stance of the uncertainty the economy you see today and the political uncertainty that you see today."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:20:40",
+                                    "text": "As I said a little earlier in our conversation, what does the back half look like?"
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:20:44",
+                                    "text": "Well, if interest rates get more constructive, economic growth gets more constructive, unemployment doesn't climb, geopolitical tensions, including trade negotiations kind of subside and we get back into growth mode, that will be a better -- obviously, better outcome from a PCL standpoint as well as from a growth standpoint."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:21:06",
+                                    "text": "But I think the mid-30s reflects the reality that we're in today."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:21:10",
+                                    "text": "I mean there is some uncertainty out there, and it's better to be well positioned with our investors to say, look, this is how we see the world."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:21:18",
+                                    "text": "What drives it higher?"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:21:20",
+                                    "text": "Unemployment drives it higher, lower GDP growth drives it higher."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:21:23",
+                                    "text": "And the opposite to that will drive a better outcome."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:21:27",
+                                    "text": "So that's why we've kind of guided into the mid-30s, which we feel comfortable with."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:21:32",
+                                    "text": "We feel comfortable with our credit portfolio."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:21:35",
+                                    "text": "We feel comfortable with the risks that we've taken."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:21:39",
+                                    "text": "The broad trend that you'll see in the coming year is probably more consumer unsecured loans kind of going into that space, whereas the US IRE space has been remediated and that will take away from that impaired number."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:21:57",
+                                    "text": "So I think on balance, kind of mid-30s is a prudent approach to take."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:22:03",
+                                    "text": "Yeah, I guess just from my perspective, I think that as rates fall, as the great renewal sort of commences, we heard some great statistics this morning on how many people are actually renewing at a lower rate."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:22:15",
+                                    "text": "And so I think to myself that I don't see a big spike in unemployment."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:22:23",
+                                    "text": "And so it just screams to me that the back half of the year could see significantly lower PCLs."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:22:28",
+                                    "text": "I could be wrong."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:22:29",
+                                    "text": "Well, right now, it's a 6.8% in Canada."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:22:32",
+                                    "text": "Our economists don't see it going much beyond 7% either."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:22:36",
+                                    "text": "So they see that in a constructive way."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:22:38",
+                                    "text": "And I think cooler heads will prevail and you'll see a more constructive outcome in the economy."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:22:45",
+                                    "text": "But that's, again, something that we don't control."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:22:49",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:22:50",
+                                    "text": "So, it's time."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:22:50",
+                                    "text": "I promised everybody that I'd go to questions from the audience."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:22:53",
+                                    "text": "So I'm going to look at the questions that have been put in here and ask you the top 2."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:23:01",
+                                    "text": "So, the first question is, could you provide some color on CIBC Imperial Service, its target market and how it helps you compete on customer relationships?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:23:12",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:23:13",
+                                    "text": "So again, if you just distill CIBC's strategy down to very 4, very clear pillars."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:23:20",
+                                    "text": "The first is the affluent, high net worth clients."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:23:24",
+                                    "text": "The second is to drive more digitally acquired clients to our bank."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:23:28",
+                                    "text": "The third is connectivity across our bank to drive better returns and relationships."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:23:33",
+                                    "text": "And the fourth is to continue to simplify our bank to drive better operating leverage outcomes when you look at the first 3 pillars."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:23:40",
+                                    "text": "Imperial Service is a key part of our strategy."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:23:44",
+                                    "text": "We've had it in place for the past quarter century."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:23:49",
+                                    "text": "Over the last couple of years, we've had a determined effort to reenergize that competitive advantage that we have in the Imperial Service, where you have over 2,000 registered advisers that manage a client's affairs on both sides of the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:24:09",
+                                    "text": "And in our Investor Day, our goal is to get 10% growth in that space."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:24:15",
+                                    "text": "So what is happening within the Imperial Service specifically?"
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:24:20",
+                                    "text": "Over the last number of years, we've invested in our client relationship management capabilities."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:24:24",
+                                    "text": "We've invested in digital financial planning."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:24:27",
+                                    "text": "We've realigned our retail leadership to focus distinctly on that segment while working with the rest of our retail banking partners to drive better banking growth there."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:24:38",
+                                    "text": "Over 2/3 of our clients now have gone through digital financial planning process."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:24:43",
+                                    "text": "What we see is their Net Promoter Scores go higher than those clients who haven't had a financial plan. 81.9 being the most recent score versus 68 and change for those that don't have a financial plan."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:25:00",
+                                    "text": "So 2/3 have gone through it."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:25:02",
+                                    "text": "We're going to go through the next -- the last 1/3 and work with them."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:25:06",
+                                    "text": "We've identified a substantial subsegment of clients within our personal bank that qualify for the Imperial Service."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:25:14",
+                                    "text": "So we have the data."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:25:16",
+                                    "text": "We know who the clients are."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:25:18",
+                                    "text": "We have a pretty good view on where the assets sit outside of CIBC, and we're going to focus on harnessing those data assets to consolidate those client relationships."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:25:27",
+                                    "text": "That will bring a dose of growth."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:25:30",
+                                    "text": "The third piece is the Costco relationship."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:25:33",
+                                    "text": "That started with 2.2 million cardholders."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:25:35",
+                                    "text": "Now it's 3 million cardholders."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:25:38",
+                                    "text": "It's a very affluent client base."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:25:42",
+                                    "text": "So far, we've been able to convert over 180,000 in total to banking, 10% of which would qualify and have qualified for the Imperial Service, which is also delivering funds managed growth, and we're acquiring clients in the open market beyond those clients that we know already that we serve or sit in our personal bank or our Costco clients."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:26:05",
+                                    "text": "And candidly, a lot of clients still don't have a financial plan out there, and we're seeing clients come to our bank as a result of that."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:26:13",
+                                    "text": "We're hiring more advisers."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:26:15",
+                                    "text": "We continue to invest in the backbone of the Imperial Service."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:26:18",
+                                    "text": "It is a capital-light business."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:26:20",
+                                    "text": "It does deliver enhancements to ROE, and we will continue to focus on growing that aspect of CIBC"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:26:29",
+                                    "text": "Maybe just a follow-up to that."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:26:31",
+                                    "text": "It's an interesting discussion, and I've always been very interested in it."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:26:35",
+                                    "text": "So you mentioned, look, you've identified a section of your customers that could use an Imperial Service Adviser."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:26:42",
+                                    "text": "You've got 1/3 left on the planning and you've got the Costco."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:26:47",
+                                    "text": "It sounds to me like you need to do a lot of hiring in Imperial l service."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:26:48",
+                                    "text": "And at the same time, I don't know what it's, I don't know what turnover is like, so maybe you can talk a little bit about hiring and turnover."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:26:48",
+                                    "text": "You need what?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:26:49",
+                                    "text": "A lot of hiring in Imperial Service."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:26:53",
+                                    "text": "And at the same time, I don't know what turnover is like."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:26:59",
+                                    "text": "So maybe you can talk a little bit about hiring and turnover."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:27:02",
+                                    "text": "So our voluntary turnover at CIBC overall is the lowest of our peer group, as you see in the published statistics."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:27:07",
+                                    "text": "With the Imperial Service has gotten better as there's been more of a dedicated focus to that segment of our client relationships."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:27:16",
+                                    "text": "If you look at investment executive scores from our FAs, we score the highest of all the Canadian banks."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:27:22",
+                                    "text": "And that would be the Imperial Service Advisers saying, I like what we're doing."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:27:27",
+                                    "text": "When it comes to your point around growth, Darko, you're right."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:27:29",
+                                    "text": "Will we have to do more hiring?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:27:31",
+                                    "text": "Yes, we are."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:27:31",
+                                    "text": "That's part of the plan."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:27:33",
+                                    "text": "But part of the plan is also to use emerging technologies to make life, quite frankly, more interesting for our advisers and less onerous."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:27:42",
+                                    "text": "And artificial intelligence plays a role."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:27:45",
+                                    "text": "It will play a role in charting notes."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:27:47",
+                                    "text": "It will play a role in KYCs."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:27:49",
+                                    "text": "And that in and of itself will free up adviser time to allow them to serve more clients and deal with matters that clients value most."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:27:59",
+                                    "text": "And that's about their own financial affairs."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:28:01",
+                                    "text": "So it will be about hiring."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:28:03",
+                                    "text": "It will also be about using technology to make our advisers more efficient."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:28:07",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:28:07",
+                                    "text": "Thanks for that."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:28:09",
+                                    "text": "Another question from the audience, relatively straightforward, but I like it."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:28:13",
+                                    "text": "What business lines in the US. are you most excited about and least excited about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:28:19",
+                                    "text": "Well, I'm excited about the focus we have in the US We embarked on our US strategy a decade ago and started off dipping our toe in the wealth space, and then we made our acquisition in 2017 of the private bank."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:28:35",
+                                    "text": "And if you look at our US earnings from that period of time, which was less than 2% of the bank's earnings, it kind of is in the 18% to 20% zone of our bank's earnings."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:28:45",
+                                    "text": "And it's a real private economy focus in the US It's not retail."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:28:51",
+                                    "text": "We have like a digital direct deposit taking institution arm within our US business."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:28:58",
+                                    "text": "But it's all about the transformation of our commercial bank, which includes the investments that we've made, the investments that we made allow us to grow organically in the US"
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:29:09",
+                                    "text": "and shifting that more toward our commercial and industrial clients and a little less reliance on real estate, particularly institutional real estate. 65% to 70% of our commercial banking clients have their treasury function with us."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:29:27",
+                                    "text": "So making sure that we can grow those clients, again, that value relationships that deliver returns in excess of our cost of capital."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:29:35",
+                                    "text": "So we're excited about the reshaping of the commercial bank."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:29:40",
+                                    "text": "I'm excited about the investments that we've made in the wealth management space."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:29:44",
+                                    "text": "We've opened up offices in higher-growth markets."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:29:47",
+                                    "text": "We've been hiring private bankers."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:29:49",
+                                    "text": "We've been hiring talent in the wealth management space and delivering a full suite of private wealth through our clients."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:29:57",
+                                    "text": "In the US, about 15%, 16% of our clients in the commercial space do their private wealth with us."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:30:04",
+                                    "text": "In Canada, it's twice that level."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:30:07",
+                                    "text": "So the ability to continue to build those relationships with our clients in the US organically also gives me great encouragement."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:30:15",
+                                    "text": "And our capital markets business continues to generate strong return on capital in the US, building new capabilities, having renewable -- a leadership space -- a position in the renewable space, working closely with the rest of our bank and doing things in a sensible, organic, client-focused fashion so that our US ROE continues to get better and contributes to the overall ROE of our bank."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:30:43",
+                                    "text": "So that focus on the private economy that we made years ago is proving to be the right focus."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:30:51",
+                                    "text": "As the public markets get more and more focused on the private economy."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:30:57",
+                                    "text": "And that includes working with some of the sponsors, both Canadian plan sponsors that are investing in the US as well as some of the US sponsors that value the way we do banking."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:31:07",
+                                    "text": "So it's fair to say the least excited business is the commercial -- is it institutional commercial real estate?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:31:12",
+                                    "text": "Well, institutional real estate, we kind of have dealt with that."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:31:15",
+                                    "text": "And we're -- I think Shawn and the team and the risk team have worked really, really well in putting that in a better place."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:31:21",
+                                    "text": "And now shifting that focus to where relationships really matter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:31:26",
+                                    "text": "And just that statistic that you shared there, which is interesting to me where 15% to 16% in the wealth business -- of your customers have their wealth business with you in the US versus double that in Canada."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:31:37",
+                                    "text": "But there's typically a reason for that, right?"
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:31:39",
+                                    "text": "I mean in the US they tend to not like that, to give so much of the relationship?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:31:44",
+                                    "text": "Or do you see it differently?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:31:46",
+                                    "text": "I don't know if that's true."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:31:47",
+                                    "text": "I think it's just about our approach."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:31:49",
+                                    "text": "I mean our approach in Canada is like in the eighth inning in terms of how to do this business."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:31:53",
+                                    "text": "Our approach in the US is in the third or fourth inning."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:31:56",
+                                    "text": "So we're early innings, but we're seeing some encouraging signs of clients who own their own businesses, who want to do their wealth management with us because of our approach, our integrated approach."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:32:06",
+                                    "text": "And is there a product gap there maybe that needs to be addressed to bring you over the finish line?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:32:11",
+                                    "text": "We've invested significantly in our wealth management platform."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:32:15",
+                                    "text": "And now what we're -- over the course of this year, we will upgrade our US mobile banking platform to reflect more of our capabilities in Canada, which are, I think, market-leading."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:32:25",
+                                    "text": "I mean they're all -- the competitive set here has got good mobile banking but getting that US level up in terms of mobile banking, I think, will help in terms of deposit taking and deepening those relationships."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:32:37",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:32:37",
+                                    "text": "We're coming up to the point in time where I hand the floor over to you for your key messages that you'd like to leave for everyone here today for 2025."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:32:45",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:32:45",
+                                    "text": "Well, thanks, Darko, for your time today and having us here today."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:32:48",
+                                    "text": "As I said to you at the outset, I value the time you spend with us and your interest in our bank."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:32:54",
+                                    "text": "So the one message I want to leave with you is that CIBC over the past decade has become a fundamentally transformed bank, a bank whose leadership team across the board is deep, strong and cohesive and has spent a great deal of time building the bank that we have today, a bank that outlined a clear, concise, four pillar strategy at our Investor Day in 2022 with targets that we're living up to and we will continue to deliver against, a bank that has competitive advantages, that whole relationship-oriented approach to banking."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:33:36",
+                                    "text": "I'm sure many of you know people who do bank with us and who've noted the change at CIBC in terms of our go-to-market approach and building those deep relationships."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:33:45",
+                                    "text": "A bank that's invested significantly in technology and quite frankly, remade its image in terms of sentiment, in terms of how we do business with our clients."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:33:56",
+                                    "text": "A bank that's delivering consistent returns, consistent with the targets that we've laid out, with a goal of growing EPS within our Investor Day targets, a goal of continuing to deliver on an enhanced ROE so that we're at a premium level, a dividend that continues to grow and a smart deployment of capital, which is always led by organic growth, but includes share buybacks as we've announced over the past year."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:34:26",
+                                    "text": "And a bank that is well capitalized, that is a well-articulated risk appetite that continues to deliver."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:34:35",
+                                    "text": "And all of that is something that we continue to plan on delivering on going forward in a consistent and undramatic fashion to meet your expectations and the expectations that we have of the clients that we serve and we will plan to serve you as we build new relationships going forward."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:34:56",
+                                    "text": "So I appreciate your time."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:34:58",
+                                    "text": "I appreciate your great questions."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:35:00",
+                                    "text": "I wish you continued health and contentment in the year ahead."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:35:03",
+                                    "text": "And I look forward to speaking with any of you and all of you during this meeting and over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:35:09",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "darkomihelic",
+                            "segments": [
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:35:10",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:35:10",
+                                    "text": "Thank you very much, Victor."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "victordodig",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:35:11",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

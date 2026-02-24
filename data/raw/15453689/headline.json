@@ -1,0 +1,75 @@
+{
+    "EventId": 15453689,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Citizens Financial Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T17:05:15",
+    "Duration": {
+        "StartDateTime": "2025-01-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3A420B80-9E7D-4C7C-8E90-2CB256184CD2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Citizens Financial Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CFG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003691703",
+        "Password": "1679767",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E5D6C09F-FA6F-4973-838C-00775DDA83C6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5467FF22-FBD7-4C2B-BAC6-B47B8AD1ECA1"
+    },
+    "Transcript": {
+        "TranscriptId": "3EF35809-2C61-4E66-965F-7286D5450959",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

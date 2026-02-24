@@ -1,0 +1,59 @@
+{
+    "EventId": 16233002,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Motilal Oswal Financial Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T15:41:44",
+    "Duration": {
+        "StartDateTime": "2025-01-29T06:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T06:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Motilal Oswal Financial Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MOFS.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T06:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T06:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801118",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "59088926-2AF7-433A-A45D-59DEFF1B5E10"
+    },
+    "Transcript": {
+        "TranscriptId": "579CB778-0737-41C9-ADCA-D154A40510D8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16219482,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Citizens BancShares Inc (Delaware) Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T15:39:25",
+    "Duration": {
+        "StartDateTime": "2025-01-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "ADB5A0BF-B6AE-4D76-AD4A-BFFC69C6DBB3",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "First Citizens BancShares Inc (Delaware)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FCNCA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "535033",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D7240C6-39F7-4AC3-8745-079DE5968558"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F3A8075F-2AA7-4E86-B0F2-4A7431E83069"
+    },
+    "Transcript": {
+        "TranscriptId": "5D8B0EBE-82F5-444C-8250-9A9FB7FAFDA1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

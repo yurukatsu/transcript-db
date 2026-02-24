@@ -1,0 +1,59 @@
+{
+    "EventId": 16227735,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Currency Exchange International Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T08:10:35",
+    "Duration": {
+        "StartDateTime": "2025-01-23T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Currency Exchange International Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CXI.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007171738",
+        "Password": "99780",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1630792-B257-4BAE-A2F5-4E20A5D10931"
+    },
+    "Transcript": {
+        "TranscriptId": "75F8E240-3BDF-43A2-8FAB-550291E3CE34",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

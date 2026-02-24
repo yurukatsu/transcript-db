@@ -1,0 +1,75 @@
+{
+    "EventId": 15626756,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 US Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-16T18:50:42.300000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "863BE9C8-B6DA-4D33-A48E-BB1C4071E177",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "US Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "USB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8882104659",
+        "Password": "7269933",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "763D5DB7-E661-40F3-ABBC-7C7A3DC5A030"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "693D6BE5-0154-4E39-BEF0-07C69A9BA810"
+    },
+    "Transcript": {
+        "TranscriptId": "368F80E0-6908-427F-B8AA-2B2AEFAF6226",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

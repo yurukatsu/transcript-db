@@ -1,0 +1,71 @@
+{
+    "EventId": 16221955,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bridgewater Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T18:27:11.730000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bridgewater Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BWB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812913",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4C4AEA0A-77D8-48CC-8D97-32B2C53AC671"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9DF1CA54-6AB7-4211-BD5A-7E7D4F4F0D08"
+    },
+    "Transcript": {
+        "TranscriptId": "E3BECEDB-7AD1-4AEE-883A-22FE59440081",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

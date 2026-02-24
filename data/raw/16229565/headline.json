@@ -1,0 +1,59 @@
+{
+    "EventId": 16229565,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Yes Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-28T18:39:02.087000",
+    "Duration": {
+        "StartDateTime": "2025-01-25T09:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-25T09:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Yes Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "YESB.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T09:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-25T09:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2271158034",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3DD9EB88-F128-45E3-82E6-6164F3833224"
+    },
+    "Transcript": {
+        "TranscriptId": "E482DC6D-B650-43AF-88F9-0E1327496028",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

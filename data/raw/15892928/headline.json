@@ -1,0 +1,75 @@
+{
+    "EventId": 15892928,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Goldman Sachs Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T23:17:24.897000",
+    "Duration": {
+        "StartDateTime": "2025-01-15T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "15AB3046-E55D-42C3-B55C-0949FC0592A4",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Goldman Sachs Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002890459",
+        "Password": "7042022",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F8150BE-06C1-4D5B-97BA-294CA05A71EE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E860B4D-EBB9-4C93-979A-184CBA4F9077"
+    },
+    "Transcript": {
+        "TranscriptId": "A0D87B24-E850-471C-9D06-8A3FB9CEB74C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

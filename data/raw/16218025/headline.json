@@ -1,0 +1,60 @@
+{
+    "EventId": 16218025,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Associated Banc-Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T22:47:32",
+    "Duration": {
+        "StartDateTime": "2025-01-23T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Associated Banc-Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ASB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "72B9111A-074E-49EC-871B-794F617A72B8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A443BDD-F16D-4CB0-8853-920022E00DB0"
+    },
+    "Transcript": {
+        "TranscriptId": "17546313-7CDF-48EF-A926-B3DA180D4783",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

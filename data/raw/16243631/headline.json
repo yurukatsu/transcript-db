@@ -1,0 +1,60 @@
+{
+    "EventId": 16243631,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Avanza Bank Holding AB Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-07-25T10:44:45.077000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Avanza Bank Holding AB",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AVANZ.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F449C8EC-19E7-431A-85C5-90C3E5D023A5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F2E67325-A370-4D3A-ADA7-AD1580B1ED3C"
+    },
+    "Transcript": {
+        "TranscriptId": "0DDFF447-A477-41D8-BCBB-D2472D3DF833",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

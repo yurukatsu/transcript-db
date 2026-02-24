@@ -1,0 +1,71 @@
+{
+    "EventId": 16224641,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 ConnectOne Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T15:29:19",
+    "Duration": {
+        "StartDateTime": "2025-01-30T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ConnectOne Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNOB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6463071963",
+        "Password": "1691400",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B9FC569D-DCFA-4CB8-91F6-810EABE2B6D7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B9DB1737-2023-4C02-8AD4-AC7ECA930A05"
+    },
+    "Transcript": {
+        "TranscriptId": "FD1E414B-654C-4CA7-9AE8-C87C986DD0CC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

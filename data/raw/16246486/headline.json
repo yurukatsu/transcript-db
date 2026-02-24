@@ -1,0 +1,48 @@
+{
+    "EventId": 16246486,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Akbank TAS Earnings Call",
+    "CountryCode": "TR",
+    "LastUpdate": "2025-02-07T07:35:55.620000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-30T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Akbank TAS",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AKBNK.IS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-28T20:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3679D11-304D-4B1B-9BB0-25E09E36307C"
+    },
+    "Transcript": {
+        "TranscriptId": "2C3207E6-40E6-4DBF-A1B3-A0DDE8B5A127",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

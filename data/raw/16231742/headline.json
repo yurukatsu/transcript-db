@@ -1,0 +1,59 @@
+{
+    "EventId": 16231742,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Home First Finance Company India Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-04T08:56:57",
+    "Duration": {
+        "StartDateTime": "2025-01-29T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Home First Finance Company India Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOME.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1382",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8E5222F0-5E38-4858-8410-DA7843914000"
+    },
+    "Transcript": {
+        "TranscriptId": "081B1DA0-09F8-4BCB-8893-210E4F3FCBA8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

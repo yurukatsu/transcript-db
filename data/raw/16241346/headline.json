@@ -1,0 +1,48 @@
+{
+    "EventId": 16241346,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Full Year 2024 Saudi National Bank SJSC Earnings Call",
+    "CountryCode": "SA",
+    "LastUpdate": "2025-02-25T09:40:01",
+    "Duration": {
+        "StartDateTime": "2025-01-29T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-29T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Saudi National Bank SJSC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "1180.SE"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-28T20:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A17C256-E4A6-43E7-903A-C49E9A4AF49A"
+    },
+    "Transcript": {
+        "TranscriptId": "FA45C2CE-D1B7-416E-B273-FAFA0476ED24",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

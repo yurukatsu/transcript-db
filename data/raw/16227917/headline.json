@@ -1,0 +1,71 @@
+{
+    "EventId": 16227917,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Punjab & Sind Bank Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-25T15:54:34.983000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T10:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T10:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Punjab & Sind Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PUNA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T10:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-11-6480-0114",
+        "Password": " 2516 310 1258#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T12:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "75E1818B-994F-4572-9838-2B9BDF02FCFF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1B8860A1-CCE9-42AB-88C2-9FE4AEB424E3"
+    },
+    "Transcript": {
+        "TranscriptId": "4ECE9B7C-1F61-4801-BD70-812C101BB8D0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

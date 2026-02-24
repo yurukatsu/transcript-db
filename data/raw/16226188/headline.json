@@ -1,0 +1,59 @@
+{
+    "EventId": 16226188,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 PNB Housing Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T18:17:41.673000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PNB Housing Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNBH.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801128",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9389C453-7E5F-48EF-AB3F-032C875713F8"
+    },
+    "Transcript": {
+        "TranscriptId": "1ABAB664-0A55-4A7C-A94E-D83E9ADB7F6A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

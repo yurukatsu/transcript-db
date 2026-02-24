@@ -1,0 +1,60 @@
+{
+    "EventId": 16203111,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Half Year 2025 AMCIL Ltd Earnings Call",
+    "CountryCode": "AU",
+    "LastUpdate": "2025-01-24T04:48:48.630000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T02:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T02:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AMCIL Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMH.AX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T02:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T04:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "62A5311F-46CE-485F-A254-0535D5129EF8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T04:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T12:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9C2732DC-EC7B-4E99-AAA2-0EDB3B899F77"
+    },
+    "Transcript": {
+        "TranscriptId": "DA1FF369-FEC9-4AED-BAF2-6BA848A8B41B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

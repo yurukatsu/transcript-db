@@ -1,0 +1,64 @@
+{
+    "EventId": 16219051,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Marsh & McLennan Companies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-26T13:01:23.663000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "54120641-53E1-4A9D-85C8-F02010CB87F0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Marsh & McLennan Companies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MMC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D4D74DF7-DF43-4F85-B93C-B63B1A141399"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D459A01C-1F68-4981-AE9A-8A40C19BDF67"
+    },
+    "Transcript": {
+        "TranscriptId": "0299CC60-24A1-4178-B02F-404B8514D75C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

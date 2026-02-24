@@ -1,0 +1,71 @@
+{
+    "EventId": 16217539,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Hancock Whitney Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T22:33:36",
+    "Duration": {
+        "StartDateTime": "2025-01-21T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hancock Whitney Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HWC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6506941",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "507CCF8A-B139-4FE9-950C-1E49AF5961EC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CD8759FF-4242-46F7-AA45-C3B51FD616E0"
+    },
+    "Transcript": {
+        "TranscriptId": "300A8E36-BE5B-41E9-8C3F-4BE58ABF7352",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

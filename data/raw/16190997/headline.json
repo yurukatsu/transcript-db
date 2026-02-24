@@ -1,0 +1,60 @@
+{
+    "EventId": 16190997,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Grupo Financiero Banorte SAB de CV Earnings Call",
+    "CountryCode": "MX",
+    "LastUpdate": "2025-07-21T16:32:51.590000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Grupo Financiero Banorte SAB de CV",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GFNORTEO.MX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8A826B61-495A-4A58-A5ED-8F545DF8326E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "794AFBC9-6205-4E85-8982-4E7D0DE255F4"
+    },
+    "Transcript": {
+        "TranscriptId": "30DBFA45-CE47-4D61-8F2D-EB4EEE02C2B7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

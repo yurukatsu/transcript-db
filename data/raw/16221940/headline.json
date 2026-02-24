@@ -1,0 +1,71 @@
+{
+    "EventId": 16221940,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Renasant Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-22T03:49:36.210000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Renasant Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RNST.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8775131143",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3307533A-449B-46CE-9822-83028F9608F2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-29T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BA70B392-0057-4B33-AAA5-7D0B1FC6D7C6"
+    },
+    "Transcript": {
+        "TranscriptId": "36A4425F-C5E9-45CA-BE00-BF8AA54586D8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

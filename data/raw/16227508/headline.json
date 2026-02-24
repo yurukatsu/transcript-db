@@ -1,0 +1,71 @@
+{
+    "EventId": 16227508,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Hope Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-27T19:24:43.860000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T17:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T17:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hope Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOPE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T17:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8662359917",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T19:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B76EF1B9-33B0-427D-B1E3-9595D2BEB21E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T19:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56E8163A-0CC1-4353-9A2B-9115F0524C6A"
+    },
+    "Transcript": {
+        "TranscriptId": "53ACAB40-8CCA-40C1-A15D-747A13275D79",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16242155,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Fino Payments Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-31T16:31:45",
+    "Duration": {
+        "StartDateTime": "2025-01-30T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Fino Payments Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FINY.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801557",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T12:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4CCB81F8-E797-4465-A658-909D08EB8BF0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FD291A99-0B39-41FD-90EE-08B609E67610"
+    },
+    "Transcript": {
+        "TranscriptId": "4F6DD07E-F7C7-4C18-9FF8-2097720F0877",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

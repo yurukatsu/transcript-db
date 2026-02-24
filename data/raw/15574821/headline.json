@@ -1,0 +1,75 @@
+{
+    "EventId": 15574821,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 JPMorgan Chase & Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-15T16:30:50.703000",
+    "Duration": {
+        "StartDateTime": "2025-01-15T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C79BED93-4D75-41B8-87CF-06499F84BC02",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "JPMorgan Chase & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JPM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883243618",
+        "Password": "1364784#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2331F6EC-0A60-4874-8899-3F89B121185D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B9B745B7-224E-4497-918E-1613F1ED158F"
+    },
+    "Transcript": {
+        "TranscriptId": "EA6DE6E3-62F2-4FE4-9B07-84781FCB64E7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

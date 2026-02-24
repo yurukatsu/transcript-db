@@ -1,0 +1,60 @@
+{
+    "EventId": 16230293,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 PB Fintech Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-06-06T14:44:04.917000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T11:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T11:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PB Fintech Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PBFI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T13:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0845E2FC-C929-4BF3-A52C-400488E19A75"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "50D576FD-BB8A-4295-A85E-FD2946CB7BC3"
+    },
+    "Transcript": {
+        "TranscriptId": "E2CC83B8-7BAE-4DE8-987F-F3141843CFE8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

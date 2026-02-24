@@ -1,0 +1,60 @@
+{
+    "EventId": 16238190,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Indian Bank Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T17:08:04",
+    "Duration": {
+        "StartDateTime": "2025-01-29T12:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T12:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Indian Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INBA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T12:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T14:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E87AEEAC-D1AA-4824-A4DD-C6ADFE876319"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5BBD1641-C2F1-42ED-A158-56C0F35E0323"
+    },
+    "Transcript": {
+        "TranscriptId": "B4766A2C-017B-4369-879C-68200A9F1D64",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

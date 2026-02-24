@@ -1,0 +1,71 @@
+{
+    "EventId": 16219992,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Seacoast Banking Corporation of Florida Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-18T23:03:40.160000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Seacoast Banking Corporation of Florida",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBCF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8804483",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FB68C699-8CBD-455B-9FDE-5D4EE52E3FA8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D425316E-A1BC-4398-BFFC-9A7CF9D9BF92"
+    },
+    "Transcript": {
+        "TranscriptId": "6D2147BF-735A-4D62-9EB6-0E1E98263157",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

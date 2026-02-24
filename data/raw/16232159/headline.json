@@ -1,0 +1,64 @@
+{
+    "EventId": 16232159,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Virtu Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T18:20:14",
+    "Duration": {
+        "StartDateTime": "2025-01-29T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7EB60FDB-6861-4F94-A0F5-33BC2B92C5CE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Virtu Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VIRT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "57F25298-EF64-415A-988A-70C4A90EC45E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "909105C2-B56D-443F-B76A-9595AB3CDEFD"
+    },
+    "Transcript": {
+        "TranscriptId": "485183CB-01BE-4552-987F-49E3C438FCEF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

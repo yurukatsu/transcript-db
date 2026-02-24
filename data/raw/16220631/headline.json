@@ -1,0 +1,75 @@
+{
+    "EventId": 16220631,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 AXIS Capital Holdings Ltd Earnings Call",
+    "CountryCode": "BM",
+    "LastUpdate": "2025-01-30T18:31:15.967000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "15E7743A-3DF1-403F-A4BC-B3ED712F257C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "AXIS Capital Holdings Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AXS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778830383",
+        "Password": "0758123 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E454A4F7-CCAB-432B-9157-7E68950C8561"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EE532872-93D0-4557-A109-44B753E79846"
+    },
+    "Transcript": {
+        "TranscriptId": "991AC1B3-C1B7-4735-B173-B12997EBEC56",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

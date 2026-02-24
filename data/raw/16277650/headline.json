@@ -1,0 +1,48 @@
+{
+    "EventId": 16277650,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Nordea Bank Abp Earnings Call",
+    "CountryCode": "FI",
+    "LastUpdate": "2025-03-22T11:24:49.840000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nordea Bank Abp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NDAFI.HE"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T21:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F5E3A0D-ADCB-4A28-AE7B-B404370F8B50"
+    },
+    "Transcript": {
+        "TranscriptId": "1DA71B26-2A8F-4F12-B6B0-CFEE19417C78",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

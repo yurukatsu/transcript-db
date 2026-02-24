@@ -1,0 +1,60 @@
+{
+    "EventId": 16221513,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Western Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-06-27T13:19:53.717000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Western Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MYFW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DF2AE16D-9409-4D71-94E8-6AA0B89C24E6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "37CBCF3A-FD64-4E8B-8D63-FD84C8A56F85"
+    },
+    "Transcript": {
+        "TranscriptId": "6C944ED1-A4E6-4821-9BFD-A20785233770",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

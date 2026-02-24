@@ -1,0 +1,64 @@
+{
+    "EventId": 16045677,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Regions Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T17:17:25",
+    "Duration": {
+        "StartDateTime": "2025-01-17T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9844C798-3FD5-4A51-AD42-C5F5AE050797",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Regions Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9832374D-54A5-424F-AE71-C864F0252D5A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "869BAC3A-E937-4419-9C66-C8511386CF6B"
+    },
+    "Transcript": {
+        "TranscriptId": "E7EAB89A-CAA8-4E14-8B30-C810617E346D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

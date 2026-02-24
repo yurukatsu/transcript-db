@@ -1,0 +1,59 @@
+{
+    "EventId": 16373739,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 JM Financial Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-05-15T14:50:55.463000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T03:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T03:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "JM Financial Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JMSH.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T03:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T03:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801377",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T05:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9337F92F-6966-44DB-969C-FF4D3F732E8A"
+    },
+    "Transcript": {
+        "TranscriptId": "D735812F-155A-4530-A47E-11DED95C2EC0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

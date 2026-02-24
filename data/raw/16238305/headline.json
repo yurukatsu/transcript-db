@@ -1,0 +1,71 @@
+{
+    "EventId": 16238305,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Canara Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T15:26:06",
+    "Duration": {
+        "StartDateTime": "2025-01-27T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Canara Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2264800114",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T12:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "48C9A829-7056-4CAC-A104-3DEAD193AF33"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5BBD7EAD-1218-4140-A334-8ED4D9276032"
+    },
+    "Transcript": {
+        "TranscriptId": "EFAC50A4-35B1-4DE1-AA60-2C5ADFD1ECD0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

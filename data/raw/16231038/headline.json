@@ -1,0 +1,59 @@
+{
+    "EventId": 16231038,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Ugro Capital Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-08-02T13:03:12.877000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T10:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T10:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ugro Capital Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UGRO.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T10:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91- 22 6280 1143",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0EFFC75B-FCD1-4FF1-822D-2134E53B8B97"
+    },
+    "Transcript": {
+        "TranscriptId": "097B9CF3-82CD-4CD7-B584-35C59E0FE0EC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 15990258,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 KeyCorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T16:31:47.550000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "336F04AC-09F6-43AF-B526-C4E41BA895BE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "KeyCorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KEY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D418ADF2-1D29-4AA2-A5AA-5C9C32B2D5C0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ECAAAFBC-3664-4FD0-AB67-BA726ECD4E08"
+    },
+    "Transcript": {
+        "TranscriptId": "D89306F3-961E-441C-B1CA-E1A4AB236335",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

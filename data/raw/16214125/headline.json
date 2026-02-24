@@ -1,0 +1,64 @@
+{
+    "EventId": 16214125,
+    "EventType": "BrokerageAnalystCalls",
+    "Name": "NVIDIA Corp CES Fireside Chat Hosted by JPMorgan",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-10T03:03:49.077000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EC30DE8F-1C91-4944-B2E5-C3B1F73A2E65",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "JPMorgan Chase & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JPM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E053CFA-2CA4-4086-972B-36D3A0F0D878"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D911437F-9349-49E7-ABF8-4A6869A0FD60"
+    },
+    "Transcript": {
+        "TranscriptId": "51766750-31C3-400B-B5B7-5DE35B40E6D5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

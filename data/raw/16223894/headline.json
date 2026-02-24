@@ -1,0 +1,64 @@
+{
+    "EventId": 16223894,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Arthur J. Gallagher & Co. Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-31T01:35:56.663000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T22:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T22:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4562C996-DDCC-4156-950C-BE9217D431C0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Arthur J. Gallagher & Co.",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AJG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T22:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-31T00:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6FB65586-BA83-4785-AE48-31072F7F5D0A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-31T00:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08BB5130-9D96-483D-A01A-9211B50F44EC"
+    },
+    "Transcript": {
+        "TranscriptId": "F6F2EFC7-2214-4CA1-9B13-9DE0BC57F4EB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

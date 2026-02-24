@@ -1,0 +1,71 @@
+{
+    "EventId": 16219727,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 SB Financial Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T18:31:45.883000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SB Financial Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBFG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883389469",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D8AC487-2298-4030-AF57-066321340CF0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "537C1FE0-1CF6-4E1B-A43D-0BF7291BE4EA"
+    },
+    "Transcript": {
+        "TranscriptId": "58BB2631-0640-477A-AD30-61A4B7833106",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

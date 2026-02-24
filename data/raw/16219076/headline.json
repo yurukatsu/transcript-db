@@ -1,0 +1,60 @@
+{
+    "EventId": 16219076,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Cadence Bank Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T16:48:32",
+    "Duration": {
+        "StartDateTime": "2025-01-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cadence Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CADE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "332AA9E5-BB39-4325-B56B-83494C5A9812"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ECC007BA-4F2E-4E87-A716-D6F8865AE33A"
+    },
+    "Transcript": {
+        "TranscriptId": "B9BA86AC-A62E-4EEA-A50D-577F8F111216",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

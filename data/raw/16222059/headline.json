@@ -1,0 +1,71 @@
+{
+    "EventId": 16222059,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bank7 Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T09:04:56",
+    "Duration": {
+        "StartDateTime": "2025-01-16T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank7 Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BSVN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883486421",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DDFCB97E-8889-4F00-9BE3-155832EE7DC2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-17T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "78FDB13E-8D78-4258-9F68-1ADC702C8046"
+    },
+    "Transcript": {
+        "TranscriptId": "C5850C7D-1758-4C91-8269-B5F1F1665B3D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

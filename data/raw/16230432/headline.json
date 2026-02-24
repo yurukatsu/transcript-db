@@ -1,0 +1,60 @@
+{
+    "EventId": 16230432,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bankinter SA Earnings Call",
+    "CountryCode": "ES",
+    "LastUpdate": "2025-02-18T08:10:06",
+    "Duration": {
+        "StartDateTime": "2025-01-23T08:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T08:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bankinter SA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BKT.MC"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T10:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5ADC325B-8DB5-44F5-948F-300A9C8C4F46"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0EEF8F15-49A1-4449-8A2E-F96A9EC3D80C"
+    },
+    "Transcript": {
+        "TranscriptId": "6C4E5F6E-6B36-4C32-8432-69E194D1601B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

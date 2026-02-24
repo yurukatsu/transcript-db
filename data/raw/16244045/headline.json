@@ -1,0 +1,48 @@
+{
+    "EventId": 16244045,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Angel One Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-05T13:43:31.053000",
+    "Duration": {
+        "StartDateTime": "2025-01-14T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-14T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Angel One Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ANGO.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-14T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A77761A0-A8C8-4A74-AE5A-66EECCD26D81"
+    },
+    "Transcript": {
+        "TranscriptId": "48153DDA-AAB6-4984-8C20-19606474252B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

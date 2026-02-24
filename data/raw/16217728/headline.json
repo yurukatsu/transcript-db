@@ -1,0 +1,71 @@
+{
+    "EventId": 16217728,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Simmons First National Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T14:14:32",
+    "Duration": {
+        "StartDateTime": "2025-01-22T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Simmons First National Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SFNC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812779",
+        "Password": "10195421",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B7896554-77CC-4447-BE4C-A41BF32145DE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAE09210-E305-4B24-A78E-AE0DF619949A"
+    },
+    "Transcript": {
+        "TranscriptId": "DC356D2A-DEEA-4A25-B7C8-7A4B39373AE4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

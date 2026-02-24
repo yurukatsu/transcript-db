@@ -1,0 +1,64 @@
+{
+    "EventId": 16227509,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Ameriprise Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-03T17:11:00.817000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "95D61D23-A5CB-4FB2-994F-EAC002AC9216",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ameriprise Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DF7CAA9D-1507-4274-940C-B2CB76F5F9D9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E5073D97-D274-4C77-A1F0-75CC8FF21DE0"
+    },
+    "Transcript": {
+        "TranscriptId": "7ECC6512-50EF-425A-95BE-2FDF19546CA5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

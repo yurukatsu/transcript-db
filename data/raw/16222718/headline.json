@@ -1,0 +1,71 @@
+{
+    "EventId": 16222718,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Gjensidige Forsikring ASA Earnings Call",
+    "CountryCode": "NO",
+    "LastUpdate": "2025-01-24T13:22:35.303000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T08:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T08:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Gjensidige Forsikring ASA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GJFG.OL"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T08:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+47-21563318",
+        "Password": "GjensidigeQ4",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T10:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F5CBB26-EC24-43E4-89A4-14D1DF9282F2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F4551B0-3A4B-47C6-A552-4A8401BF6134"
+    },
+    "Transcript": {
+        "TranscriptId": "9DDCE88D-F0FF-4895-880B-B6101847E072",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

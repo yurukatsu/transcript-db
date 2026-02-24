@@ -1,0 +1,60 @@
+{
+    "EventId": 16216220,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Equity Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T17:54:55.307000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Equity Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EQBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "09B85F98-E519-4634-A0A9-7E64A294DB53"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "37D27DB1-AA58-4760-A15B-80E22B037291"
+    },
+    "Transcript": {
+        "TranscriptId": "2EC9BFE4-735E-4827-BE76-90605EA7D3E0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

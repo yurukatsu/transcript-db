@@ -1,0 +1,71 @@
+{
+    "EventId": 16221823,
+    "EventType": "SalesAndTradingStatementCallsAndPresentations",
+    "Name": "Q1 2025 Pluxee NV Corporate Sales Call",
+    "CountryCode": "FR",
+    "LastUpdate": "2025-01-08T13:00:56.773000",
+    "Duration": {
+        "StartDateTime": "2025-01-08T07:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-08T07:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pluxee NV",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PLX.PA"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-08T07:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-7187058796",
+        "Password": "07 26 76",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-08T09:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3ECEC1DD-B372-46D3-8D5F-F14BE612CDFE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-08T09:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E75D0155-6B40-45BB-A6A9-BF81CFD43D85"
+    },
+    "Transcript": {
+        "TranscriptId": "69DF034B-4BE9-4BFA-9507-F7BB97CAFADD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

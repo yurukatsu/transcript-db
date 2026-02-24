@@ -1,0 +1,75 @@
+{
+    "EventId": 16213326,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Horizon Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-16T19:47:44.417000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "18746D36-F221-4111-9D3E-4C44D7CD0AA0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "First Horizon Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FHN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "071092",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68876F02-4BCB-4C09-A34B-8782C19D8ECE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2AC44244-56BD-45A4-B99E-8C69B1DA7A9D"
+    },
+    "Transcript": {
+        "TranscriptId": "54A43FC7-3A9F-4610-A75E-ABC119F83327",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

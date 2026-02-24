@@ -1,0 +1,60 @@
+{
+    "EventId": 16217375,
+    "EventType": "ConferencePresentations",
+    "Name": "Bank of Montreal at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-04-07T11:51:56.117000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T15:50:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T15:50:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Montreal",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BMO.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T15:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T17:50:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "03649391-531D-4F35-B0C1-0583FB8CC192"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T17:50:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "939C2F83-475E-4DBA-825A-BA5E1CB83AFE"
+    },
+    "Transcript": {
+        "TranscriptId": "ACCA7966-64EC-40FB-8460-7FBFD1062244",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

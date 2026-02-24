@@ -1,0 +1,1004 @@
+{
+    "event_id": "16233589",
+    "last_edited": "2025-01-30T23:21:25",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140630883886\nEvent Name: Q4 2024 Credit Acceptance Corp Earnings Call\nEvent Date: 2025-01-30T22:00:00 UTC\n\nP: Operator;;\nC: Jay Martin;Credit Acceptance Corp;Chief Financial Officer\nC: Kenneth Booth;Credit Acceptance Corp;President, Chief Executive Officer, Director\nC: Jay Brinkley;Credit Acceptance Corp;Senior Vice President & Treasurer\nP: Moshe Orenbuch;TD Cowen;Analyst\nP: John Rowan;Janney Montgomery Scott.;Analyst\nP: Rob Wildhack;Autonomous Research;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jaymartin": {
+                "id": "jaymartin",
+                "first_name": "Jay",
+                "last_name": "Martin",
+                "company_name": "Credit Acceptance Corp",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "kennethbooth": {
+                "id": "kennethbooth",
+                "first_name": "Kenneth",
+                "last_name": "Booth",
+                "company_name": "Credit Acceptance Corp",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "jaybrinkley": {
+                "id": "jaybrinkley",
+                "first_name": "Jay",
+                "last_name": "Brinkley",
+                "company_name": "Credit Acceptance Corp",
+                "position": "Senior Vice President & Treasurer",
+                "identified": true,
+                "organizer": true
+            },
+            "mosheorenbuch": {
+                "id": "mosheorenbuch",
+                "first_name": "Moshe",
+                "last_name": "Orenbuch",
+                "company_name": "TD Cowen",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johnrowan": {
+                "id": "johnrowan",
+                "first_name": "John",
+                "last_name": "Rowan",
+                "company_name": "Janney Montgomery Scott.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "robwildhack": {
+                "id": "robwildhack",
+                "first_name": "Rob",
+                "last_name": "Wildhack",
+                "company_name": "Autonomous Research",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:49",
+                                    "text": "Good day, everyone and welcome to the Credit Acceptance Corporation fourth quarter 2024 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:57",
+                                    "text": "Today's call is being recorded a webcast and transcript of today's earnings call will be made available on Credit Acceptance website."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:06",
+                                    "text": "At this time, I would like to turn the call over to Credit Acceptance's Chief Financial Officer, Jay Martin, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:16",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:17",
+                                    "text": "Good afternoon and welcome to the Credit Acceptance Corporation fourth quarter 2024 earnings call."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:25",
+                                    "text": "As you read our news release posted on the investor relations section of our website at ir.creditacceptance.com, and as you listen to this conference call, please recognize that both contain forward-looking statements within the meaning of federal securities law."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:42",
+                                    "text": "These forward-looking statements are subject to a number of risks and uncertainties many of which are beyond our control and which could cause actual results to differ materially from such statements."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:54",
+                                    "text": "These risks and uncertainties include those spelled out in the cautionary statement regarding forward-looking information included in the news release, consider all forward-looking statements in light of those and other risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:08",
+                                    "text": "Additionally, I should mention that to comply with the SEC's regulations, please refer to the financial results section of our news release which provides tables showing how non-GAAP measures, reconcile the GAAP measures."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:23",
+                                    "text": "At this time, I will turn the call over to our Chief Executive Officer, Ken Booth to discuss our fourth quarter results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethbooth",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:31",
+                                    "text": "Thanks, Jay."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:32",
+                                    "text": "Overall, we had another mixed quarter as it related to collections and originations, two key drivers of our business."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:39",
+                                    "text": "Collections improved sequentially this quarter with only our 2022 vintage continued to underperform our expectations while our other vintages were stable during the quarter."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:50",
+                                    "text": "Overall, a small decline of 0.3% or $31 million in forecast and net cash flows."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:59",
+                                    "text": "During the quarter, our growth slowed significantly."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:02",
+                                    "text": "However, this was still our second highest Q4 unit and dollar volume ever."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:07",
+                                    "text": "Our loan portfolio is now at a new record high of $8.9 billion an adjusted basis of 15% from last year."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:16",
+                                    "text": "Our market share in our core segment of used vehicles financed by subprime consumers was 6.1% year-to-date through November compared to 4.8% for the same period in 2023."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:32",
+                                    "text": "Our slower growth was likely impacted by our Q3 scorecard change that has resulted in lower advance rates."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:40",
+                                    "text": "Beyond these two key drivers, we continued making progress during the quarter towards our mission of maximizing intrinsic value and positively changing the lives of our five key constituents: dealers, consumers, team members, investors, and the communities we operate in."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:04:01",
+                                    "text": "We do this by providing a valuable product that enables dealers to sell vehicles to consumers regardless of their credit history."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:09",
+                                    "text": "This allows viewers to make incremental sales to the roughly 55% of adults with other than prime credit."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:16",
+                                    "text": "For these adults, it enables them to obtain a vehicle to get their jobs, take their kids to school, et cetera."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:23",
+                                    "text": "It also gives them the opportunity to improve or build their credit."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:28",
+                                    "text": "Our customers are couples like Marita and Steven who experienced financial challenges after they move from the Midwest to the South for a fresh start."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:37",
+                                    "text": "Their financial challenges took a toll on their credit and their transportation."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:41",
+                                    "text": "Steven's car broke down during his long commute to work."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:44",
+                                    "text": "They tried to finance a new vehicle but dealerships turned them away due to their credit."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:49",
+                                    "text": "They had to rent cars at high cost so Steven could get to work."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:53",
+                                    "text": "Discouraged but not defeated, they found a dealership who approved them for a vehicle through Credit Acceptance."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:59",
+                                    "text": "It was a moment of relief and a turning point in their lives with a reliable vehicle to regain stability, improve their credit and felt support along the way from."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:08",
+                                    "text": "From Marita and Steven, Credit Acceptance is more than a lender."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:11",
+                                    "text": "We're a jump start in their new life journey."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:14",
+                                    "text": "As Marina and Steven discovered the benefits of our program don't end once the contract is signed, we strive to support our consumers throughout the life of the contract as we have for many years."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:25",
+                                    "text": "We are working with consumers impacted by hurricanes and more recently the wildfires including suspending some of our collection efforts to allow those customers to prioritize their safety and most urgent needs."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:38",
+                                    "text": "During the quarter, we financed 78,911 contracts for our dealers and consumers."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:44",
+                                    "text": "We collected $1.3 billion overall and paid $65 million in portfolio profit and portfolio profit expressed for our dealers."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:53",
+                                    "text": "We had 902 new dealers for the quarter and now have our largest number of active dealers ever for our fourth quarter with 10,149 dealers."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:05",
+                                    "text": "From an initiative perspective, we've made progress towards improving product innovation and our go to market approach with the goal of supporting and getting us faster and more effectively than ever before."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:16",
+                                    "text": "This requires teamwork, attention to detail and an iterative process that attempts to make improvement every step of the way."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:24",
+                                    "text": "We also continue to invest in our technology team to remain focused on modernizing both our key technology architecture and how our teams perform work to support this goal."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:35",
+                                    "text": "During the quarter, we received five awards from Newsweek, Monster, Fortune, the Detroit Free Press and Computer World, recognizing us as a great place to work."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:46",
+                                    "text": "We continue to focus on making our amazing workplace even better."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:50",
+                                    "text": "This makes 13 workplace awards for 2024 which is the most we've ever received."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:57",
+                                    "text": "We support our team members in making a difference, to make a difference with us, and make a difference to them."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:02",
+                                    "text": "During Q4, we raised money and collected food for stone soup food bank."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:08",
+                                    "text": "And our team members also came together over the holiday season to pack 106,000 meals for local food banks."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:15",
+                                    "text": "Now Jay Martin and I will take your questions along with Doug Busk, our Chief Treasury Officer; Jay Brinkley, our Senior Vice President and Treasurer; and Jeff Soutar, our Vice President and Assistant Treasurer."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:33",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:33",
+                                    "text": "Moshe Orenbuch, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mosheorenbuch",
+                            "segments": [
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:34",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:35",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:08",
+                                    "text": "Team, I'm hoping that you could expand just a little bit on the comments about the slowing growth and how much of that you think is a result of the changes that you made and is any of it a result of changes in the environment, competition?"
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:29",
+                                    "text": "Maybe just flesh that out for us if you would."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:32",
+                                    "text": "Yeah, good question."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:34",
+                                    "text": "It's hard to tell exactly."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:35",
+                                    "text": "Obviously, our volume per dealer declines about 3.7% versus Q4 2023."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:43",
+                                    "text": "And that's a good indicator of maybe the competitive environment, but we also have the complication this time where we have changed our scorecard."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:55",
+                                    "text": "So it's hard to attribute to which of the two."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:58",
+                                    "text": "But I will say that Q4 of 2024 was our second highest unit dollar by ever."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:05",
+                                    "text": "So we do feel good about where we're at."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mosheorenbuch",
+                            "segments": [
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:08",
+                                    "text": "Got you."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:10",
+                                    "text": "And one of the things I always use as a guide to think about the adjusted yield is, how you've performed kind of in the previous period and usually there's a pretty good correlation and you did have like a roughly I think $60 million reduction in collections last quarter and yet the adjusted yield went up."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:35",
+                                    "text": "Anything that we should kind of be aware of like, what drives that adjusted yield up in a period when collections levels are down?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:45",
+                                    "text": "Yeah, so all things being equal, that declined last quarter, you would think would have a negative impact on the floating yield, the adjusted revenue as a percentage of average capital going forward."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:59",
+                                    "text": "But what impacts the ultimate yield is the business we write in the subsequent period and our overall composition of the portfolio."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:08",
+                                    "text": "So the yield that we recognize on the business we wrote in the fourth quarter increased our overall yield, so that more than offset the decline forecast collections we saw in the third quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mosheorenbuch",
+                            "segments": [
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:36",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:37",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:39",
+                                    "text": "John Rowan, Janney Montgomery Scott."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:43",
+                                    "text": "Hi, good afternoon, guys."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:47",
+                                    "text": "When did you make the change to the scorecards?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethbooth",
+                            "segments": [
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:51",
+                                    "text": "The score current changes made during Q3."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:55",
+                                    "text": "When it first goes in, and it takes a little while to take effect."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:58",
+                                    "text": "So I was having full effect until sometime in September."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:02",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:03",
+                                    "text": "I just -- I don't remember discussing that on the last quarter conference call."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:06",
+                                    "text": "Was -- that's something that I guess came in after, I don't know -- was that something you disclosed at the time of the call last quarter?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethbooth",
+                            "segments": [
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:18",
+                                    "text": "I don't know if we did or not."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:19",
+                                    "text": "I thought we did, but I don't know, probably didn't have much impact on Q3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:23",
+                                    "text": "Okay."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:25",
+                                    "text": "I mean."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:25",
+                                    "text": "John, we've talked about that we always adjust our forecast, both with the credit scorecard and our ongoing forecast to reflect recent trends in loan performance."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:38",
+                                    "text": "Whether we specifically discussed this change or not, I don't recall but it's a common practice."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:47",
+                                    "text": "Well, I mean, obviously unit volume was down, was flat, relatively, year over year."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:53",
+                                    "text": "It looks like subsequent to the quarter end you're down about 4% -- or no 3% relative to the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:02",
+                                    "text": "And obviously dollar volumes off more than that because of the increase in the advanced rate."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:06",
+                                    "text": "I mean, or the decrease in the advance rate."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:09",
+                                    "text": "I guess I'm just trying to holding on whether or not you're -- this is a reaction to kind of the chronic underperformance of the vintages over the last several years and whether you're, I don't know, kind of right sizing you buy box in light of the current environment which has been challenging to get the forecasting models correct."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:31",
+                                    "text": "I'm just trying to understand if you know those are related that you basically go out and you cut the advanced rate and you let a bunch of volume trade off."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kennethbooth",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:42",
+                                    "text": "Yeah, I mean, I think we adjusted the scorecard to reflect trends that we've seen in the forecast."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:49",
+                                    "text": "So that that's a part of it."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:52",
+                                    "text": "I think there's also a chance that the competitive environment is a little more difficult than it was before too."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:58",
+                                    "text": "And then, we're coming off our highest year ever."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:00",
+                                    "text": "So we got harder comparable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:03",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:03",
+                                    "text": "And then just last question for me."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:05",
+                                    "text": "Obviously there was that there's a relatively large sequential decline in G&A expense."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:10",
+                                    "text": "Is that just because of the weaker volume growth or is that there's just something one time in that, that item?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:20",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:20",
+                                    "text": "So the decline in G&A expense is primarily related to legal expense."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:26",
+                                    "text": "We do see a fair amount of volatility in legal expense quarter to quarter, just based on where ongoing regulatory matters and legal matters are."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:36",
+                                    "text": "We don't comment on those matters specifically."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:39",
+                                    "text": "We don't go into any more detail than what we put in our [profile] file, in our file."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:45",
+                                    "text": "That decline primarily"
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:46",
+                                    "text": "(technical difficulty)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnrowan",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:49",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:49",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:06",
+                                    "text": "Rob Wildhack, Autonomous Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robwildhack",
+                            "segments": [
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:10",
+                                    "text": "Hi guys."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:15",
+                                    "text": "A couple of quarters in a row where the revisions to forecasted collections, they're still negative, but they're smaller negative."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:22",
+                                    "text": "Perhaps any changes in the broader economy and things like that."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:25",
+                                    "text": "Does that, is that a signal that you think the worst is behind you in terms of downward revisions to the forecast?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:33",
+                                    "text": "Well, our forecast at any point in time reflects our best estimate."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:39",
+                                    "text": "So we do factor in under performance we've seen in the past."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:43",
+                                    "text": "We point out for the quarter -- we did see a smaller decline this quarter than we have more recent quarters like what you said, it was down $31 million or 0.3%."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:53",
+                                    "text": "If you start digging into it by cohort, you'll see that most of the decline was on the '22 business."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:00",
+                                    "text": "Hard to say why that continues to keep declining."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:03",
+                                    "text": "But we do know our forecasting models perform best during relatively stable economic periods."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:09",
+                                    "text": "They're less accurate during periods of volatility like we experienced pandemic with this cohort."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:15",
+                                    "text": "We also know others in our industry who have experienced similar or worse performance on the ''22 cohort."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:21",
+                                    "text": "So we don't believe the trends unique to Credit Acceptance."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:25",
+                                    "text": "But I would point out at this point, the 22 business is less material to our financial results."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:31",
+                                    "text": "We originated a lower volume that year and we've collected about 66% of what we ultimately expect to collect going forward."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:39",
+                                    "text": "Our financial results going to be more heavily weighted on the '23 and '24 cohorts."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:45",
+                                    "text": "We wrote more businesses those years and they're last season and we were happy to report this quarter that our forecasts were stable on those two cohorts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robwildhack",
+                            "segments": [
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:55",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:56",
+                                    "text": "And you've also been pretty active in capital markets raised a lot of new capital in the past several quarters."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:04",
+                                    "text": "I mean, when you did that, did you have a specific level of origination growth in mind?"
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:09",
+                                    "text": "I guess I'm wondering if origination growth is going to be a lot slower for a while given the scorecard changes or competitive dynamics."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:19",
+                                    "text": "What's the possibility that you're in a really meaningful excess capital position today?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaybrinkley",
+                            "segments": [
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:26",
+                                    "text": "Well."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:27",
+                                    "text": "Hey, Rob."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:28",
+                                    "text": "This is Jay Brinkley."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:30",
+                                    "text": "We know that tax time is always our busy season, right?"
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:34",
+                                    "text": "And so we'd rather miss it on that side of it."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:38",
+                                    "text": "So I think we stated on last quarter's call that we were going to be fairly conservative going into the unknowns related to the election."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:51",
+                                    "text": "And what impact that might have on the capital market."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:54",
+                                    "text": "So, ended up with a solid cash position, but you know that this is the right time of year to be in that position."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:05",
+                                    "text": "And we feel good about that going into our busy time when originations really pick up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robwildhack",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:13",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:14",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:17",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:19",
+                                    "text": "There are no more questions in the queue, and I would like to go ahead and turn the call back over to Mr. Martin for closing remarks."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:26",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jaymartin",
+                            "segments": [
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:28",
+                                    "text": "We would like to thank everyone for their support and for joining us on the conference call today."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:33",
+                                    "text": "If you have any additional follow up questions, please direct them to our investor relations mailbox at ir@creditacceptance.com. We look forward to talking to you again next quarter."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:44",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:17:47",
+                                    "text": "Once again, this does conclude today's conference."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:50",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:51",
+                                    "text": "You may all disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16221023,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 ICICI Lombard General Insurance Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-20T06:29:12",
+    "Duration": {
+        "StartDateTime": "2025-01-17T11:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T11:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ICICI Lombard General Insurance Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ICIL.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T11:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T11:45:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801341",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T13:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CB956CA8-0D6A-4BD5-8188-B82815F99D4C"
+    },
+    "Transcript": {
+        "TranscriptId": "831D56E6-0F1A-4793-BE87-28605552E82A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16219796,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 USCB Financial Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T19:42:50.397000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "USCB Financial Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "USCB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161416",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "49F9BBEF-9603-4A08-9C34-D18BE3DAB3D5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BEC8643B-DAEB-419E-A82C-0C897293CA03"
+    },
+    "Transcript": {
+        "TranscriptId": "F832E844-46B4-41A1-8F8B-F0FEC4B9A05C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

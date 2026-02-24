@@ -1,0 +1,60 @@
+{
+    "EventId": 16231745,
+    "EventType": "OtherCorporate",
+    "Name": "Q2 2025 WISR Ltd Market Update Call",
+    "CountryCode": "AU",
+    "LastUpdate": "2025-04-02T14:00:57.723000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T23:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T23:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "WISR Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WZR.AX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T01:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C6BEA20B-DDEA-4929-9766-2BFDCF0D2293"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T01:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAA3F918-6135-4218-B40D-5A7D49FB9557"
+    },
+    "Transcript": {
+        "TranscriptId": "B44C08DB-F590-4431-BB40-2A76BA826309",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

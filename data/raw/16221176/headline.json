@@ -1,0 +1,64 @@
+{
+    "EventId": 16221176,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Synchrony Financial Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-28T17:05:58.637000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "322706CE-C748-4A4E-A9D4-D85AF24AE2FE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Synchrony Financial",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SYF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D1C56745-9336-44D3-A8D2-67B926200A66"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "180047ED-CADF-4A51-BADF-428A8297A315"
+    },
+    "Transcript": {
+        "TranscriptId": "4B1C1E4B-F43A-42E8-AA71-413C5570FBE6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

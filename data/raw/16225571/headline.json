@@ -1,0 +1,64 @@
+{
+    "EventId": 16225571,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 SEI Investments Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-06T22:45:05.987000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "200CF67C-7E61-4B0D-B20A-84D406A691AE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SEI Investments Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SEIC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "43DEDDCF-AF54-4426-8688-CF7D24B25B48"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "86B0FC7B-35E4-4B75-8B9B-D062A44FB99F"
+    },
+    "Transcript": {
+        "TranscriptId": "4FA304A0-3012-414A-A1BF-C1C588D30F89",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

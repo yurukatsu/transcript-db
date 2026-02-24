@@ -1,0 +1,64 @@
+{
+    "EventId": 16211090,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Synovus Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-16T18:20:43.040000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CDCF3382-AC43-49C0-AE35-AB42E8C5930E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Synovus Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNV.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7948A76E-56E1-4E2F-AB43-307C5F0FC5D9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EA281BEB-2B38-4341-B68F-A897E35DC309"
+    },
+    "Transcript": {
+        "TranscriptId": "35C25119-AD27-426D-A7B9-01BF8A931027",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

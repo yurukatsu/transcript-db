@@ -1,0 +1,71 @@
+{
+    "EventId": 16227795,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Central Pacific Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-05-30T18:59:20.070000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Central Pacific Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CPF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6299769",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F7F3DA4-F8B2-4D8E-A8C5-B57AB7D00DB8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9C54840D-61A6-4096-809F-5B488EBEFC1C"
+    },
+    "Transcript": {
+        "TranscriptId": "F16E9274-7589-4F71-B4CA-72F9200BFD4F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

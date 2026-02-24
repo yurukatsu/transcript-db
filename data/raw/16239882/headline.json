@@ -1,0 +1,60 @@
+{
+    "EventId": 16239882,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Nihon M&A Center Holdings Inc Earnings Presentation",
+    "CountryCode": "JP",
+    "LastUpdate": "2025-02-07T19:56:52.847000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T07:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T08:45:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nihon M&A Center Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "2127.T"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T09:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FAD77580-2C26-48E1-BBD2-77F4F95492D2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T09:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T14:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B535DEF-60E5-4A4E-97D3-7313D5EA1A33"
+    },
+    "Transcript": {
+        "TranscriptId": "2FDB65BC-3C16-418B-9435-6CBDE912D54C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

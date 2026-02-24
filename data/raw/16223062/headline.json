@@ -1,0 +1,59 @@
+{
+    "EventId": 16223062,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Capri Global Capital Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T13:11:19",
+    "Duration": {
+        "StartDateTime": "2025-01-27T06:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T06:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Capri Global Capital Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CAPG.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T06:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T06:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801557",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A363511-B138-45AD-93C3-34598278FF20"
+    },
+    "Transcript": {
+        "TranscriptId": "3E0EB8F7-2E11-42E1-8F1B-00A87DDC4468",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16220656,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 OceanFirst Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T19:10:47.150000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "OceanFirst Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OCFC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "688131",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "76990736-D993-42D5-81CD-89DA6A3BDE87"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C0CCD965-15BD-4A40-A423-4D2FADD7BA5D"
+    },
+    "Transcript": {
+        "TranscriptId": "979E5E89-8A40-45E5-BAB2-129402EBBAF2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

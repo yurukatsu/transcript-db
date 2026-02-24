@@ -1,0 +1,75 @@
+{
+    "EventId": 16234636,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2025 Raymond James Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-03T20:49:50",
+    "Duration": {
+        "StartDateTime": "2025-01-29T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A7C2C73E-2237-4C29-9CC5-6C9B2791DB51",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Raymond James Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RJF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885964144",
+        "Password": "3778589",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91D22FC0-5304-4A16-8F5F-B0E0AD420828"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AA36C12-D08E-4848-90BC-FB2CC3E6EFD8"
+    },
+    "Transcript": {
+        "TranscriptId": "269D9BE8-721B-4CE8-A4FD-0833D2ABFA67",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

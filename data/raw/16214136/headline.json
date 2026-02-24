@@ -1,0 +1,64 @@
+{
+    "EventId": 16214136,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Capital One Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T23:59:51",
+    "Duration": {
+        "StartDateTime": "2025-01-21T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6E8814C5-E463-4C03-B91B-6E3812AE0C89",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Capital One Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "04AADB29-B5AB-4422-A295-B869D6FB2B50"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D67BC491-3211-446E-98EA-B89286398A98"
+    },
+    "Transcript": {
+        "TranscriptId": "5F24155C-82A7-4D4F-85CD-F4651711A280",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

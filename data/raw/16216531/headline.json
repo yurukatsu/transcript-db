@@ -1,0 +1,59 @@
+{
+    "EventId": 16216531,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 ICICI Prudential Life Insurance Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T12:33:02.423000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ICICI Prudential Life Insurance Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ICIR.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2271158305",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8765A719-E900-454F-BD82-C18569F25F0A"
+    },
+    "Transcript": {
+        "TranscriptId": "73ABE6F3-18AC-4F73-BE7F-1201B30A603F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

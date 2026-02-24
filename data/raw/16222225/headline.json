@@ -1,0 +1,71 @@
+{
+    "EventId": 16222225,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Old National Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T15:35:33.247000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Old National Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ONB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9682197",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CB18206D-558A-4DB7-B6D0-201177037ABA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E1C10FCE-D9E1-4BDB-9411-4F768E5BCEF7"
+    },
+    "Transcript": {
+        "TranscriptId": "F8B7CCAD-FD60-41FC-9FFE-633CABB895D2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

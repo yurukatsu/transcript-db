@@ -1,0 +1,71 @@
+{
+    "EventId": 16219673,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Banc of California Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T19:03:31",
+    "Duration": {
+        "StartDateTime": "2025-01-23T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banc of California Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BANC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003",
+        "Password": "4964279",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C8C2A510-1ACF-438C-A904-7542E981E549"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T07:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C7023D58-558C-4DC8-B600-8FBBCB58D574"
+    },
+    "Transcript": {
+        "TranscriptId": "FA7BE2AB-6066-4E9F-BB3F-E41445AADD82",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

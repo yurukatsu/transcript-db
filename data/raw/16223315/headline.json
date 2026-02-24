@@ -1,0 +1,60 @@
+{
+    "EventId": 16223315,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Merchants Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T22:11:49.563000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T16:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T16:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Merchants Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRME.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T18:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5F7215FB-34FA-4230-B32C-ECDF2182F9F3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-31T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F83D705D-301D-4478-ABA2-E7C1255A0DB6"
+    },
+    "Transcript": {
+        "TranscriptId": "796B4B63-3568-4644-9AF8-0B55D3A5BB97",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

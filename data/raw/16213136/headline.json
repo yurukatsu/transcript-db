@@ -1,0 +1,48 @@
+{
+    "EventId": 16213136,
+    "EventType": "SalesAndTradingStatementCallsAndPresentations",
+    "Name": "Q4 2024 Pensionbee Group PLC Trading Statement Call",
+    "CountryCode": "GB",
+    "LastUpdate": "2025-07-18T17:40:04.107000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pensionbee Group PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PBEE.L"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T23:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "171F169F-5F14-4DD2-8DC5-B25C600BBBBE"
+    },
+    "Transcript": {
+        "TranscriptId": "F715AB28-4DD2-4434-BA6E-30F402683368",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

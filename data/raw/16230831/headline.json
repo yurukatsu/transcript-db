@@ -1,0 +1,47 @@
+{
+    "EventId": 16230831,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Shriram Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-24T14:53:14",
+    "Duration": {
+        "StartDateTime": "2025-01-24T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Shriram Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SHMF.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801216",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "26C3B830-24D1-49CF-A903-F80EF1865F53",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

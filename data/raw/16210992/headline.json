@@ -1,0 +1,71 @@
+{
+    "EventId": 16210992,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Tryg A/S Earnings Call",
+    "CountryCode": "DK",
+    "LastUpdate": "2025-01-23T10:37:55",
+    "Duration": {
+        "StartDateTime": "2025-01-23T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Tryg A/S",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRYG.CO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T09:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+45-78768490",
+        "Password": "560768",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "632FC87B-C3B5-4CDE-AE5C-9A54B80DAF28"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "19D8FE57-C51A-4B96-9AB6-593437B39BB6"
+    },
+    "Transcript": {
+        "TranscriptId": "EB8CE5DB-61CC-4BA0-BB8E-B9CF2BB0100F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

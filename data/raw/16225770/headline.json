@@ -1,0 +1,71 @@
+{
+    "EventId": 16225770,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 South Plains Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T18:50:46.520000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "South Plains Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPFI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079716",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BEAACCD0-4A5C-4E40-8046-4CF51DE2D3F1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A9B5AE6-C7AC-4AD3-A1FC-B14BEB7451D4"
+    },
+    "Transcript": {
+        "TranscriptId": "0EDF92AD-9E55-456B-B07A-10139F3E4549",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

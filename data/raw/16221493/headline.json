@@ -1,0 +1,75 @@
+{
+    "EventId": 16221493,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Webster Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T17:11:30",
+    "Duration": {
+        "StartDateTime": "2025-01-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "968B0DF1-5115-44A2-AAD4-A6E0B968EF09",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Webster Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WBS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302446",
+        "Password": "8607257",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "115EB6B3-3E35-40E8-8ACE-9D7533B9259C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FFFC753B-FBCC-4610-917D-5DFD6E1CCE5A"
+    },
+    "Transcript": {
+        "TranscriptId": "F50A3D71-38DB-461A-B0AF-AC65F2A1F8E5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

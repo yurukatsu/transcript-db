@@ -1,0 +1,75 @@
+{
+    "EventId": 15943789,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Huntington Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T17:02:50",
+    "Duration": {
+        "StartDateTime": "2025-01-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "1968EA76-CFCA-4931-906A-F603F38E90F2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Huntington Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HBAN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078029",
+        "Password": "13750835",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E4ADE5CE-E993-459D-B3E8-087ECF1E4AF2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "490026EB-3DCC-4C4B-9DB0-395BC767CD78"
+    },
+    "Transcript": {
+        "TranscriptId": "EF1B1D91-0744-484B-A541-DD4B0824CA00",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

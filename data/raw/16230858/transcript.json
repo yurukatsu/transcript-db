@@ -1,0 +1,1986 @@
+{
+    "event_id": "16230858",
+    "last_edited": "2025-01-28T18:52:48",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140149615250\nEvent Name: Q3 2025 SBI Cards and Payment Services Ltd Earnings Call\nEvent Date: 2025-01-28T12:30:00 UTC\n\nP: Operator;;\nC: Abhijit Chakravorty;SBI Cards and Payment Services Ltd;Chief Executive Officer, Managing Director, Director - State Bank of India Nominee\nC: Unidentified Company Representative;;\nC: Girish Budhiraja;SBI Cards and Payment Services Ltd;Executive Vice President, Chief Sales and Marketing Officer\nC: Nandini Malhotra;SBI Cards and Payment Services Ltd;Executive Vice President, Chief Credit Officer\nC: Rashmi Mohanty;SBI Cards and Payment Services Ltd;Executive Vice President, Chief Financial Officer\nP: Mahrukh Adajania;Nuvama Wealth Management;Analyst\nP: Krishnan ASV;HDFC Securities;Analyst\nP: Piran Engineer Engineer;CLSA;Analyst\nP: Unidentified Participant;;\nP: Nishant Shah Shah;Millennium;Analyst\nP: Pranav Gundlapalle;Sanford C. Bernstein & Co.;Analyst\nP: Roshan Chutkey Chutkey;ICICI Prudential Mutual Funds;Analyst\nP: Manan Agarwal;ICICI Securities;Analyst\nP: Bhavik Dave;Nippon Mutual Fund;Analyst\nP: Nitin Aggarwal;Motilal Oswal;Analyst\nP: Jignesh Shial;InCred Research;Analyst\nP: Rohan Mandora;Equirus Securities;Analyst\nP: Shubhranshu Mishra;PhillipCapital (India) Pvt.;Analyst\nP: Rohit Jain;Tara Capital Partners;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "abhijitchakravorty": {
+                "id": "abhijitchakravorty",
+                "first_name": "Abhijit",
+                "last_name": "Chakravorty",
+                "company_name": "SBI Cards and Payment Services Ltd",
+                "position": "Chief Executive Officer, Managing Director, Director - State Bank of India Nominee",
+                "identified": true,
+                "organizer": true
+            },
+            "unidentifiedcompanyrepresentative": {
+                "id": "unidentifiedcompanyrepresentative",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": true
+            },
+            "girishbudhiraja": {
+                "id": "girishbudhiraja",
+                "first_name": "Girish",
+                "last_name": "Budhiraja",
+                "company_name": "SBI Cards and Payment Services Ltd",
+                "position": "Executive Vice President, Chief Sales and Marketing Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "nandinimalhotra": {
+                "id": "nandinimalhotra",
+                "first_name": "Nandini",
+                "last_name": "Malhotra",
+                "company_name": "SBI Cards and Payment Services Ltd",
+                "position": "Executive Vice President, Chief Credit Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "rashmimohanty": {
+                "id": "rashmimohanty",
+                "first_name": "Rashmi",
+                "last_name": "Mohanty",
+                "company_name": "SBI Cards and Payment Services Ltd",
+                "position": "Executive Vice President, Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "mahrukhadajania": {
+                "id": "mahrukhadajania",
+                "first_name": "Mahrukh",
+                "last_name": "Adajania",
+                "company_name": "Nuvama Wealth Management",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "krishnanasv": {
+                "id": "krishnanasv",
+                "first_name": "Krishnan",
+                "last_name": "ASV",
+                "company_name": "HDFC Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "piranengineerengineer": {
+                "id": "piranengineerengineer",
+                "first_name": "Piran Engineer",
+                "last_name": "Engineer",
+                "company_name": "CLSA",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "nishantshahshah": {
+                "id": "nishantshahshah",
+                "first_name": "Nishant Shah",
+                "last_name": "Shah",
+                "company_name": "Millennium",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "pranavgundlapalle": {
+                "id": "pranavgundlapalle",
+                "first_name": "Pranav",
+                "last_name": "Gundlapalle",
+                "company_name": "Sanford C. Bernstein & Co.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "roshanchutkeychutkey": {
+                "id": "roshanchutkeychutkey",
+                "first_name": "Roshan Chutkey",
+                "last_name": "Chutkey",
+                "company_name": "ICICI Prudential Mutual Funds",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mananagarwal": {
+                "id": "mananagarwal",
+                "first_name": "Manan",
+                "last_name": "Agarwal",
+                "company_name": "ICICI Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "bhavikdave": {
+                "id": "bhavikdave",
+                "first_name": "Bhavik",
+                "last_name": "Dave",
+                "company_name": "Nippon Mutual Fund",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nitinaggarwal": {
+                "id": "nitinaggarwal",
+                "first_name": "Nitin",
+                "last_name": "Aggarwal",
+                "company_name": "Motilal Oswal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jigneshshial": {
+                "id": "jigneshshial",
+                "first_name": "Jignesh",
+                "last_name": "Shial",
+                "company_name": "InCred Research",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "rohanmandora": {
+                "id": "rohanmandora",
+                "first_name": "Rohan",
+                "last_name": "Mandora",
+                "company_name": "Equirus Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "shubhranshumishra": {
+                "id": "shubhranshumishra",
+                "first_name": "Shubhranshu",
+                "last_name": "Mishra",
+                "company_name": "PhillipCapital (India) Pvt.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "rohitjain": {
+                "id": "rohitjain",
+                "first_name": "Rohit",
+                "last_name": "Jain",
+                "company_name": "Tara Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Ladies and gentlemen, good day, and welcome to the SBI Cards and Payment Services Limited Q3 FY25 earnings conference call. (Operator Instructions) I now hand the conference over to Mr. Abhijit Chakravorty, MD, and CEO, SBI Cards. Thank you, and over to you, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Rao. Good evening, everyone. I'm pleased to welcome you to the earnings call along with my senior management team. Projections indicate that digital economy will account for 20% of GDP by 2026 and exceed [USD1 trillion] by 2028. UPI transactions, for example, saw an 8% month-on-month increase in volume to [INR16.73 billion] in December 2024. The highest volume for the digital system since it became operational in April 2016."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As per the RBI December 2024 data, credit card spends have grown to INR1.88 lakh crore in value terms with transaction values exceeding INR1.14 trillion on e-commerce platforms. This trend further highlights the increasing preference on credit for online purchases."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "At SBI Card, we understand and remain committed to focusing on Indian credit card industry's growth potential and increasing digital payment adoption. As India's largest pure-play credit card player with an 18.7% market share of cards in force, we are well positioned to drive the sector's strong growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "A significant milestone for us this quarter has been surpassing the INR2 crore cards -- surpassing the 2 core cards in force mark in December '24, reflecting SBI Cards expanding customer base and market presence. Let us now look at SBI Cards business overview in Q3 FY25. We have sustained growth trajectory with growth with strong business performance while continuing to focus on customer experience and operational efficiency."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As part of key initiatives, we rolled out many customer-centric initiatives and campaigns for instance, the shooter promotional campaign during this period of October, November 2024. 100-plus festive offers were introduced across varied categories on an array of brands and segments. Collaboration with e-commerce net forms, Amazon and Flipkart were launched to drive high spend customer engagement and penetration."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "During the quarter, we have launched our hyper personalization platform and have commenced running campaigns. The platform now gives us the capability to run customized and targeted campaigns. The key objective of Piper personalization platform is to enhance customer lifetime value through personalized customer engagement. This will be done through scaling up and augmenting existing capabilities to more than 10 times and achieve higher levels of personalization and one-to-one communication through SBI Card Mobile app."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We continue to grow end-to-end digital acquisition capabilities. For instance, owing to integration of SBI Cards print platform with SBI on and SBI Internet banking. Majority of Banca new account acquisition is now being achieved digitally. We have leveraged AI to automate de-dup stage and application processing journey, bringing in efficiency, cost benefits and error proofing on application decisioning."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We continue to focus on various ESG initiatives. Our commitment to sustainability continues to deliver results as evidenced by our consistent A rating from MSCI. Registered with SEBI to provide ESG rating companies this year. Our ESG rating of 16.5% from sustainalytics places us in the low-risk category. These ratings reflect our dedication to integrating ESG principles into our business operations."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Coming to financial performance, the results for the company for the quarter are in line with the seasonality of the business. The key financial highlights are about new accounts, I'm pleased to share that during this quarter, we have achieved a significant milestone. Our cards in force have crossed the INR2 crore mark, witnessing a healthy 10% year-on-year growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "During Q3 FY25, our new account acquisition was at INR11.75 lakh with a 7% year-on-year growth. This is significant considering our continued focus on selective acquisition during past few quarters and to grow in a calibrated manner. SBI Card CIF market share in Q3 FY25 was 18.7%. Share of new account sourcing from Banca and open market channel stands at 55% and 45%, respectively."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Regarding spends, Retail spends remained strong at INR80.792 crores with 10% year-on-year increase. Corporate spends are stable at INR5,301 crores. SBI Card spend market share is at 15.6%. Retail spend per average card have remained steady at INR1.62 lakhs similar to Q3 FY24 despite festival season being spread over September and Q3 this year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Category comprising of consumer durables, furnishings and hardware, apparel and jewellery witnessed 36% year-on-year growth for the nine month period this fiscal. Online spends are robust with a share of around 58.5% of total retail spend for the nine month period."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Rupay spends at UPI terminals continue to grow and have shown a growth of more than 45% over the previous quarter. Department stores and grocery utilities, fill, apparel, and restaurants continue to be among the top five categories or UPI spends."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Tier 2 plus customers are utilizing this facility more as it increases the number of acceptance outlets for Rupay card. Total revenue has grown to INR4,767 crores, almost similar to last year. It is higher by 5% quarter-on-quarter contributed by both interest and fee income."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Profit after tax for the quarter is at INR383 crores 30% lower year-on-year. ACA December 31, '24 are at INR54,773 crores registering a 12% year-on-year growth. Receivables per card is INR27,052 versus INR26,438 in Q3 FY24. Interest-earning asset and revolver rate is stable at 60% and 24%, respectively."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With newer and quality vintages reflecting a lower revolver rate, we expect the receivables to grow at a lower rate. Cost of funds has remained stable at 7.4%. We expect cost of fund to remain at around current levels going forward until we see any rate cut action. Our cost to income for Q3 FY25 is at 53.5%, almost similar quarter-on-quarter going to festive offers during the quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Regarding the asset quality for the company, the refresh data from the credit bureaus suggests that the credit card industry defaults have remained elevated due to a continued stress in unsecured portfolio. We have been taking several steps to strengthen our new acquisition, underwriting and portfolio management framework. As a result, have been seeing a continued reduction in our flows into delinquency and an improvement in the delinquencies of the new acquisitions."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The asset quality composition is also improving and is moving towards higher bureau scores as indicated by the increased proportion of time and above in segments in the newer acquisitions as well as overall portfolio."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is evidenced in the following: our GNPA for the quarter has remained stable at 3.24% as compared to 3.27% in the previous quarter. We expect the GNPA ratio to start improving now. The gross credit cost has increased by 40 basis points to 9.4% from 9% in the previous quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We believe we are at an inflection point in our credit cycle. As we further intensify efforts on our tightening underwriting standards, portfolio management and collections, we expect the credit cost to start moderating. However, rate of moderation will depend on the changes in the unsecured lending ecosystem and macroeconomic factors."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our liquidity position continues to be strong. Capital adequacy ratio for the period ended December 31, 2024, is at a healthy 22.9% as compared to around 18.4% in the semi same period last fiscal. This will support our growth aspirations. Liquidity coverage ratio for Q3 FY25 is 114% as against statutory requirement of 100%."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "ROA or quarter is 2.4% and for the nine month period is 3%. So the credit card industry continues to offer growth opportunities. As per reports, the number of credit cards in use in India is projected to continuously increase as per projections up to 2029. As India's largest pure-play credit card player, we realize the potential and are well geared to take advantage of these opportunities."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you. And now we are open to questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mahrukh Adajania, Nuvama."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mahrukhadajania",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good evening, sir. Sir, I have a few questions. that if you see your write-offs, they continue to increase and other provisions are declining. So what would give you the confidence that write-offs would taper on -- taper off from fourth quarter because that is essentially what will bring down credit costs, right? Or is it that asset quality will start improving and then credit cost will improve with the lag?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I mean how do we view this? When do we see credit costs improving? And what would drive that write-offs they have been continuously rising and sharply. So will they taper off now? Is this the peak? That's my first question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So thank you. Thank you for the question. But then what we have seen in the financials also, the lesser provision is indicating towards a better asset mix. Somewhere, the stage 2 and stage 3 composition has reduced, and we are seeing it to continue during the quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And as we stated just now, we are also seeing reduction in the 2x that is into delinquency. All this taken together now gives us an indication that things are going to improve from here onwards. And we see that from next quarter, the improvement should be visible."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now to what extent will that will depend on how the larger portion of our stage 3 will be here. If you strictly speak about write-offs, you will be knowing that we have an NPA pool. We continue to work upon them. NPA pool has reduced, but then how we continue to work upon them and extract most out of it will depend to what extent the write-offs will be reducing. But we do see inflection point, whether it is gross NPA and the credit cost, both concerned."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mahrukhadajania",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. And so basically, from Q4, it should look better. We don't know how much better."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Exactly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mahrukhadajania",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. And then --"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And let me go back to my -- some -- to a couple of quarters earlier call, where we had indicated that what we are seeing over the quarters with that by year-end, we were expecting the improvements to come up. And I -- today, what we can see is that probably we will be adhering to what we expected."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mahrukhadajania",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it, sir. And also what kind of receivables loan growth can be built for the next year? What do you think?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So as you are aware that the last almost six quarters to seven quarters, we have been very selective in our new customer acquisition, and that asset is building up. And as you can see that the receivable growth has not -- has slowed down."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So what we are looking at, at this point of time is that on a year-on basis, for this quarter, you have seen 12%, but next year, what we are looking at is in the range of somewhere around 12% to 15% as the receivable growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mahrukhadajania",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Okay. Thanks a lot. Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Kristina ASV, HDFC Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "krishnanasv",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, hi, many thanks (inaudible) as Girish just mentioned, it's been nearly two years since our origination has been improved listing kind of get better at the quality of store sales. Despite that, the write-offs or the overall credit costs seem to be hitting a record high almost in the quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Also, it's fairly evident that the collection environment is -- I mean has been fairly tight has been fairly difficult both banks and NBFCs. And this, I just wanted to understand what is it that SBI Cards is able to control other than sourcing because you do have job in sourcing now. But other than sourcing, is there anything else in your control because that's what the franchise gets put value for. What is it that you're able to control in the rest of the variable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So basically, if you look at our portfolio, so the to identify customers who are likely to go through some stress. So we've seen and even the market reports suggest that because of the rapid buildup of the retail lending going through a boom, especially personal loans, the leverage has built up in the portfolio."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So what we have done is, of course, is to understand customers who have that increase in leverage or who will display tendency to increase leverage basis their behavior based on their transaction pattern and take broad actions so that we can at least reduce our exposure to these customers. So we are able to do that, and we have talked about limited res in the past as well."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we continue to enhance our early warning framework. So that we continue to identify and take action before these customers go into delinquency. Because once they go into delinquency, as you rightly said, the environment is tough. And if there are too many -- so basically, we have to cut our losses before if we identify the right set of customers, we managed through that successfully over the last few quarters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the success of these actions is being felt in the performance metrics that we track. So for example, for the first time in several quarters, the 30-day delinquency and the anti-delinquency have come off appreciably by 20 basis points."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And also we see similar trends in the industry. And also the performance metrics around our flows into delinquency, as (inaudible) mentioned, they have been improving. They've been improving consistently over the last one year. And this takes time to show up in results, and we're seeing the beginnings of that right now. At the same time, the other half of the equation, which is the flows from delinquent polio into write-off pool that also for the first time in several quarters have started to improve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "krishnanasv",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Okay, understood. Just one other question. This was majorly to do with what proportion of your customers have actually been defaulting. I mean I just -- so one is obviously the value that we can report in this quarter. But what proportion of these customers are actually reflecting in that credit cost of 9% last quarter, 9.4% this quarter. How many of these customers are still there in the pool who can stream the surprise only."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We don't disclose these numbers, Krishnan, first of all. And two, in case of a product like a credit card, which is revolving where customers can come and pay you any time of the day, any time of the month, it's very difficult to track and at our point in time measure as to how many have departed and how many have not discounted."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "krishnanasv",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No, what I mean to ask is are these --"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If the average asset is INR27,000, you can calculate when the customer is defaulting on an overall basis, it's over close to INR1 lakh or so, okay? So you can estimate what is the number of custom."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "krishnanasv",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, that's correct, Girish. I was just wondering whether these are customers who have leverage even more than the average balance. That's what I'm trying to get at. Is that the reason why they are defaulting?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Obviously, they have leverage over the -- they have high leverage, yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But they will not go above balance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "krishnanasv",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Fine. Thank you. Thank you. All the best."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Piran Engineer, CLSA."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, hi, thanks for taking my question. Firstly, just a clarification on the previous thing. Did you mean that the average."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Average? Sorry, we didn't get the question, Piran?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The (inaudible) ticket size is one is that what you meant in the answer to the previous question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Your voice is breaking, Piran, you have to repeat that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "One second. Am I audible now? Is it better."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So just a clarification on what you said as an answer to the previous question, what was INR1 lakh. Is it the average ticket size of an NPA account?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No. So this is close to. So INR1 lakh is you have to take it. It's not an exact number. It's in that range. This is the average what you would say is balance of a defaulting customer. The customer gets into a write-off or becomes a defaulter, that is the kind of balance that it is. Otherwise, the average asset is around close to INR27,000, which you can see from the statement."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So the NPL average is INR1 lakh. The average NPA customer has INR1 lakh with you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Close to this is not the exact number. It is broad around in that range."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Fair enough. So my first question really is on you have spoken about how the new customers have lower delinquency trends, the cards that you sourced in the last one year or two years. How are the revolve trends versus earlier vintages that were sourced?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Typically, the revolve rates are -- we are able to see after three quarters to four quarters. We see the revolve rate as of for the -- let's say, vintage is more than six months to nine months, which we have sourced acquired as of now, but slightly lower than what is the average of the portfolio. We would continue to view them over a period of time and see how they develop further, but they are at slightly at the lower end of the set."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Fair enough. And just secondly, in terms of what happens when an NPL customer pays you back. Do you reinstate the same limit? Or how does it work? Or is this credit card just cut off?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So if the customer paid back is entire to and become current for some set of customers we feel to be now creditworthy. We will reinstate, but we may not reinstate at the same line."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "piranengineerengineer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Fair enough. That answers my question. Wish you all the best. I'll get back in queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Shweta, Elara."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, sir, for the opportunity. Sir, I recall last quarter, you were mentioning the strong repayment history led customers also were facing flight difficulties and repayments. And second, the stress was also apparent for customers with higher credit card limits. So how is the scenario now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The scenario is what we see in our NPA pool continues to be almost the same. We see the mix continuing. So when you -- when we see our write-offs have gone up, the composition remains varied. And as we saw earlier, even. The mix it will be an older vilitage also our customer doing well and being a transactor or being turning to revolver, again, turning to transactor having a good history than are defaulting. That trend we have seen and since our NPA pool continues to have this kind of a mix, we will -- we continue to watch them and having a close look at them after having taken whatever actions, portfolio actions, which we could have taken them on that."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But as I said, that based on whatever portfolio actions we have taken somewhere, the delinquency inflows are lower. So overall, the mix continues to be on a better side. Probably people are able to manage with whatever limits they have. They are transacting within what the limit we give. So it will depend on what the NPA pool behaves over the next quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. Fair point. Sir, second revolver portfolio, although marginal has been marginal spike. And given the current scenario, shall you read negatively into this revolver and potentially this could be an NPA customer how are the indications for the revolver customer behavior?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No, Shweta. At the end of September quarter, we had very clearly stated that the numbers there because of festival season having started somewhere around September 18th, September 19th, you would -- there was a lot of transactor MEA, which got it up. Hence, the ratios were looking slightly different -- and we had stated in September quarter, that this would normalize by end of December. So this revolver has been stable as of now for last four quarters, five quarters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. Thank you. I'll come back in queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Nishant Shah, Millennium."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nishantshahshah",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi, sir. Thank you for the opportunity. So just a couple of questions from me. Just a follow-up question. First of all, Mahrukh question, that this quarter, you see like a 40 bps rise and you're saying categorically that this is the peak. But how should we think about modeling for severe cost going ahead?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "You answered this a bit qualitatively that it depends on the macro environment. But any initial kind of like guidance or in a range that is this something which is like a peak and a plateau or is it a peak kind of reversal? Like will the normalization be much sharper given the kind of sourcing we've done. How should we think about like the downward normalization of the credit costs? Like say, for FY26 or '27, more longer term? If you could give some guidance about how we should thought where the fed costs should settle at? That's question one. I'll ask my next question later."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So very difficult -- I will repeat it very difficult to give a firm number of credit costs. Considering what uncertainties we have seen over a period of time. As I said, as I said that the customer behavior has been changing very sharply over a period of time. And there is a segment of customer, which I have stated it earlier also, there is a segment of customer which was flowing into a write-off straightaway without paying me a single penny with all that taken together and on one side."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And on the other side, whatever portfolio actions we have taken, whatever collection efforts that we continue to make on early into the buckets. All that taken together has already given us this has brought us a stage where we are seeing the stage 1, stage 2 composition significantly better even the stage 3 composition has come down."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now this should not be related to the present credit cost. When we are saying if there is an improvement in the asset quality and the stages, definitely, it will translate to the credit cost. How much -- to what extent it will depend on when we would like to see it over a period of time ourselves and very difficult to give a guidance for entire FY26 at this stage."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nishantshahshah",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Fair enough. And the second question also on the [toes]. So like around before COVID, we used to operate at a much higher level of revolver and with the new sourcing that you've done, it's some like understandably at like a different revolver mix."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "How should we think about as like the delinquencies start to come off. Should the revolver mix start to inch up from here or is this like the new level of revolver that we should kind of like model in that 25% or thereabouts is what like the new normal for the industry or for you guys is -- any thoughts around that would be helpful. Because initially, if I recall, like a lot of like the reduction in revolver was also attributed to fintech players doing a lot of STP and small loans, that market seems to have slowed down significantly. So is there something to think about that's like revolver mix to start slowly kind of inching up from here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So Nishant, as I was stating earlier, in fact, some of the new vintages that we are getting are as of now showing a slightly lower revolving behavior when the average spectrum that we have. We don't expect the revolve rates to inch up from here at all. If they remain stable or a percentage fit down, that would be a good place to be."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We are, however, trying to work more at the point-of-sale EMI conversion and the other product, which is we call FlexPay, which is where the customer can convert the spend before the payment due date into installments, so that is the portion on which we are working at and more activity is being done there. We are not trying to induce the customers to revolve at this stage at all."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pranavgundlapalle",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got that. Sure. I've more question but I'll come back in the queue. Thank you so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Pranav Gundlapalle, Bernstein."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pranavgundlapalle",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, good evening. Thanks for taking my question. We just had one question on your sourcing shift that you have done, think you look back pre-COVID, you had a certain model for sourcing, which hasn't helped on the underwriting front, but it will allow you to grow or maintain a use market share."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now that you have tightened your sourcing strategy. Do you think the growth will be a lot lower versus the industry or is it more just now throttled it down because of the environment. But even with this new approach, we'll be able to grow at the same pace as you did pre-COVID, let's say."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(inaudible) to ask is whether we will continue to keep growing our market share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pranavgundlapalle",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If you're sourcing better customers, can you still grow at the same pace? What usually in the past."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So growth rate at this point of time will be slightly -- because in the near future in the next three quarters to four quarters, what we are looking at is that the growth rate will slightly come down. So it will not be maybe at the rate of 30% or so, which was happening earlier. But it is spent to looking at around 18%, 20%. So this is how we are looking at the growth rates as of now in the near future. But we will continue to add new customers and maintain market share and grow market share."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pranavgundlapalle",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Roshan Chutkey, ICICI Prudential Mutual Fund."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. I wanted to understand how the minimum new paying customers, just about minimum view paying customers, not necessarily the entire revolver pool. But just the minimum you paying customers, how has that been trending for us past few quarters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What is in (inaudible) -- so people are -- so that data has been improving. We even. That data will not be available."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We don't share that data."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I don't want the data, just the trend of it, if you can talk a little bit about it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, that is improving. So we can just share that the number is improving."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And you -- I guess sir --"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Combination. Look, you have to look at the combination. It's where the minimum deal being paid entire deals being paid all through that together has contributed to the improvement that you are seeing now. It's not -- it's not a stand-alone activity result that were only minimum view is being paid. It's a combination of both the entities, minimum dues as well as the total deals being paid, all that taken to weather has contributed to the improvements what we are seeing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I asked the question was essentially because if the customers -- the pool of customers are not just about paying minimum view, that means probably they are stressed, right? That is an indication of stress in some sense, right? So that is then why I've asked this question. But if you are saying that debt things are increasing, it's good to hear, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Not necessarily. Not necessarily, they also get converted over flexipay and the EMIs also."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Right. Understood. Okay. And the other question I had is, I just mentioned that the return of -- the pool of incoming pool into the return of bucket is improving. But when I look at the data to 22% increase sequentially, right? What was 90 plus for us at the end of Q2 has probably been written off end of this third quarter now. right? If that is an increase of 22%, how are we saying that the write-off pool is also improving?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So the metric we spoke about earlier, there are four metrics that we wanted to allude to One was the flow into delinquency. The second was delinquency to write-off. So the first has been coming down sequentially month-on-month almost for the past 12 months. But the second part of the equation, which was the flow from -- into delinquency into write-off. That flow has not been coming on was actually increasing for the better part of the last 12 months."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In the last three months, however, it has been coming down. So that reversal of the change in trend has happened about three months ago, and that is what is contributing to the outlook that we are giving to you right now. It's also measured by two other metrics, which is 30 plus and 90 plus. Both have been coming down for us and also for the industry over the last quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "roshanchutkeychutkey",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you so much. That's all from me."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Dhaval, DSP."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi, sir. Thanks. A couple of questions. First is on the credit cost. So if you look at the sort of normalized level of credit cost for the business was about 6.5%. And if you look at the nine month number is about 8%-odd net credit cost, do you think based on the current metrics that we are seeing next year credit cost should be around the nine month level or do you think there is scope that it can fall even further from where we are."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Like qualitatively, if you can just think about when should we normalize basically, let's say, eventual question. So that's the first one. And the second is relating to cost to income. Any thoughts that you have on where the business is headed with this change in the underwriting that we've done. What's the cost to income sort of steady state that one should think about for the current underwriting that we are doing? Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So the first one, I already stated that it's very difficult to give a number and predict a number, we are seeing -- I mean, we will see how it goes. But then, as I said, we are seeing a brady and an inflection point reached and then it should improve here onwards. But then in able to be -- it's very difficult to give a credit cost number, the aspiration can be anything. But then having seen so much happening in the market and in our portfolio, impacting our portfolio over the last three -- almost four quarters to five quarters, it will be unfair to give a number without really seeing the -- how the gradient takes shape."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So one look at in terms of like confidence, if I may ask, like what are what as an external investor, what should one look at to get confident that we'll be closing to 8% for next year or 6.5% like -- what is that one or two metrics that you think we should look at so that you get a go comfortable investors just or very important question. When you say peak is understandable, but it can be like 100 bps reduction and thereafter stabilization like (inaudible) and it can be like a sharp fall. So that's what we're trying to get through."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No. But when you have to go back to a couple of quarters when being early into the year, when we had stated, that it will not be a sharp fall. We are on record on that because it is ever happen that anything can happen improve overnight."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Then if something improve overnight and then something was wrong in the entire system. So no. What we are saying is we'll wait to see how it happens, and then we will tether see how it improves. But then we are projecting an improvement. That's what we will continue to say as of now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Got it. And on cost (inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So Dhaval, this quarter, obviously, the numbers in the last two quarters, a number have been around 53.5%. So expect somewhere -- in fact, this was the -- these two were the festive quarters, so the number was higher. Quarter four number on the cost to income will be lower. But on average, as we've said earlier as well, the number should be around that [55%] in a very broad range, but around the [52] kind of a number for the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Perfect. Thank you. All the best."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Manan Agarwal, ICICI Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. I want to ask about the collection efficiency for the last month of December."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We don't disclose the number, Manan. The trend is improving. As I think a lot of data points, otherwise, we have been sharing between [MDS] and Shantanu and Nandini. They've shared a lot of other data points, which indicate that the collection trends are improving."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I attended all the con calls of micro loans, microfinance companies. So they were -- it is estimated that peak out for the microfinance industry for credit cards and all. So what's your take on FY26? In particular about the credit cost ROA?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Credit cost and ROA both."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So I think, Manan, as we've been saying, and I'll repeat whatever has been said by the speakers earlier that we are saying there is an inflection point. And I think we'll have to wait for the last -- for the quarter for results to come out to be able to give you any direction for FY26. The indications from whatever metrics at Shantanu and Nandini have shared, they are showing a positive trend. But the quantum, et cetera, something which we still will have to wait for the full quarter results to come out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Bhavik Dave, Nippon Mutual Fund."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bhavikdave",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi, good evening. Just a question, again, I'm talking back to the credit cost or the write-off comment that you're trying to address here. So if I do a very simple math where I take your gross write-offs and I get a number of INR450 crores-odd that we may be doing, obviously, do not like exactly, but that will be the number that we'll be clocking monthly. And even like doing INR350 crores-odd previously in the previous quarter is what I see, if I divide the gross write-off number by three, right? Very, very basic math."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Are we saying that this INR450 crores-odd monthly that we were maybe writing off, that number has significantly come off because without data point, just qualitatively talking about this number going down makes sense, right? Because if you give us a trend line that this number is like coming back to that INR300 crores-odd level, and that's the way to think about it."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It will be great if you could just help us with this, where are we going in terms of monthly write-offs because unfortunately, we're not seeing any like good trends in terms of slippages because when I see our slippage numbers that are still like on the higher side. So just wanted to get a sense on this one here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So again, I will repeat. So it's too early to give any numbers, too early to predict what will be the production. We have to see a scenario where there is a segment of customers who are sitting in an NPA pool. And proceeding towards write-off unless we are able to collect from them and/or hold on to them wherever they are."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So it's a combination of all these actions taken together will define how much will be -- how much or how many of them will get written off and what will be the amount. So it varies quarter-over-quarter. But as we said, that since we have seen a lesser inflow into stage 3 altogether. Somewhere, it will result into a lower write-off."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rashmimohanty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Also on the performance metrics, spaces have actually improved in this quarter and so has the PCI rate and the ECL rate and also the GP rate, although (inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Nitin Aggarwal, Motilal Oswal."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nitinaggarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi. Thanks for the opportunity. Sir, firstly, if I look at the proportion of salaried customer, like this quarter in terms of new sourcing has come. So while you mentioned that we are pretty much close to the peak in terms of credit cost and things should likely improve. So how do you really compare between the sales employed and (inaudible) in terms of their repayment behavior? That's one."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And secondly, where you said that revolve rate, we are not expecting any improvement from here. I just wanted to check on as to how is the rate difference between UPI and because UPI is something which, while it is small today, but it is growing fairly fast. So how should one look at it in the medium term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So in terms of salary versus best employed. So in terms of -- definitely the focus more is to look at the cash flows. And whatever sourcing we do, we do look at the bank account information. whether it is from the account agri data channel or if the source is from the bank government and the sourcing banker channel has increased in this quarter. So basically, it's an underwriting, which understands the profile, understand the credit and debit in the account. And accordingly, we give a car and give a (inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sorry, your voice is (inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nitinaggarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Am I audible?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nitinaggarwal",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So I was saying that because this number has trended down, but still that things are likely picking on call to get better from here. So to ask this question. because the general notion is that sale segment performs better than self-employed. So now with this mix coming down, should this not cause like continue to cause worries as such in terms of incremental delinquencies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No. Because you see when you're underwriting, you're looking at the customer profile in general as well as, like I mentioned, is cash flow information. So this should not result in an increase in delinquency. And through the account aggregator channel, we are able to see the transactions in the bank account and as said, the cash flow of the customer. So I don't think that is a worrying signal. A lot of these customers come with their bank statement industry."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Jignesh Shial, InCred Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jigneshshial",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi. Thanks for the opportunity. Basically, I have one data keeping question quickly. We are seeing a surge in investment sequentially. Anything to add into it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is in line with the regulatory requirements. The was a greater increase in the requirements for keeping HQLA, which is highly liquid assets for LCR purposes. And we've been adding on to that number based on the requirements."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jigneshshial",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And my (inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Ability book also growing. There are two reasons to that. It's a function of how your liability book is growing and the second one was the regulatory requirements. So our liability book is growing as well as the regulatory requirement requires us to require us to keep adding about 10% on a regular basis in a sales manner and that's the reason."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jigneshshial",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Understood. And just a trend on fee income side. I think it's more or less flat. If you see sequentially, and overall trend has been consistently been declining on a Y-o-Y basis. So how do you see the with more cool ending cards coming up together, along with it, obviously, online spends coming with space basically needs we goal take a little lesser cut on it. So how do you see the fee income trend going forward? You see that improvement can come up or what's the view?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So the fee income actually is made up of three parts. And as a composition that we put out in the investor deck as we on Page 11, which talks about Actually, the spend base, install-base and subscription base is where you see the split on the fee income side. There has been some bit of a moderation on the fee income, not because on account of the number of cards that we are doing. That obviously factors is an important factor as to what makes up the subscription-based fee income. The trend base has a seasonality attached to it."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I would think that as we do more cars and as we untested that we increase, this number should go up. where we might see a bit of a moderation would be in the instance based. That could see some bit of operation, but the other two line items should see it growing with the business growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jigneshshial",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So as your issuances increases, so fee income will be increasing going forward. That's a fair assumption, right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That's right, yes. And of course, the spend will also grow. So that part of the fee income will also increase."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jigneshshial",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Perfect. Sounds good. Thank you so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Rohan Mandora, Equirus Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good evening. Thanks for the opportunity. So to touch on that flow rate question again. So if you look at your stage 2 plus stage 3 in F4 and the percentage or absolute out in are still higher. And the comment that we gave in [2Q] was still that in the first half of current financial year, the flow rates have improved. So what you said in the call today also is that the floor rates into delinquency is lower delinquencies to write-off is higher. But this is not reflecting in the stage 2 numbers that we are seeing right now."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So if you can share what is the 30% plus, how is it moving the last two quarters, three quarters? And also, what is our share of exposure in, say, very high risk and high risk category of Bureau rating customers. Something around that would help to get some sense on how the improvement is happening?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So the 30 plus and 90 number as we mentioned earlier, they have come off significantly in the last quarter, quarter ending December was quarter two."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sir, if you quantify these numbers, that would help."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But we can't -- we don't disclose those numbers in that level of precision."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sorry, can I first Rohan ask you a clarification before we further answer your question. You've just mentioned that is stage 2 and 3 put together, you've not seen an improvement. And the way I would take the numbers from?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The presentation data that comes out. So I'm comparing 4Q versus 3Q, 4Q, '24, 3Q '25, right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If you look at numbers was 5.7% to 2.8%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is the 4Q number, sorry. See if you look at the quarter two FY25 and quarter three FY25 and you calculate the percentages to the ME number given at the top and you add the stage 2, stage 3, you will see a reduction in the top of stage 2 and stage 3 for quarter three compared to quarter two."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, there's a margin increment from --"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Basis -- sorry?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There's margin improvement on 2Q, even in absolute amount from 2Q to [3Q], what I'm saying is, in the previous quarter also, the commentary was that flow rates and to delinquencies have been coming down. If I'm comparing and this was the commentary for the first half as well of current financial year. So if I'm trying to look at from the 4Q FY24 numbers, bearing our Stage 2 and Stage 3 was 5.7%, [2.8%], respectively, and if you look at stage 2 plate combined, it was around INR4,300 crores. That thing has now gone up to INR4,900 crores. So that flow rate come down does not match with the data far comparing with the year-end number and the nine months for the current financial year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So Rohan, I don't think -- and we'll probably have to go back and check, but I don't recall that we've ever said that the flow rates have been improving in the last two quarters. We've just said if there was a mention made on the delinquency numbers, it was to do with the sourcing has been done in the recent past. There, we said, yes, we are seeing a better performance compared to the older portfolio. But this time, we are calling out and saying that our 30-plus and the 90-plus numbers are looking better."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As I mentioned, if we do a total of stage 2 and stage 3, even that number is lower. And as we mentioned earlier as well that what flows into write-off is nothing but the stage 2 and the stage 3 going into write-off. And this is a number which is improving and the floor rate in addition for the earlier buckets are improving, which is where we've been able to make a comment saying that we think we are at an inflection point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just to clarify, last quarter, there was a specific question around this point. And the answer we gave was that while Intex delinquency is improving, the next leg, which is delinquency to write-off. That was worsening. And that is mentioned very clearly in the FAQ from the Q&A transcript from last time. And this time, there is a reversal. For the first time we are saying the second half of the equation also has a properly, which means improvement."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So while the (inaudible) continues to improve, where we are now seeing is an improvement in the stage 2, stage 3 which is where we are now saying that the write-off number should be lower, and therefore, the credit cost should be moderating."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Got it. Thanks. And just to reconfirm, for FY26, any guidance that we give on the receivable group? Or spend note?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We just figured. We'll be looking at somewhere around 12% to 15%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Shubhranshu Mishra, Philip Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shubhranshumishra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi. So the first question is around the management position. So you've got quite a few people as directors from the parent, why do we need someone at the NDA who would or who may only not have like to the professional experience in cards business. Why don't we hire professional and CEO from the credit or industry to run the business, whereas we can have Board member representation from the parent. Second, through cycles, what has been the recovery from write-off accounts in year one, year two and year three. And third is the number of customers who have two cards, number of customers who are three cards and number of customers who are four plus cards."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The first one, I think we do need not comment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Into the second one. You asked for, Shubhranshu, are too granular information. We don't disclose that at that kind of a level where we kind of disclose as to how many customers have three cards, four cards, and five cards. I don't think anybody in the industry disclose that number, and we will not do so as well in the future. I haven't done that, and I will not do it as."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On the recovery, as you asked the question that how much are we recovering from the written-off tool. We did see a bit of a dip in the recoveries from the written-off pool in the last one or two years. There is some, again, green shows Again, we do not share the exact numbers, but the recovery numbers, as you can see for this quarter was higher from the previous quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Was that --"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Recovery numbers, it get impacted as per the overall environment that was there for the last 12 months to 18 months, but we have seen a higher recovery number for this quarter compared to the previous quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohanmandora",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What I'm asking is that through cycles, what percentage have we recovered from the written-off pools, not in the last 12 months, 18 months. Through cycles, what is that number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We don't share that number, Shubhranshu."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "girishbudhiraja",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What we do share is that we do get recoveries for a long time after write-off, that's been the case."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we have said that as well in the past, and we will maintain that, that we do continue to get recoveries for a longer period from the written off pool. But in full transparency, we had shared as to what the number -- the recovery number has been quarter-on-quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Tanuj, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hello. Thank you for taking my question. Sir, one thing you mentioned was that you constantly monitor the leverage levels of the customers and take corrective actions, which we increase in stress. So just a clarification, is the corrective action that you can take only in terms of limiting the spend limit that the customer has or limiting the credit limit that you give to the customer? And second is on the frequency of scrub, I think barely you guys issued monthly. Will you be shifting to Fortnite now that the regulations allow for that? Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So basically, the actions, yes, are reducing the credit limit, reducing certain kinds of spend doing early blocking. So all these actions are taken. And secondly, with respect to the Bureau pool, so we do -- we get a bureau trigger product we have subscribed to, which basically means that whenever information is updated in the bureau for a certain set of accounts, we get information on T+1."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So if there is an increase in leverage or inquiries or there is payment, et cetera, happening. So we get to know and we accordingly plan our actions. With respect to the 15-day window. So while everybody has started the process. Since we subscribe to this product, we will anyway get the information, but yes, we are looking at how we can reduce our zero pull period with the new updates, which are happy for me."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We'll be able to take one last question. We take the last question from Rohit Jain from Tara Capital Partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohitjain",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Can you hear me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rohitjain",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "My question is that this guidance of loan growth for next year, 12% to 15%, given that we are now incrementally sourcing better vintage customers and a lot of poor quality customers would automatically get weeded out because of the stress over the last two years. Is it fair to say that this now seems like more sort of a medium-term trajectory and this is how it would be for the next one year or two years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So this production is for a period of next 12 months in 9 months to 12 months, things can change. If we see that the credit cost trajectory is very different. Things are different on a macroeconomic perspective, things can change both either way. It will depend on how we see the macro environment and our portfolio behaving over a period of next 3 months to 6 months. This is a growth entry of now, looking at the future environment being listed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I have one more question. On the cost to income, you said for the next year, the broad range is 50% to 55%, but an environment where, let's say, growth picks up, would it be fair to assume that cost to income would also go up?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nandinimalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Yes, it's a function of how many cars that we do, if growth picks up, absolutely. And by the way, that number that I gave you about five for this year, but you're absolutely right. the growth will determine the cost to income ratio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Thank you. Thanks a lot."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you very much. We'll take that as the last question. I would now like to hand the conference over to Mr. Chakravorty for closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijitchakravorty",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Rao, and thank you, everyone, for your continuing trust and confidence in SBI Card and have a (inaudible). Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you very much. On behalf of SBI Cards and Payment Services Limited, that concludes this conference. Thank you for joining us. Ladies and gentlemen, you may now disconnect your lines."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

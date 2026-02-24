@@ -1,0 +1,75 @@
+{
+    "EventId": 15999529,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Comerica Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T22:11:09.497000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "46E1159A-AF96-46CC-92D8-FB4C84AD474B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Comerica Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CMA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774846065",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F799EA42-FDC7-45C4-8D5B-9FDDDF02CE42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "171D503C-4B3D-4716-9C3C-74FB0170027D"
+    },
+    "Transcript": {
+        "TranscriptId": "0540AA0F-FCC6-4AE6-86C1-9D863E60E612",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

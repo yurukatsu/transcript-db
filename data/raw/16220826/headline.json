@@ -1,0 +1,71 @@
+{
+    "EventId": 16220826,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Camden National Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-18T06:12:50.143000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Camden National Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CAC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T20:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "426800",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D2E52226-018C-4547-BAC5-5971B72013D7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E7CC4467-E0FD-40EE-AB57-2773D0FD2D21"
+    },
+    "Transcript": {
+        "TranscriptId": "5EC9551E-1273-4A1B-B3CF-FD92D3547C45",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

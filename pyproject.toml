@@ -1,0 +1,20 @@
+[project]
+name = "transcript-db"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "click>=8.3.1",
+    "loguru>=0.7.3",
+    "lsegkd>=0.1.0",
+    "pymongo>=4.16.0",
+    "python-dotenv>=1.2.1",
+]
+
+[dependency-groups]
+dev = [
+    "poethepoet>=0.40.0",
+    "ruff>=0.14.14",
+    "ty>=0.0.14",
+]

@@ -1,0 +1,60 @@
+{
+    "EventId": 16221464,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Valley National Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T16:53:36",
+    "Duration": {
+        "StartDateTime": "2025-01-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Valley National Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VLY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8301C597-CA0A-4865-80DA-08485C1EE4CB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C0453145-893F-43CC-B03B-D527339515FD"
+    },
+    "Transcript": {
+        "TranscriptId": "49288149-84FD-41CB-9CFC-C328D2CB4907",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

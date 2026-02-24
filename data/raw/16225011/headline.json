@@ -1,0 +1,60 @@
+{
+    "EventId": 16225011,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Dime Community Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T14:38:43",
+    "Duration": {
+        "StartDateTime": "2025-01-23T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Dime Community Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DCOM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "585BFA44-49BC-4119-A572-A3BD4593DACB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14E80C40-7485-40CD-9093-0AE20B7B5540"
+    },
+    "Transcript": {
+        "TranscriptId": "19B537A8-AC57-4D02-850C-BFC84771F7B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

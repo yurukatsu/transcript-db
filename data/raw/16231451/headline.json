@@ -1,0 +1,60 @@
+{
+    "EventId": 16231451,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 World Acceptance Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-28T17:50:00.240000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "World Acceptance Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WRLD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E374DAB8-DFA9-48FB-80DD-060BC96DE0D4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4A828E79-6F1B-4219-8776-17CBF2B8EBE0"
+    },
+    "Transcript": {
+        "TranscriptId": "5787A0AF-000E-4C9D-9ECF-30150DFB78F3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

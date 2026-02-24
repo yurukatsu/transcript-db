@@ -1,0 +1,59 @@
+{
+    "EventId": 16230544,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 IDFC First Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T10:04:54",
+    "Duration": {
+        "StartDateTime": "2025-01-25T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-25T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "IDFC First Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IDFB.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-25T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801575 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CD60BCDB-6871-4E85-8C5B-9395B831B1C1"
+    },
+    "Transcript": {
+        "TranscriptId": "8B6F9EA6-B86E-4D17-B3E8-632A779124EF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

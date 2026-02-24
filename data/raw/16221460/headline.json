@@ -1,0 +1,60 @@
+{
+    "EventId": 16221460,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Fulton Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T21:02:42.587000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Fulton Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FULT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "170552C5-BF6F-44A9-9B59-B5637926B3F1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D92A402E-2AA4-4964-989B-667B64726B58"
+    },
+    "Transcript": {
+        "TranscriptId": "47BFAF13-78FA-4987-9929-7CA5E605A45F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

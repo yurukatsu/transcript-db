@@ -1,0 +1,71 @@
+{
+    "EventId": 16220811,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Civista Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-21T20:51:57.050000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Civista Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CIVB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "40AB8E81-BC6A-46F8-AADF-63ED8C98BA22"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC58A661-51BB-4CDB-9B69-31777157A031"
+    },
+    "Transcript": {
+        "TranscriptId": "4E91D81C-E161-42AD-981B-0E6FAF541707",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

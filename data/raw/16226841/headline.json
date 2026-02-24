@@ -1,0 +1,48 @@
+{
+    "EventId": 16226841,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Central Bank of India Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-21T05:27:54.957000",
+    "Duration": {
+        "StartDateTime": "2025-01-20T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-20T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Central Bank of India Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CBI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-20T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "07748C48-C026-436D-87FF-3AA3257DDF36"
+    },
+    "Transcript": {
+        "TranscriptId": "E09547C9-F3A0-4E4C-B81B-33E371059480",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16218971,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 BlackRock Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T12:54:41",
+    "Duration": {
+        "StartDateTime": "2025-01-15T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E10E3757-B0D3-4CD9-87F3-AD432E153B61",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "BlackRock Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-7864607166",
+        "Password": "6231688",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "377314D4-99E3-4206-9B5D-AAA4BBD11933"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "510C3CED-93C3-4D9A-9361-91E5DE97D8EB"
+    },
+    "Transcript": {
+        "TranscriptId": "20366E35-978A-46D7-8CD0-928D7244ED2A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

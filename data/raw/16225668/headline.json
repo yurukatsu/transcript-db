@@ -1,0 +1,71 @@
+{
+    "EventId": 16225668,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 UMB Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-08-16T19:24:58.733000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "UMB Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UMBF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "099512",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EC3EBC08-96CD-4DCA-9F62-F1DC79EE5820"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "668FC117-2253-4DB3-B17B-6EC64600E525"
+    },
+    "Transcript": {
+        "TranscriptId": "C949B9B0-9D18-4268-B014-A6B00745EF54",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16228760,
+    "EventType": "SalesAndTradingStatementCallsAndPresentations",
+    "Name": "Q4 2024 Abrdn PLC Trading Statement Call",
+    "CountryCode": "GB",
+    "LastUpdate": "2025-01-21T12:27:18",
+    "Duration": {
+        "StartDateTime": "2025-01-21T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Aberdeen Group PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ABDN.L"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "472252A4-12C3-4E51-92FA-5BFEBC0F3506"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T23:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "363E9EC3-F694-4FAF-929A-8C8E665CABF5"
+    },
+    "Transcript": {
+        "TranscriptId": "5AC3FC4D-852D-4B11-983B-F681E29523A8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

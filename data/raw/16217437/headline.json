@@ -1,0 +1,60 @@
+{
+    "EventId": 16217437,
+    "EventType": "ConferencePresentations",
+    "Name": "Bank of Nova Scotia at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-07T22:43:32.970000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T18:20:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T18:55:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Nova Scotia",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BNS.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T18:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T20:20:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4E0E2763-8DFD-4538-8ECC-A090D6768D19"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T20:20:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0CAD9187-B0D5-453B-A48D-08B7201B9B7D"
+    },
+    "Transcript": {
+        "TranscriptId": "7BF8B417-34BF-489B-BF2E-7BCA07343B4C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

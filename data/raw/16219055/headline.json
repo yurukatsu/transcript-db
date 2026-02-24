@@ -1,0 +1,60 @@
+{
+    "EventId": 16219055,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 S&T Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T18:35:57",
+    "Duration": {
+        "StartDateTime": "2025-01-30T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "S&T Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STBA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B113B3B4-74EC-43CA-ADF1-346BCE5C6CDF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-31T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D0A6A2D-4CAE-4017-BB86-87F71DEC0BD2"
+    },
+    "Transcript": {
+        "TranscriptId": "9C1320CB-9D9B-45F6-AFCB-35E1DA673E4D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

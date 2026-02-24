@@ -1,0 +1,71 @@
+{
+    "EventId": 16220850,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Amerant Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T18:37:56.757000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Amerant Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMTB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8664051245",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0911011D-60C4-4B9D-8CC0-2C1C87AAD69F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14C29A5C-3D8B-4EF3-B9AF-5C7CED38E17F"
+    },
+    "Transcript": {
+        "TranscriptId": "6FE32DA7-DDDF-443B-A525-B7B1BEF74C78",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

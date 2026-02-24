@@ -1,0 +1,60 @@
+{
+    "EventId": 16219996,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Preliminary Q4 2024 Great Southern Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T21:53:46.797000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Great Southern Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GSBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9C129BA-B04C-43EC-9F5E-DBEA8EAF8FBF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E47F66F3-D0E6-472D-9FBE-A4E1D1F45AD7"
+    },
+    "Transcript": {
+        "TranscriptId": "FFC97215-403E-4F0D-B0F3-D112A6BFF1D6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

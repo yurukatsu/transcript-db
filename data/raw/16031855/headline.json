@@ -1,0 +1,75 @@
+{
+    "EventId": 16031855,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Morgan Stanley Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T21:46:03.137000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "22778F36-19E5-4D31-9215-BF47CA56217F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Morgan Stanley",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8664312040",
+        "Password": "400700",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "87507895-3C53-422F-9556-9A6684565AB0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6B2B9E25-F366-46DF-BAA2-AEF76C8D845B"
+    },
+    "Transcript": {
+        "TranscriptId": "E4D40BA7-B219-4B85-A229-9CB191A7B9D9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16225451,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Can Fin Homes Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-20T17:44:09",
+    "Duration": {
+        "StartDateTime": "2025-01-20T09:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-20T09:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Can Fin Homes Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNFH.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T09:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-20T09:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801245",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-20T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6E020FA7-04F9-46EB-B378-2B1C8A917D9E"
+    },
+    "Transcript": {
+        "TranscriptId": "D2F8675D-4C56-4EF4-BD05-72F60D4E7EB7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

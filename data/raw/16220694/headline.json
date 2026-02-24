@@ -1,0 +1,71 @@
+{
+    "EventId": 16220694,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 WesBanco Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T22:27:34.667000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "WesBanco Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WSBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T20:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883476607",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "10A01039-E05C-4412-B399-9457CA9B63D3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "02C9102E-D278-4CEC-9F10-BFE190771DD9"
+    },
+    "Transcript": {
+        "TranscriptId": "6E2B8553-DBC5-411A-BFEB-69F21F3848B4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

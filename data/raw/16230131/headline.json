@@ -1,0 +1,48 @@
+{
+    "EventId": 16230131,
+    "EventType": "OtherCorporate",
+    "Name": "Q2 2025 QuickFee Ltd Business Results Presentation",
+    "CountryCode": "AU",
+    "LastUpdate": "2025-01-20T20:13:11",
+    "Duration": {
+        "StartDateTime": "2025-01-20T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-20T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "QuickFee Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QFE.AX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-20T12:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "257FF3A6-D5D2-4007-9BCE-EBCD67E83EE8"
+    },
+    "Transcript": {
+        "TranscriptId": "4D5DC13F-78EA-43AC-BB87-F4B180A5469B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

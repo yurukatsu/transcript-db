@@ -1,0 +1,60 @@
+{
+    "EventId": 16214957,
+    "EventType": "ConferencePresentations",
+    "Name": "EQB Inc at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-01-13T15:03:39.343000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T10:59:00",
+        "StartQualifier": "DateOnly",
+        "EndDateTime": "2025-01-07T10:59:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "EQB Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EQB.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T10:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-01-07T12:59:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91BD2A10-3E33-4C23-BC90-08AF442CFD26"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T12:59:00",
+            "StartQualifier": "DateOnly",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7D835ECA-AED7-41A4-B26E-E3AF428D71E9"
+    },
+    "Transcript": {
+        "TranscriptId": "C951F58E-CD6C-4785-96E3-0ED6245254C9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

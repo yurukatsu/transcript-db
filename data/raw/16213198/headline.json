@@ -1,0 +1,64 @@
+{
+    "EventId": 16213198,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Charles Schwab Corp Winter Business Update",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T12:43:09",
+    "Duration": {
+        "StartDateTime": "2025-01-21T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T14:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A7D8B06C-1809-49D5-B18C-AEF2E8976FD0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Charles Schwab Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SCHW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8E2C0E6C-1076-4F75-982C-3279B92B45D5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "46258A8A-EAB2-4C75-9171-5C18199034AA"
+    },
+    "Transcript": {
+        "TranscriptId": "3DD89B4D-9C58-4907-9268-A2C38E58711C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

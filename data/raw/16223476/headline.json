@@ -1,0 +1,75 @@
+{
+    "EventId": 16223476,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Cullen/Frost Bankers Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T20:03:05",
+    "Duration": {
+        "StartDateTime": "2025-01-30T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E1652575-7020-4E16-8622-691DB4252497",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Cullen/Frost Bankers Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CFR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8777098150",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F60AE31D-BF48-43E8-9C80-467220790848"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8AEA00CA-EC2F-4283-8A13-5636FB071CD6"
+    },
+    "Transcript": {
+        "TranscriptId": "9124C3D8-1A44-4FB5-BDCA-BF0DF80218F4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

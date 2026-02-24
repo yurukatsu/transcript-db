@@ -1,0 +1,64 @@
+{
+    "EventId": 15658162,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Fifth Third Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T15:10:18",
+    "Duration": {
+        "StartDateTime": "2025-01-21T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "163475BC-0A3A-467C-BE5A-578029F655D0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Fifth Third Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FITB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "812C717D-85F5-4B85-B4A1-67FE7B9D9DA2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "24437F25-1ECC-4D57-BBE4-BF163265FCBE"
+    },
+    "Transcript": {
+        "TranscriptId": "7B332F37-1955-4E14-BB7B-5A21442CA703",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

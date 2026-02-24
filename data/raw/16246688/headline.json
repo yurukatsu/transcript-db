@@ -1,0 +1,60 @@
+{
+    "EventId": 16246688,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Banco del Bajio SA Institucion de Banca Multiple Earnings Call",
+    "CountryCode": "MX",
+    "LastUpdate": "2025-02-06T09:15:10.580000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banco del Bajio SA Institucion de Banca Multiple",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BBAJIOO.MX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1477B09D-20E1-4C3B-8671-2DA9F8898F9A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F53CEC29-70FC-4D5B-A926-1DEFE297DC26"
+    },
+    "Transcript": {
+        "TranscriptId": "562DB6B5-B767-4447-86AF-82F801015A06",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

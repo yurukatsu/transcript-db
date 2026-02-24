@@ -1,0 +1,59 @@
+{
+    "EventId": 16239278,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Ujjivan Small Finance Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T19:19:58",
+    "Duration": {
+        "StartDateTime": "2025-01-23T11:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T11:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ujjivan Small Finance Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UJJI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T11:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801259",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AEEBC3D8-E092-4B10-8878-150AEA71FF11"
+    },
+    "Transcript": {
+        "TranscriptId": "EAA48B21-8D73-4759-B4E0-BD6B2805B3A0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16219780,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 SoFi Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-27T14:08:09",
+    "Duration": {
+        "StartDateTime": "2025-01-27T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E4FE4BD9-C220-4E82-AC50-B59A12A30F84",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SoFi Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SOFI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "49CF6E2E-ACFC-43C5-BC08-059E47861799"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F442C66F-206E-4F87-9F29-1A31BAC0EC46"
+    },
+    "Transcript": {
+        "TranscriptId": "EE4A4478-B8B1-4778-BE25-1B9C63201498",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

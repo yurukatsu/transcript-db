@@ -1,0 +1,59 @@
+{
+    "EventId": 16228713,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 South Indian Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-22T20:52:12.320000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "South Indian Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SIBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801144",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "689AC73C-4094-41E9-944A-E52C2AC80E86"
+    },
+    "Transcript": {
+        "TranscriptId": "8C7968E9-271D-48C2-87BC-B0344BFE3D7B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

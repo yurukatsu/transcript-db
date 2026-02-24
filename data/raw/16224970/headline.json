@@ -1,0 +1,64 @@
+{
+    "EventId": 16224970,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Blackstone Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T16:25:10",
+    "Duration": {
+        "StartDateTime": "2025-01-30T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6A56B2A3-F38D-46AA-B81F-FABF3856120F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Blackstone Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91BF2ECE-DD74-4604-AFD5-9AC7AA2546E1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "79AA79ED-D8C1-4728-8768-83EA64A24693"
+    },
+    "Transcript": {
+        "TranscriptId": "AAA67DD5-D6AD-48C6-8370-7FE95FB87868",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16227552,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Commonwealth Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-29T02:29:51.527000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Commonwealth Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FCF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883303181",
+        "Password": "4651379",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F7C19C6-2635-4434-8B5C-39C02910FB01"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "42B31A27-4A4D-4B96-B593-E2B2724759E4"
+    },
+    "Transcript": {
+        "TranscriptId": "E0EBEC66-E2AB-458E-BA66-29C0BEC27522",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

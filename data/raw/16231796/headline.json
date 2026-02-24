@@ -1,0 +1,60 @@
+{
+    "EventId": 16231796,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Vef AB (publ) Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-01-23T13:58:47.247000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Vef AB (publ)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VEFAB.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D8E07D2E-442F-4943-A07C-F46F6CAE3E85"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2CDE77C0-F876-41FA-9A7B-C38BE0E01DDE"
+    },
+    "Transcript": {
+        "TranscriptId": "D856E487-25AB-41E3-9BC1-7C473779AB77",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

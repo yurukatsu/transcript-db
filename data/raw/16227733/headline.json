@@ -1,0 +1,71 @@
+{
+    "EventId": 16227733,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Dynex Capital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-04-22T14:25:38.547000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Dynex Capital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302022",
+        "Password": "1957092",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "836F9CFB-654A-4992-B737-EABC210B17CA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F2F0199-A0BD-4E1B-8B29-67FE13EF2148"
+    },
+    "Transcript": {
+        "TranscriptId": "CEA57CD3-01AF-40C2-98A3-80C7FDFCC66D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

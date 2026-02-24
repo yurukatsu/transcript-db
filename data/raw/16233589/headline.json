@@ -1,0 +1,64 @@
+{
+    "EventId": 16233589,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Credit Acceptance Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T23:42:06.467000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2AFA5E39-D096-43AE-B749-320F6E31E284",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Credit Acceptance Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CACC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-31T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "02143EF4-18A7-4A6D-B659-5064DD2BC060"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-31T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FD0904BB-58C2-4662-BDDD-034E270BA028"
+    },
+    "Transcript": {
+        "TranscriptId": "099750BF-36E7-48AE-A688-CB7EAEE862E3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

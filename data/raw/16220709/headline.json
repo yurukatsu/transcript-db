@@ -1,0 +1,60 @@
+{
+    "EventId": 16220709,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bank of Hawaii Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-22T13:24:23.730000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Hawaii Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9EDCF9FA-A8B7-450C-9466-565099BA664A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1331140F-4CE3-4139-B2C8-22EED33B9534"
+    },
+    "Transcript": {
+        "TranscriptId": "19922367-BF89-46DD-B96F-5F8192C12DE1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

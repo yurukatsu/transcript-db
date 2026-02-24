@@ -1,0 +1,2794 @@
+{
+    "event_id": "16277650",
+    "last_edited": "2025-02-27T20:40:04",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138488274515\nEvent Name: Q4 2024 Nordea Bank Abp Earnings Call\nEvent Date: 2025-01-30T09:00:00 UTC\n\nP: Operator;;\nC: Ilkka Ottoila;Nordea Bank Abp;Head of Investor Relations\nC: Frank Vang-jensen;Nordea Bank Abp;President, Group Chief Executive Officer\nC: Ian Smith;Nordea Bank Abp;Group Chief Financial Officer\nP: Magnus Andersson;ABG Sundal Collier;Analyst\nP: Andreas Hakansson;SEB;Analyst\nP: Namita Samtani;Barclays Investment Bank;Analyst\nP: Hari Sivakumaran;Keefe, Bruyette, & Woods, Inc.;Analyst\nP: Riccardo Rovere;Mediobanca;Analyst\nP: Martin Ekstedt;Handelsbanken;Analyst\nP: Shrey Srivastava;Citigroup, Inc.;Analyst\nP: Bettina Thurner;BNP Paribas Exane;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "ilkkaottoila": {
+                "id": "ilkkaottoila",
+                "first_name": "Ilkka",
+                "last_name": "Ottoila",
+                "company_name": "Nordea Bank Abp",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "frankvang-jensen": {
+                "id": "frankvang-jensen",
+                "first_name": "Frank",
+                "last_name": "Vang-jensen",
+                "company_name": "Nordea Bank Abp",
+                "position": "President, Group Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "iansmith": {
+                "id": "iansmith",
+                "first_name": "Ian",
+                "last_name": "Smith",
+                "company_name": "Nordea Bank Abp",
+                "position": "Group Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "magnusandersson": {
+                "id": "magnusandersson",
+                "first_name": "Magnus",
+                "last_name": "Andersson",
+                "company_name": "ABG Sundal Collier",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andreashakansson": {
+                "id": "andreashakansson",
+                "first_name": "Andreas",
+                "last_name": "Hakansson",
+                "company_name": "SEB",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "namitasamtani": {
+                "id": "namitasamtani",
+                "first_name": "Namita",
+                "last_name": "Samtani",
+                "company_name": "Barclays Investment Bank",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "harisivakumaran": {
+                "id": "harisivakumaran",
+                "first_name": "Hari",
+                "last_name": "Sivakumaran",
+                "company_name": "Keefe, Bruyette, & Woods, Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "riccardorovere": {
+                "id": "riccardorovere",
+                "first_name": "Riccardo",
+                "last_name": "Rovere",
+                "company_name": "Mediobanca",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "martinekstedt": {
+                "id": "martinekstedt",
+                "first_name": "Martin",
+                "last_name": "Ekstedt",
+                "company_name": "Handelsbanken",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "shreysrivastava": {
+                "id": "shreysrivastava",
+                "first_name": "Shrey",
+                "last_name": "Srivastava",
+                "company_name": "Citigroup, Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "bettinathurner": {
+                "id": "bettinathurner",
+                "first_name": "Bettina",
+                "last_name": "Thurner",
+                "company_name": "BNP Paribas Exane",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "ilkkaottoila",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:37",
+                                    "text": "Good morning and welcome to Nordea's fourth-quarter and full-year 2024 results presentation."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:43",
+                                    "text": "I'm Ilkka Ottoila, the Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:46",
+                                    "text": "As usual, we'll start with the presentation by CEO, Frank Vang-Jensen, followed by a Q&A session with Frank and CFO, Ian Smith."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:55",
+                                    "text": "(Event Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:55",
+                                    "text": "With that, I'll leave the stage to our CEO, Frank Vang-Jensen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:13",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:15",
+                                    "text": "Today, we have published our results for the fourth quarter and full year of 2024."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:21",
+                                    "text": "We achieved strong results in 2024."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:24",
+                                    "text": "Nordea is resilient, highly profitable and growing."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:29",
+                                    "text": "The past year has reminded us of how unpredictable the world can be, geopolitical tensions have become part of our everyday reality, including here in the Nordics."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:41",
+                                    "text": "The good news is that inflation has fallen back towards central banks, target levels and policy interest rates are coming down from the peak."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:54",
+                                    "text": "This has brought some welcome relief to households and businesses in our region."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:01",
+                                    "text": "There are also signs that economic activity is picking up and the Nordics may be turning a corner."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:09",
+                                    "text": "At Nordea, we have stayed focused on what matters most, delivering on our priorities and fulfilling our role as a strong and resilient partner for customers, shareholders, and society."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:24",
+                                    "text": "That strength and resilience was evident in our financial results for 2024."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:31",
+                                    "text": "We grew our business with full year income up 3% and at 16.7%, full-year return on equity exceeded 16% for the second year in a row."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:46",
+                                    "text": "Our sustained high profitability reflects the considerable progress we have made since our repositioning in 2019."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:55",
+                                    "text": "Supported by our strategic investments, we have grown the business, driven sustainable efficiencies, improved customer experience, and strengthen our franchise."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:07",
+                                    "text": "Customer satisfaction is also up across the board."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:13",
+                                    "text": "We are on the right path, and I was pleased to see us continue our good performance in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:22",
+                                    "text": "Looking at some of the highlights for the Q4."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:26",
+                                    "text": "Total income was up 1% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:29",
+                                    "text": "The increase was driven by an 8% increase in net fee and commission income and higher net insurance and net fair value results."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:40",
+                                    "text": "Net interest income was resilient in a declining rate environment down only 5%."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:47",
+                                    "text": "Operating profit was up 4% at EUR1.5 billion."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:54",
+                                    "text": "Our return on equity was 14.3% compared with 14.1% in Q4 2023 and impacted by usual seasonality."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:06",
+                                    "text": "Lending and deposit volumes were both up, supported by our acquisition of Danske Bank Norwegian's personal customer and private banking business, which we successfully completed during the quarter."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:21",
+                                    "text": "Mortgage lending grew by 6% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:25",
+                                    "text": "Corporate lending was up 1%."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:27",
+                                    "text": "Retail deposit volumes increased by 5%, while corporate was up 8%, Asset under management continue to grow, increasing by 11% in the quarter."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:41",
+                                    "text": "Cost development in line with our operating plan, our cost-to-income ratio with amortized resolution fees was 48.9%, improving from 50.6% a year earlier."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:56",
+                                    "text": "Credit quality remains solid, net loan losses were EUR54 million or 6 basis points."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:04",
+                                    "text": "Capital generation was strong in the quarter."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:07",
+                                    "text": "We ended with our CET1 ratio at 15.8%, which is 2.2 percentage points above the current regulatory requirement."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:17",
+                                    "text": "Our results and robust capital position supports strong returns for Nordea's shareholders."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:23",
+                                    "text": "And today, our Board of Directors has proposed a dividend of EUR0.94 per share for 2024, an increase of 2 percentage points compared with 2023."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:37",
+                                    "text": "We are targeting a continued market-leading performance in the year ahead."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:42",
+                                    "text": "We expect full year 2025 return on equity to stay above 15%."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:49",
+                                    "text": "With that summary, let's now take a closer look at the results, starting with the income lines."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:59",
+                                    "text": "Net interest income decreased by 5% compared with the strong Q4 of 2023, driven by lower deposit margins."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:08",
+                                    "text": "This was in line with our expectations in the current rate environment, which saw rates decline at a slightly faster pace towards the end of the year."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:18",
+                                    "text": "The decrease was partly offset by higher household lending margins and higher deposit volumes as well as the acquisition in Norway."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:29",
+                                    "text": "We also had a positive impact from our deposit hedging activity of EUR36 million quarter-on-quarter and EUR89 million compared with Q4 2023."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:42",
+                                    "text": "Our deposit hedges are designed to support our net interest income as rates decline."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:48",
+                                    "text": "Our net interest margin for the quarter was 1.73% compared with 1.83% a year ago."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:57",
+                                    "text": "With rates coming down, we expect some increased activity in the lending markets, and there were signs of that during Q4."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:06",
+                                    "text": "We increased mortgage lending by 6% year-on-year with growth of 1%, excluding the acquisition."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:15",
+                                    "text": "The corporate lending market also improved and we increased volumes by 1% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:21",
+                                    "text": "Deposit growth was strong with retail deposits up 5% and corporate deposits up 8%."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:30",
+                                    "text": "Net fee and commission income was strong, growing by 8% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:36",
+                                    "text": "Throughout 2024, our customers focused on strengthening their financial well-being leading to strong demand for our savings and investment products, and we saw this trend continue during Q4."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:51",
+                                    "text": "We also had higher activity in cards and payments."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:55",
+                                    "text": "Savings fee income was supported by higher assets under management, which grew by 11% year-on-year to EUR422 billion."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:06",
+                                    "text": "Net flows were strongly positive amounting to EUR8.5 billion."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:12",
+                                    "text": "In Nordic channels, net flows were EUR 6.1 billion following a not so strong performance in Private Banking and our Life and Pension business."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:24",
+                                    "text": "After some quarters with negative flows in the international channels, we saw a momentum shift in Q4."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:33",
+                                    "text": "We returned to positive net flows of EUR2.4 billion, driven by several large new mandates."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:40",
+                                    "text": "Brokerage and advisory fee income was stable year-on-year."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:47",
+                                    "text": "Net fair value result was up 31% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:51",
+                                    "text": "Customer activity was high, especially in interest rate and foreign exchange hedging products."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:59",
+                                    "text": "Market Making was negative following high volatility in connection with the US election."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:08",
+                                    "text": "Costs were up 1% year-on-year, in line with our plan."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:13",
+                                    "text": "The increase was mainly driven by the strategic investments we are making into, for example, technology, data and AI, digital services, and risk management."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:25",
+                                    "text": "We also had high levels of business activity in the quarter."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:30",
+                                    "text": "As you know, in recent years, we have stepped up our investments in technology and non-financial risk areas such as financial crime prevention and cyber security."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:43",
+                                    "text": "The key aim for these investments is to build a stronger and even more resilient bank and unlock the benefits of our Nordic scale, better customer experience, more business growth, and increased efficiency."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:59",
+                                    "text": "Following a planned step-up in 2024, our investments have now stabilized."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:05",
+                                    "text": "Consequently, for full year 2025, we anticipate modest cost growth of about 2% to 2.5%."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:16",
+                                    "text": "In the fourth quarter, our cost-to-income ratio with amortized resolution fees was 48.9% compared with 50.6% a year earlier."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:29",
+                                    "text": "Nordic households and businesses have felt more pressure on their finances in recent years."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:36",
+                                    "text": "However, our customers have maintained stable financial positions."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:42",
+                                    "text": "We have seen this in our continued low credit losses and strong credit quality."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:48",
+                                    "text": "Q4 net loan losses and similar net results was EUR54 million or 6 basis points, well below the long-term average."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:00",
+                                    "text": "Similar to previous quarters, the losses were driven by a small number of individual corporates from different industries."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:08",
+                                    "text": "We continued to reduce our management judgment buffer releasing EUR21 million during the quarter."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:15",
+                                    "text": "The buffer now stands at EUR414 million in local currencies compared with EUR435 million in Q3."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:27",
+                                    "text": "Our capital generation and our capital position continue to be very strong."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:34",
+                                    "text": "The CET1 ratio stood at 15.8% at the end of the quarter, 2.2 percentage points above our capital requirement."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:44",
+                                    "text": "This was unchanged from Q3 as the impact of the Norwegian acquisition and share buybacks were offset by strong capital generation."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:54",
+                                    "text": "We will continue to deploy capital to drive growth and return excess capital through share buybacks."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:02",
+                                    "text": "As we have said previously, our aim is to trim excess capital by executing smaller and more frequent buyback programs, enabled by our strong capital generation."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:14",
+                                    "text": "The current program will end no later than the February 28, and we are already in close dialogue with the ECB about the next buyback."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:26",
+                                    "text": "Following the strong year, our Board of Directors has proposed a dividend of EUR0.94 per share for 2024 compared with EUR0.92 per share for 2023."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:42",
+                                    "text": "Our four business areas, all performed well in Q4."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:47",
+                                    "text": "In Personal Banking, we drove solid business volumes, supported by good levels of customer activity, especially in savings and investments."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:56",
+                                    "text": "Deposit volumes were up 5% year-on-year in local currencies."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:00",
+                                    "text": "Mortgage Lending also grew and was up 5%."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:04",
+                                    "text": "Our strong volume development included the acquisition of Danske Bank's Personal Banking business in Norway."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:11",
+                                    "text": "The acquisition is a significant step forward for our business in Norway and has boosted our market share from 11% to around 15%."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:23",
+                                    "text": "We have welcomed more than 235,000 new customers to Nordea."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:29",
+                                    "text": "We look forward to serving them with our wide range of financial services driving ancillary growth."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:37",
+                                    "text": "The acquisition has also demonstrated our proven ability to successfully integrate large-scale businesses."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:45",
+                                    "text": "In recent years, we have made several key bolt-on acquisitions to help us accelerate our growth in life insurance, pension and personal and private banking."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:57",
+                                    "text": "Our primary focus is to grow organically, but we will continue to target attractive bolt-on opportunities."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:08",
+                                    "text": "During the quarter, we saw further signs that the Nordic mortgage markets are beginning to gradually recover after a couple of slow years."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:17",
+                                    "text": "Demand for loan promises has increased for consecutive quarters."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:23",
+                                    "text": "Customer use of our digital channels remains high, and in Q4, we saw the number of digital active customers pass 5 million for the first time."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:34",
+                                    "text": "Mobile users and logins both grew by 7% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:14:43",
+                                    "text": "We are continuously expanding our digital offering with the aim of providing an outstanding personalized customer experience."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:52",
+                                    "text": "By the end of this year, we aim for all everyday personal banking needs to be met by our digital services, and we are on track to achieving that."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:06",
+                                    "text": "During Q4, we were also proud to see Nordea named Sweden's Bank of the Year for the first time by Privata Affarer, a leading national financial publication."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:20",
+                                    "text": "Five years ago, we launched a long-term strategic initiative to strengthen our position in the Swedish market."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:28",
+                                    "text": "Since then, we have made great progress, gained more business and market shares."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:37",
+                                    "text": "Total income decreased by 1% due to the lower net interest income."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:15:42",
+                                    "text": "This was partly offset by higher savings income and higher payment and card fee income."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:15:48",
+                                    "text": "Return on allocated equity was 15% compared with 16% a year earlier."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:55",
+                                    "text": "The cost-to-income ratio was 54%, an improvement from 57%."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:02",
+                                    "text": "In Business Banking, customer activity held up well and this supported solid business volumes."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:12",
+                                    "text": "Declining interest rates and falling inflation have provided some relief to SMEs, even if the overall environment has remained challenging."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:23",
+                                    "text": "During the quarter, deposit volumes increased by 4% year-on-year in local currencies."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:16:30",
+                                    "text": "Lending volumes also grew by 1%, and we helped more customers secure funding through the bond market."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:40",
+                                    "text": "During 2024, we continued to invest in improving customer experience."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:16:45",
+                                    "text": "As part of that effort, we have increased the availability of Nordea business center advisers for our small corporate customers."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:16:55",
+                                    "text": "And in Q4, we achieved further improvements in call resolution rates and waiting times."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:03",
+                                    "text": "We also finished onboarding customers in Norway to Nordea business and thereby completing the Nordic rollout of our digital banking platform."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:12",
+                                    "text": "This is very much part of our broader effort to standardize our services and systems across our markets."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:21",
+                                    "text": "Total income for Q4 was down 3% year-on-year, driven by lower net interest income."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:27",
+                                    "text": "This was partly offset by higher income from savings, payments and cards and debt capital markets."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:35",
+                                    "text": "Return on allocated equity was 15%, while the cost-to-income ratio was 43%, an improvement from 45% a year ago."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:45",
+                                    "text": "In Large Corporates & Institutions, overall customer activity was at a good level, supporting growth in both deposits and lending."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:58",
+                                    "text": "The uncertain macroeconomic environment was seen in muted loan market demand during Q4, although we increased our lending volumes by 1% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:10",
+                                    "text": "Deposit volumes were up 12%."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:13",
+                                    "text": "In Investment Banking & Equities, we again delivered a strong performance and maintained our number one Nordic equity capital markets ranking."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:22",
+                                    "text": "Debt capital markets activity remained high and was well diversified across the credit spectrum and currencies."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:32",
+                                    "text": "During Q4, we arranged over 100 transactions, bringing the total for the year to more than 600."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:40",
+                                    "text": "Net interest income was down 7% year-on-year, reflecting the impact of lower interest rates."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:45",
+                                    "text": "The decrease was partly offset by the higher business volumes."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:51",
+                                    "text": "Customer activity overall remained high, exceeding the level seen in Q4 2023."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:19:01",
+                                    "text": "We saw robust demand for hedging products driven by both market volatility and event-driven transactions."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:19:08",
+                                    "text": "Market Making was negative for the quarter."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:19:12",
+                                    "text": "Total income was also down 7%, while return on allocated equity was 15% compared with 16% and a year ago."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:24",
+                                    "text": "The cost-to-income ratio was 41% compared with 40% a year ago."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:32",
+                                    "text": "In Asset and Wealth Management, we finished the year on a strong note."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:37",
+                                    "text": "We continued positive momentum in our Private Banking business."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:42",
+                                    "text": "In 2024, we grew in private banking strongly in all home markets, supported by strong customer relationships and the onboarding of new customers."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:55",
+                                    "text": "Nordic net flows were very strong at EUR6.1 billion for the quarter."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:20:01",
+                                    "text": "Asset under management grew 11% year-on-year, bringing the total to EUR422 billion."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:20:08",
+                                    "text": "Net flows followed an increasing positive trend throughout 2024."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:13",
+                                    "text": "This reflected both growing confidence among clients and effective business execution."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:20",
+                                    "text": "In international channels, we were back to generating positive strong flows."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:26",
+                                    "text": "During the quarter, we managed to win several large mandates for our global and European equity strategies."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:33",
+                                    "text": "Total net flow was EUR2.4 billion."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:39",
+                                    "text": "Our very good performance as an asset and wealth manager is well recognized."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:47",
+                                    "text": "Nordea is a Nordic number one for overall performance in the latest Prospera survey."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:53",
+                                    "text": "We were also recognized as the best private bank both in Sweden and in the Nordics overall in Professional Wealth Management's annual awards."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:21:05",
+                                    "text": "Performance in our Life Insurance and Pension business was solid with gross written premiums reaching EUR3.1 billion compared with EUR2.3 billion a year ago."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:21:21",
+                                    "text": "For 2024 as a whole, premiums totaled nearly EUR12 billion, up 36% from a year earlier, demonstrating our strong expansion in this market."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:21:34",
+                                    "text": "Total income was up 14%, driven by higher assets under management and higher net insurance result."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:21:43",
+                                    "text": "Return on allocated equity was 32%, up from 27% a year earlier."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:50",
+                                    "text": "The cost-to-income ratio improved by 11 percentage points to 45%."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:58",
+                                    "text": "In summary, this was another strong quarter, rounding off another successful year for Nordea."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:05",
+                                    "text": "I'm grateful to our employees for their hard work and dedication throughout the year."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:12",
+                                    "text": "I would also like to thank our customers and shareholders for their continued support and cooperation."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:22:21",
+                                    "text": "We enter 2025 as one of the top-performing universal banks in Europe, targeting further strong financial performance."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:31",
+                                    "text": "We expect our full year 2025 return on equity to stay above 15%."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:42",
+                                    "text": "Much of Nordea's strength and resilience today is built on the foundations we started laying five years ago."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:52",
+                                    "text": "Since then, we have made significant progress in key priority areas."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:58",
+                                    "text": "Our profitability has reached a new higher level driven by lasting operational efficiencies and supported by our well-diversified business model."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:09",
+                                    "text": "To build on this progress, we have recently refined our setup including forming a dedicated group technology unit to accelerate our technology data and AI efforts."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:23",
+                                    "text": "We have also just strengthened our group leadership team with four key appointments."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:23:30",
+                                    "text": "I'm very happy about the strong team we have assembled."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:23:35",
+                                    "text": "My colleagues and I will drive Nordea's next phase of development with energy, determination, and very high ambition."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:48",
+                                    "text": "We are now in the final year of our current strategy period."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:53",
+                                    "text": "Later this year, we will provide an update on our strategy for the next phase, 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:03",
+                                    "text": "This will emphasize continuity with our current strategy, building on the successful development of recent years."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:12",
+                                    "text": "We will host the Capital Markets Day where we will share the concrete steps we are taking to: one, outgrow the market; two, continue delivering market-leading return on equity; and three, deliver superior earnings per share growth."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:29",
+                                    "text": "Our growth plans will be built on both organic growth opportunities and Nordic bolt-on acquisitions to further drive growth."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:38",
+                                    "text": "To take Nordea to the next level, we will also leverage competitive advantages that are uniquely ours, the power of our Nordic scale."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:50",
+                                    "text": "All the past five years, we have simplified our structure, cutting through the complexity of operating four businesses across four countries."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:02",
+                                    "text": "Now we are entering a new era focused on turning our scale into a clear competitive edge, one that enables us to deliver the best customer experiences, and one that is an engine for growth, cost efficiency and long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:24",
+                                    "text": "This is an exciting time for Nordea."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:27",
+                                    "text": "At our Capital Markets Day, we will show how we are positioning ourselves to make the most of the opportunities ahead."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:36",
+                                    "text": "And in the meantime, we will continue to build on the strong momentum we have achieved so far."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:45",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ilkkaottoila",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:46",
+                                    "text": "We're now ready for Q&A."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:52",
+                                    "text": "And as a courtesy of others on the call, could you please limit yourself to two questions maximum."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:26:28",
+                                    "text": "Operator, please go ahead."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:26:30",
+                                    "text": "(Operator Instructions) Magnus Andersson, ABGSC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "magnusandersson",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:52",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:54",
+                                    "text": "Two questions."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:55",
+                                    "text": "First of all, on capital."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:58",
+                                    "text": "You stated there you are in talks with ECB about another share buyback program, although you have one month left of the current one, which is good."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:27:11",
+                                    "text": "But I was just wondering, when do you intend to be at your 150-basis point management buffer."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:27:18",
+                                    "text": "You are still quite significantly above that, for how long really do you think you will remain in this position?"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:27:29",
+                                    "text": "And secondly, just on costs there and the cost guidance, how we should think about the headcount outlook, whether there are any synergies to be realized from the acquisition you made in Norway, for example?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:27:45",
+                                    "text": "That's my two questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:27:48",
+                                    "text": "Good morning, Magnus."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:27:49",
+                                    "text": "It's Ian here."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:51",
+                                    "text": "So as you pointed out, we have, I think, a healthy margin to our management buffer requirement."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:28:01",
+                                    "text": "I think realistically, we're always going to be a little bit above that, just the sort of puts and takes of managing the capital position quarter-on-quarter."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:28:11",
+                                    "text": "But you can be assured that we're always keeping an eye on our strong capital generation, and as we've said quite often, when we don't have the opportunity to deploy that for growth, we look closely giving it back to shareholders."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:28:28",
+                                    "text": "So we'll continue to work at that."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:28:29",
+                                    "text": "We don't have a particular timetable in mind."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:28:34",
+                                    "text": "But Nordea will not sit on high levels of excess capital."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:28:39",
+                                    "text": "And then on headcount and FTE and particularly the context of cost guidance, we have grown our FTE over the last year or two, particularly in the areas of technology, where we have invested heavily and in financial crime prevention where we've increased our resources substantially."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:29:03",
+                                    "text": "The Norway acquisition brought around 300 new colleagues, and our view is that, obviously, our strict cost control depends on managing our FTE count very tightly."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:29:20",
+                                    "text": "I think we do have opportunities."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:29:23",
+                                    "text": "First of all, we have said that our -- the pace of our investments, the scale of our investments has leveled off."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:29:30",
+                                    "text": "We do see opportunities using technology and particularly exploring some interesting opportunities around AI to manage down the resources in financial crime prevention."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:29:44",
+                                    "text": "I think that's a choice area for automation."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:29:47",
+                                    "text": "And then in terms of Norway, one of the real attractions of that transaction was we brought over the number of people that are needed to service the customers."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:29:56",
+                                    "text": "So the big opportunities for us, I think, are to continue to manage the pace of our investment and as we've indicated, we don't expect to see significant increases from here and then deliver efficiencies through technology, and financial crime prevention is a key area for that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:30:17",
+                                    "text": "Andreas Hakansson, SEB."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andreashakansson",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:30:27",
+                                    "text": "First question, if I look on the divisions, the loan losses actually moved up quite sharply in Retail Banking, Finland and also Business Banking in Denmark, and could you tell us a little bit about was it anything in particular in Denmark?"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:30:52",
+                                    "text": "Did we see any green projects that causes problem?"
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:30:56",
+                                    "text": "Or what's driving that?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:30:57",
+                                    "text": "That's my first question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:31:00",
+                                    "text": "I will take."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:31:02",
+                                    "text": "Yeah, so good morning, Andreas."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:31:05",
+                                    "text": "I guess, in Personal Banking in Finland tends to be overall, on average, a little higher than other places."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:31:15",
+                                    "text": "We have a broader mix of lending in Finland, nothing untoward going on in there."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:31:21",
+                                    "text": "And in Business Banking in Denmark, as we say, Business Banking is the area where we have seen a small handful of individual provisions."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:31:30",
+                                    "text": "They relate to very particular circumstances, a small number of customers, and they're quite specific."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:31:37",
+                                    "text": "And in Denmark, that's been the case."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:31:41",
+                                    "text": "It isn't related to green or renewable or other things."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:31:45",
+                                    "text": "It's normal course of business."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:31:47",
+                                    "text": "And in a couple of situations where we've just had -- we've had the customer circumstances deteriorate."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:31:54",
+                                    "text": "So nothing particular to note there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andreashakansson",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:31:57",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:31:58",
+                                    "text": "And then if I look at your -- if I'm looking at slide 20 where you give us some color on your hedge, and you had a meeting -- a public meeting on December 20, when you gave some guidance or steering to the NII of 2025."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:32:17",
+                                    "text": "Could you maybe help us a little bit with outlook for NII?"
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:32:20",
+                                    "text": "And I read on the bottom of page 20, is it correct that you assume that Finnish rates are going to be 2.25% by the end of 2025."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:32:30",
+                                    "text": "So do you expect ECB to stop at 2.25%?"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:32:34",
+                                    "text": "I mean we expect 1.5%."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:32:35",
+                                    "text": "So just clarify that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:32:38",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:32:38",
+                                    "text": "So sure."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:32:41",
+                                    "text": "And I think making sure we're clear on NII outlook is really important."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:32:47",
+                                    "text": "Your very specific question on the rate, we don't try to guess the market."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:32:52",
+                                    "text": "I think the latest reading on market expectations was 2.25%."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:32:56",
+                                    "text": "And I know that there are some people that speculate could it be lower than that."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:33:01",
+                                    "text": "Let's see."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:33:02",
+                                    "text": "We're taking a market implied rate, and we see that at 2.25%."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:33:07",
+                                    "text": "So '25 NII."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:33:12",
+                                    "text": "I guess we've updated our NII sensitivity disclosures, given a little bit more detail around the hedge."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:33:20",
+                                    "text": "And hopefully, you can see now the strong support that the hedge will give us in 2025 and particularly relative to peers."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:33:30",
+                                    "text": "But the main thing that's going to impact, obviously, is rate path."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:33:34",
+                                    "text": "And I guess our disclosed sensitivity says that around 100 basis points reduction in average Nordic policy rates will probably have a gross impact of EUR600 million to EUR700 million on NII."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:33:50",
+                                    "text": "And I think that expectation holds, and that's really the starting point when you're thinking about development of NII next year."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:34:02",
+                                    "text": "The other things that play into the mix, obviously, are volumes, competition, margins, those kinds of things."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:34:09",
+                                    "text": "And to remind you of a couple of specific Nordea items, we have a hedge, obviously, and we also have a positive impact from the acquisition in Norway that will help support NII."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:34:25",
+                                    "text": "But I think those are the key moving parts in terms of just thinking about development for next year."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:34:32",
+                                    "text": "I have to say, just looking at the various estimates and things like that, there's probably a couple of outliers in consensus expectations."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:34:39",
+                                    "text": "But I think generally, people are understanding that the front-loading of rate cuts and in particular, we expect to see another couple coming through in Q1."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:34:49",
+                                    "text": "So probably a similar rate impact and deposit margin impact to what we saw in Q4."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:34:56",
+                                    "text": "People are generally, I think, getting to the right place, as I say, with a couple of outliers."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:35:00",
+                                    "text": "But that's the overall picture for '25 NII."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andreashakansson",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:35:05",
+                                    "text": "That's perfect."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:35:06",
+                                    "text": "Just following up on what you said there that Norway is helping you."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:35:09",
+                                    "text": "Is it fair to say that the Norwegian loan book that actually came over finally was a bit smaller than you expected in the beginning?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:35:17",
+                                    "text": "Yes, it was."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:35:18",
+                                    "text": "We saw quite a lot of aggressive competition driving churn in the first nine months of 2024 when it was under the seller's stewardship."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:35:31",
+                                    "text": "So it was a little bit smaller than we had anticipated."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:35:35",
+                                    "text": "But I think the bright spots there are that the customers that moved were very low margin."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:35:42",
+                                    "text": "We're really happy with the 235,000 customers that have joined Nordea."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:35:47",
+                                    "text": "And I think that's a really strong start to the year for our business in Norway."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:35:51",
+                                    "text": "And of course, just to add, Andreas, a big upside dressing up the customers with all their needs, right?"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:36:00",
+                                    "text": "It's to some extent, sort of like monoline business."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:36:05",
+                                    "text": "And the work is ongoing now to really make them or change them to be relationship customers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andreashakansson",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:36:14",
+                                    "text": "No, it was quite monoline when it was at Danske for sure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:36:28",
+                                    "text": "Namita Samtani, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:36:38",
+                                    "text": "My first question is, which part of the Nordea franchise do you think is struggling?"
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:36:43",
+                                    "text": "And what are you doing to fix it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:36:45",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:36:45",
+                                    "text": "It's Frank."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:36:46",
+                                    "text": "So I don't think that we have any business that is directly struggling, but remember, we have four business areas, four countries."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:36:56",
+                                    "text": "And then we have two Nordic businesses; one that is called Private Equity and Institutions and then one that is our Asset Management International business."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:37:12",
+                                    "text": "So 18 businesses."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:37:14",
+                                    "text": "If we focus on the Nordic parts and exclude the Private Equity and the International Asset Management, they are all doing well."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:37:24",
+                                    "text": "I think the key question is about how well are they growing?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:37:30",
+                                    "text": "And some are growing very, very fine, outgrowing the market."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:37:34",
+                                    "text": "Sweden is such an area where we are doing very well."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:37:37",
+                                    "text": "I'm very pleased with the core businesses that we have there."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:37:42",
+                                    "text": "And then there would be some others that are a little bit too slow on growth."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:37:51",
+                                    "text": "And for that, we have, of course, close discussions with both the business area head and the country leading that business."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:37:59",
+                                    "text": "So I do think that we do very much understand where we want to speed up somewhat."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:38:04",
+                                    "text": "And where we are having good progress and good speed, it's just about supporting them to do even better."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:38:12",
+                                    "text": "So yeah, I think that will be my general question."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:38:17",
+                                    "text": "But of course, needless to say, there are two countries in which we have subscale to rest of the Nordics and that is in Norway and in Sweden."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:38:24",
+                                    "text": "And there's no reason for why we should not become significantly bigger over time."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:38:28",
+                                    "text": "It just takes time."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:38:30",
+                                    "text": "Then we have a 30% market share in Finland."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:38:35",
+                                    "text": "And here it's more about defending and then refining continuously the business and growing where we can."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:38:42",
+                                    "text": "And then Denmark is -- it's a balance, I would say, it's -- we expect a good growth, strong growth within private banking."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:38:53",
+                                    "text": "We are strong within LC&I."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:38:56",
+                                    "text": "We are probably losing a little bit on the front book market share within the two sort of like more broad businesses, but our ambition is to change that over time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "namitasamtani",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:39:11",
+                                    "text": "And my second question, I just wanted to ask on the risk-weighted assets."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:39:16",
+                                    "text": "So consensus has been growing 8% in 2026 versus the 2024 reported number."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:39:23",
+                                    "text": "I know there's Basel IV, but doesn't that seem like quite a lot of growth considering you might also get some offset from the corporate model or has the thinking on that changed?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:39:34",
+                                    "text": "Morning, Namita."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:39:36",
+                                    "text": "No change in thinking on our corporate models."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:39:42",
+                                    "text": "At the moment, we're assuming no benefits and let's see what happens."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:39:47",
+                                    "text": "The application is on schedule for a submission next year, and we should hear some news later in '26 on that."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:39:54",
+                                    "text": "So in terms of the drivers of real inflation, you've really only got two things that are in there."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:40:02",
+                                    "text": "First is the impact of Basel IV, which we've previously disclosed, and then volume growth."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:40:11",
+                                    "text": "It may be that the market is thinking about timing of some of the real reductions that we would expect to see from making improvements in our retail models, the ones we talked about before."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:40:29",
+                                    "text": "But we can certainly look into that in a bit more detail and come back to you on it."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:40:33",
+                                    "text": "But no, the key contributors that people should be thinking about are some small inflation from the implementation of Basel IV and just general volume growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:40:58",
+                                    "text": "Hari Sivakumaran, KBW."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harisivakumaran",
+                            "segments": [
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:41:06",
+                                    "text": "I've got two questions on Slide 20, the rate sensitivity."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:41:12",
+                                    "text": "I can see you're using a power shift assumption in the rate sensitivity."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:41:18",
+                                    "text": "I'm wondering, just because it's possible for the first time in a while that we may actually have a steeper yield curve and a higher long end, how might that impact the sensitivity?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:41:30",
+                                    "text": "I imagine it's helpful for the deposit hedge."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:41:33",
+                                    "text": "Maybe year one is too early, but possibly for years two to three."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:41:38",
+                                    "text": "So any color on that would be helpful."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:41:40",
+                                    "text": "And then my second question is just on the country allocation of the deposit hedge."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:41:47",
+                                    "text": "How are you doing that?"
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:41:48",
+                                    "text": "Is that related to the retail transaction accounts?"
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:41:52",
+                                    "text": "So any help with that would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:41:55",
+                                    "text": "Morning, Hari."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:41:57",
+                                    "text": "So first of all, in terms of yield curve steepening, I think broadly, that's a welcome development."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:42:04",
+                                    "text": "It sort of indicates the people's expectations are that things might normalize somewhat, which I think is welcome."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:42:13",
+                                    "text": "Overall, in our core business, we don't expect to see much impact."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:42:19",
+                                    "text": "Quite a lot of our businesses is swapped to short-term rates anyway."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:42:24",
+                                    "text": "And so, as you point out, I think you might see some small benefit is in the deposit hedge and how that rolls."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:42:36",
+                                    "text": "But broadly speaking, we're not expecting a dramatic impact or benefit in the core business."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:42:45",
+                                    "text": "And yes, you're right."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:42:48",
+                                    "text": "I mean, the way we create, manage our deposit hedge is driven by the shape of the deposit books in each of the countries."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:43:00",
+                                    "text": "And so, we thought it would be helpful to provide some additional disclosure on the balance of that."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:43:06",
+                                    "text": "First of all, I think to show that we're relatively stable over time."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:43:10",
+                                    "text": "We've always said that the deposit hedges are principally a risk management tool, and we don't play tunes on it."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:43:18",
+                                    "text": "And then if you look at the distribution, you will see that, for example, the smallest volumes relate to Norway, where we have the lowest proportion of transaction account balances in the deposit base and the highest, the opposite of that is in Finland, where we have the strongest contribution from transaction accounts in the deposit mix."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:43:40",
+                                    "text": "So that's really what accounts for the currency shape of the hedge."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:43:48",
+                                    "text": "And I hope it's helpful that we've given a bit more information this time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:44:13",
+                                    "text": "Riccardo Rovere, Mediobanca."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "riccardorovere",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:44:15",
+                                    "text": "On loan growth, the volumes across the group seems to be fairly stable over the past few quarters aside from the acquisitions in Norway."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:44:27",
+                                    "text": "Is there any particular rate level that you think could fuel again loan growth 2% or whatever number you may have in mind?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:44:39",
+                                    "text": "And how is your thinking about the potential threats of US reducing tariffs across the board?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:44:49",
+                                    "text": "This is my first question."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:44:51",
+                                    "text": "And the second question I have is, is there any area of the group where you think you might eventually be, if I may say, subscale that you would love to get bigger than you are today?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:45:05",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:45:08",
+                                    "text": "Should I start, Ian?"
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:45:09",
+                                    "text": "So hi and good monring, it's Frank speaking."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:45:11",
+                                    "text": "So I think it's difficult to say exactly what the rate levels -- what rate level would trigger an accelerated or significant accelerated speed on the lending or the volume growth in the market."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:45:28",
+                                    "text": "But what we are seeing now is that it is building up."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:45:31",
+                                    "text": "So we see for the third consecutive quarter, we see, for example, within mortgages, that the number of loan applications where you are asking for a loan commitment buying a new home is increasing."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:45:45",
+                                    "text": "And there is more activity in the markets, and we do see a pickup here in the last part of the year."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:45:54",
+                                    "text": "So we are seeing an adjustment now the relief coming from lower inflation, lower Central Bank rates is starting to help customers and privates and corporates."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:46:09",
+                                    "text": "So I would say that I would be very surprised if the growth will not come up this year."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:46:15",
+                                    "text": "And it actually looks -- from a sort of fundamental economic perspective, it looks quite promising."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:46:24",
+                                    "text": "Then we do have the uncertainty driven by the geopolitical tensions that we do see across the world."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:46:32",
+                                    "text": "And that is, of course, a drag on sort of confidence and how that interlink and how it will play out is very difficult to forecast."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:46:42",
+                                    "text": "But I'm confident at least that the growth will increase, the activity in the market will increase."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:46:52",
+                                    "text": "There will be a lot of need for investments, and no matter it's more defensive or more sort of like proactive driven initiatives."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:47:00",
+                                    "text": "And we are just in the middle of it and are very well positioned."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:47:04",
+                                    "text": "So overall, I think we are clearly the strongest across the Nordics in most markets."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:11",
+                                    "text": "Then when there's no growth, there is also a very harsh competition on the limited growth in the market, and that is what you have been seeing through this year."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:47:20",
+                                    "text": "We could create more growth on volumes and thereby income tomorrow, if wanted."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:47:26",
+                                    "text": "But then you will jeopardize some of our profitability."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:47:31",
+                                    "text": "So it is about not doing too many in our way -- view short-term stupid decisions as it will just have a negative or adverse impact on our returns."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:47:43",
+                                    "text": "So it is a continuous balance, and I think we have that balance fine."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:47:47",
+                                    "text": "I would like to grow a bit more, and I think that we will show you that will happen this year."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:47:53",
+                                    "text": "So honestly, we want to be bigger in Norway."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:47:57",
+                                    "text": "We want to be bigger in Sweden."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:47:58",
+                                    "text": "We want to be bigger in Denmark."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:48:01",
+                                    "text": "And in Finland, it is about organic growth primarily as we are a 30% market share bank."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:48:06",
+                                    "text": "So it is difficult for us to get support to acquisitions."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:48:11",
+                                    "text": "But sort of like we have so much more upside, and we will deliver on that one."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:48:18",
+                                    "text": "And we know where it should be delivered, and we know how it should be delivered."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:48:22",
+                                    "text": "And we are basically quite far in the plans on how to do it."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:48:29",
+                                    "text": "What was the last question you asked?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:48:31",
+                                    "text": "That was about how trade tariffs will potentially impact the companies and thereby, I guess, Nordea, that's a very tricky question."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:48:41",
+                                    "text": "And I don't think we have a very firm answer to that."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:48:44",
+                                    "text": "And I think the ones that say that they have it are sort of like are wrong as it's a very complicated question."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:48:52",
+                                    "text": "So I think I will say that the Nordics are open economies."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:48:57",
+                                    "text": "We have been used -- our companies, our corporates have been used to find their ways, being agile, adjust."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:49:07",
+                                    "text": "And the reasons for that is that the home countries or home markets are very limited size-wise."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:49:13",
+                                    "text": "But yet, we have built very successful large corporates and of course, some of them will get some sort of like headwind -- immediate headwind if there are heavy tariffs sort of like put on sort of like Europe."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:49:29",
+                                    "text": "But on the other hand, it's not that we don't do anything."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:49:32",
+                                    "text": "It's not that we find our way forward."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:49:35",
+                                    "text": "It's not about Europe starts to wake up now and of course, don't want to be played around with by US"
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:49:41",
+                                    "text": "So I must say that when you look at the path, when you look at sort of the wake-up call Europe has gotten, when you look at the strength of the Nordic corporates and the Nordic economies, we will come through this in a nice way."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:49:55",
+                                    "text": "Will it take a lot of sort of like brain resources and think through?"
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:49:58",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:49:59",
+                                    "text": "But the Nordics are much, much stronger than many believes."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:50:04",
+                                    "text": "It's just look at the data."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "riccardorovere",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:50:08",
+                                    "text": "Thanks, Frank."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:50:09",
+                                    "text": "Just a quick follow-up, if I may."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:50:11",
+                                    "text": "Do tariffs or a tariff scenario have any -- or are they somehow embedded in any of your expected loss PDs and GDs and things like that at the moment in your internal models?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:50:34",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:50:34",
+                                    "text": "I mean our internal models, Riccardo, are driven by sort of broad macro parameters."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:50:39",
+                                    "text": "So to the extent that those change and are driven by actions such as tariffs and other things, obviously, then they would find their way into models and model assessments that way."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:50:53",
+                                    "text": "So I think it's implicit."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:50:55",
+                                    "text": "But what we do is certainly seek to understand where our customers are exposed and what's happening on a macro basis."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:51:06",
+                                    "text": "But as Frank's highlighted, it's really quite difficult to know what might be done, what the response might be and how that feeds through."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:51:14",
+                                    "text": "So very difficult to call at the moment."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:51:16",
+                                    "text": "So it comes through into our various models indirectly through the different parameters, and then we look at scenarios."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:51:26",
+                                    "text": "But that's not really a scenario right now that looks like a very big problem."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:51:30",
+                                    "text": "So of course, it will be problematic, but I guess that goes for all, but nothing that really concerns us, honestly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:51:48",
+                                    "text": "Martin Ekstedt, Handelsbanken."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinekstedt",
+                            "segments": [
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:51:58",
+                                    "text": "So just following up on Andreas's question on the acquisition of Danske's Norwegian business."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:52:03",
+                                    "text": "And just to put some numbers on this."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:52:05",
+                                    "text": "So page 11 in the presentation states that you have a EUR2.2 billion increase in RWA mainly due to the Norwegian acquisition."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:52:15",
+                                    "text": "But Danske, I believe, initially announced what equates to roughly EUR5 billion of RWA being in scope."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:52:22",
+                                    "text": "So some of these effects in between here due to differences in risk-weighting approaches, et cetera?"
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:52:28",
+                                    "text": "Or is this all customer-driven, i.e., in excess of 50% of the volume disappeared between signing and closing?"
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:52:34",
+                                    "text": "That was my first question."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:52:36",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:52:37",
+                                    "text": "So good morning, Martin."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:52:39",
+                                    "text": "I mean, I haven't paid close attention to Danske's disclosures on this, but I suspect that there was substantial volume attrition which may well account for part of that difference in REA."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:52:57",
+                                    "text": "We've also seen a small increase in risk weights across the board in Norway for retail business that drives where we mark our portfolio."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:53:14",
+                                    "text": "So I suspect the answer is in whatever happened in Danske rather than anything else."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "martinekstedt",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:53:22",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:53:22",
+                                    "text": "And then secondly, if I could linger in Norway a little bit, please."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:53:28",
+                                    "text": "So you mentioned this acquisition as being supportive of NII in Norway."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:53:33",
+                                    "text": "Going forward, if I look at the Personal Banking segment in Norway, NII is down 15% on Q2 and 8% on Q3, I believe."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:53:42",
+                                    "text": "And if I look at a close large cap banking peer in Norway, they don't seem to see the same dynamic at the moment at least for Q3."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:53:53",
+                                    "text": "Does this come down to differences in funding mix?"
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:53:55",
+                                    "text": "Or is it more around customer behavior in Norway?"
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:53:58",
+                                    "text": "And then how helpful do you think the acquisition that you did for Danske business now will be in the near term and stabilizing this development?"
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:54:06",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:54:07",
+                                    "text": "So there's a couple of things that might make us look slightly different to some of our peers."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:54:14",
+                                    "text": "One is that, as you've highlighted, funding mix that has a bit of an impact on margin."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:54:22",
+                                    "text": "We've also seen some fairly aggressive back in Q3, this was activity in the market from some of the savings banks that also put some pressure on margins."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:54:34",
+                                    "text": "And then there is a specific item in our business in Q4."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:54:41",
+                                    "text": "We took into consideration an increase in deposit guarantee fees that came from the higher deposit portfolio that came through with the acquisition."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:54:54",
+                                    "text": "And that was a headwind in Q4 that won't reappear in Norway."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:55:01",
+                                    "text": "So look, overall, we've increased our market share in mortgages from 11% to 15%."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:55:09",
+                                    "text": "We will see a very helpful contribution to NII in Norway from the acquisition."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:55:17",
+                                    "text": "And as Frank said earlier, these were monoline customers in Danske, partly because Danske didn't have the capacity to offer the full range of products and also there were restrictions under the union distribution agreement."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:55:37",
+                                    "text": "That union distribution agreement is no longer in place."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:55:40",
+                                    "text": "We have full access to the customer base, and we can provide the full range of Nordea products."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:55:47",
+                                    "text": "So that's what makes it really interesting for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:56:09",
+                                    "text": "Shrey Srivastava, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreysrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:56:11",
+                                    "text": "My first one, and apologies if you covered this earlier, I joined a bit late, how much of the EUR24 million quarter-on-quarter treasury gain is one-off?"
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:56:20",
+                                    "text": "And could you like size this up to other one-off impacts in the quarter, including the Norwegian one you just mentioned?"
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:56:26",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:56:28",
+                                    "text": "So Q4 NII came in a little bit stronger than anticipated, both in terms of what Nordea expected, but also in relative terms."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:56:39",
+                                    "text": "Part of that was we saw some short-term funding benefits coming through on the treasury side."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:56:45",
+                                    "text": "We don't think of those as part of the run rate going forward."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:56:49",
+                                    "text": "So I wouldn't be baking them into Q1 expectations in any way."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:56:57",
+                                    "text": "In terms of other one-offs and things, we mentioned the Norway deposit guarantee fee."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:57:05",
+                                    "text": "Nothing else really in there."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:57:08",
+                                    "text": "We saw policy rates coming down."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:57:12",
+                                    "text": "So average policy rates are around 40 basis points lower."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:57:17",
+                                    "text": "With current expectations on rate cuts, I think you'll see something similar in Q1."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:57:23",
+                                    "text": "And we saw some benefit from volumes."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:57:28",
+                                    "text": "We had good deposit growth as well as the impact of the Norway acquisition."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:57:32",
+                                    "text": "So fundamentally, I think the treasury performance, short-term funding benefits, we don't see that as part of the run rate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreysrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:57:44",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:57:44",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:57:45",
+                                    "text": "And my second question, a bit more conceptual."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:57:50",
+                                    "text": "Has the change in the UniCredit total credit agreement in Denmark affected your proclivity to look at M&A opportunities in the region?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:58:03",
+                                    "text": "Not specifically, I think."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:58:04",
+                                    "text": "We have always had the ambition to add growth to our organic growth through buybacks, also through bolt-on acquisitions."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:58:20",
+                                    "text": "And I think we have done in average once a year."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:58:26",
+                                    "text": "Denmark is an interesting country."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:58:28",
+                                    "text": "It's still interesting."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:58:29",
+                                    "text": "We are running a very sort of like solid, well-performing profitable business."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:58:34",
+                                    "text": "And if something come for sales, as I have been saying previously also in public, we're, of course, interested in acquisitions in Denmark as well."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:58:45",
+                                    "text": "So -- and bolt-on acquisitions would be a tool that we will continue to use."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ilkkaottoila",
+                            "segments": [
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:58:58",
+                                    "text": "Thanks, and operator, we'll take the last question now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:59:01",
+                                    "text": "Bettina Thurner, BNP Paribas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bettinathurner",
+                            "segments": [
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:59:21",
+                                    "text": "I had two quick ones on -- one on the structural hedge."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:59:28",
+                                    "text": "Thanks a lot for the new disclosure."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:59:29",
+                                    "text": "It's really helpful."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:59:30",
+                                    "text": "I just wondered on the impact that you show for '25 and '26 for the help that you get from the deposit hedge, if rate cuts would come in faster than expected, how much of a change would that be to that sensitivity, not in numbers, but just to give a feeling whether quite a lot of your structural hedge is maybe at the shorter end of the curve allocated?"
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:59:57",
+                                    "text": "And then on the second question on M&A, I was just interested whether you -- the areas that you have in mind for bolt-on acquisitions are the ones that you highlighted as maybe being slower growing or whether you just look at everything that comes to the table at the moment?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "01:00:14",
+                                    "text": "Ian, take the first one, and then I'll take the second one, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "iansmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L459",
+                                    "time": "01:00:16",
+                                    "text": "Morning, Bettina."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "01:00:17",
+                                    "text": "I don't think you'd see a dramatic change in hedge support or development."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "01:00:25",
+                                    "text": "Perhaps at the margin, if we saw faster rate cuts, you might see a little bit of a pull forward of the benefit, but nothing dramatic."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "01:00:33",
+                                    "text": "The hedge volumes are reasonably evenly distributed."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "01:00:39",
+                                    "text": "So nothing to look out for there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "frankvang-jensen",
+                            "segments": [
+                                {
+                                    "sync_id": "L464",
+                                    "time": "01:00:45",
+                                    "text": "And on the M&A, I would say that's quite obvious, as I mentioned."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "01:00:50",
+                                    "text": "So we are positive to M&A, bolt-on M&As, meaning not transforming our business, but doing it even stronger and bigger across the Nordics in all countries."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "01:01:04",
+                                    "text": "It's just that in Finland, where we have a very high market share, it is more difficult for antitrust reasons or to get a support for that."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "01:01:15",
+                                    "text": "But there are still areas in which we can strengthen and grow inorganically."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "01:01:21",
+                                    "text": "Else it would be retail what will strengthen our business and make it even bigger within retail across the board will be interesting to look into."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "01:01:33",
+                                    "text": "It is wealth, private wealth, meaning private banking, and wealth in general."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "01:01:40",
+                                    "text": "It is Life and Pension in which we have grown latest in Denmark, acquiring Topdanmark Life and now Nordea Pension."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "01:01:49",
+                                    "text": "And then there would be in the SME business, but with a very firm eye on the risk's profile, the current or the business we might acquire is run."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "01:02:04",
+                                    "text": "So the other ones are much easier from a risk perspective."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "01:02:08",
+                                    "text": "Corporate can be strong."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "01:02:10",
+                                    "text": "It can be very helpful, but it also brings a higher risk."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "01:02:14",
+                                    "text": "And we don't want to jeopardize the risk level, the low risk level of Nordea."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "01:02:18",
+                                    "text": "So I would say that there is actually a massive upside, but of course, that needs two to tango."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "01:02:26",
+                                    "text": "And we do know who we would like to dance with."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "01:02:36",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "01:02:36",
+                                    "text": "Thank you so much for great questions and a good dialogue."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "01:02:42",
+                                    "text": "And as you understand, we think that we have a very strong start or entrance to the year."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "01:02:51",
+                                    "text": "And later this year, we will update you on our strategic update at the Capital Markets Day, and there is really about trying to make you understand what are the levers and what are the plans and how do we want to do it."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "01:03:09",
+                                    "text": "And we are very firm there, delivering superior financial results, high sustainable return, superior earnings per share growth, and really making our Nordic scale give a boost to our efficiency, but also to our customer experiences."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "01:03:33",
+                                    "text": "So it's going to be very interesting."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "01:03:35",
+                                    "text": "And up until then, we will continue to deliver very strong results."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "01:03:39",
+                                    "text": "Thank you so much, and talk to you later."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "01:03:41",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

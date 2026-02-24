@@ -1,0 +1,60 @@
+{
+    "EventId": 16233007,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Protector Forsikring ASA Earnings Call",
+    "CountryCode": "NO",
+    "LastUpdate": "2025-01-30T10:01:30",
+    "Duration": {
+        "StartDateTime": "2025-01-30T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Protector Forsikring ASA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PROT.OL"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AD091836-1C2F-44A4-B928-3D6963537BAA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B7A66DF-66BD-40B9-9619-F019A24198EC"
+    },
+    "Transcript": {
+        "TranscriptId": "6F2E49B5-15F4-4C50-B65F-AC7F65C4FC82",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

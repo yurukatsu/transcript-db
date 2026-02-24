@@ -1,0 +1,75 @@
+{
+    "EventId": 16223438,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Pinnacle Financial Partners Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T19:00:38.333000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B5A9703C-E258-4676-925B-5832F9A54286",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Pinnacle Financial Partners Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNFP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8772097255",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E02DC2F9-0DAB-488A-B262-EB6B136EEA27"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C7FE273-190E-46EF-9C79-9BB929F14752"
+    },
+    "Transcript": {
+        "TranscriptId": "1B6B8127-C6AE-4337-92E6-2FAC7149232A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

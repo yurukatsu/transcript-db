@@ -1,0 +1,59 @@
+{
+    "EventId": 16222201,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 L&T Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T11:33:38",
+    "Duration": {
+        "StartDateTime": "2025-01-21T05:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T05:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "L&T Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LTFL.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T05:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T05:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801486",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T07:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FBFE3475-D920-4289-BFB2-A02AD6A25F58"
+    },
+    "Transcript": {
+        "TranscriptId": "BB4A4259-3EA3-4D3A-8625-312D91A75E1C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

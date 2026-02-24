@@ -1,0 +1,48 @@
+{
+    "EventId": 16231139,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Half Year 2025 IG Group Holdings PLC Earnings Call",
+    "CountryCode": "GB",
+    "LastUpdate": "2025-07-26T13:01:24.093000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T09:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T09:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "IG Group Holdings PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IGG.L"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T23:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D2584B70-1852-4028-993A-B23F671AED27"
+    },
+    "Transcript": {
+        "TranscriptId": "CABF2832-90A3-4AB5-9B78-8A1E3C2BC3C1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

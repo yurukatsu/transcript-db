@@ -1,0 +1,71 @@
+{
+    "EventId": 16212509,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2025 Axos Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T01:10:45.543000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Axos Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078293",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C2B0197F-618A-4AE6-B212-1359FF330E7D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5F194A3-C837-478A-9773-D96458301143"
+    },
+    "Transcript": {
+        "TranscriptId": "62E6C25C-C3A1-4B57-81CF-B886A74A47AD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

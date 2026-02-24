@@ -1,0 +1,59 @@
+{
+    "EventId": 16230829,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Spandana Sphoorty Financial Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-04-24T03:20:33",
+    "Duration": {
+        "StartDateTime": "2025-01-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Spandana Sphoorty Financial Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SPAD.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1309",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "35E5911D-2EFD-48C4-A1B2-3E9C2727C423"
+    },
+    "Transcript": {
+        "TranscriptId": "3D63199F-EA9C-4980-BA7B-02D3BD375F24",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

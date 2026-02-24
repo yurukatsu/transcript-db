@@ -1,0 +1,60 @@
+{
+    "EventId": 16214891,
+    "EventType": "ConferencePresentations",
+    "Name": "Canadian Imperial Bank of Commerce at RBC Capital Markets Canadian Bank CEO Conference",
+    "CountryCode": "CA",
+    "LastUpdate": "2025-04-08T13:07:28.487000",
+    "Duration": {
+        "StartDateTime": "2025-01-07T15:10:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-07T15:10:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Canadian Imperial Bank of Commerce",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CM.TO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T15:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-07T17:10:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A116219B-F0DF-4023-8A08-D26FD635F0D8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-07T17:10:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-08T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "01C4480E-4436-473E-81D8-6E399CF3D763"
+    },
+    "Transcript": {
+        "TranscriptId": "44DE06C1-80C4-4E36-9208-580B555E5143",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

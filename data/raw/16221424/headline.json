@@ -1,0 +1,60 @@
+{
+    "EventId": 16221424,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Regional SAB de CV Earnings Call",
+    "CountryCode": "MX",
+    "LastUpdate": "2025-06-06T14:21:03.750000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Regional SAB de CV",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RA.MX"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CDCE6EC0-AFC6-432F-BEE8-CC503CC02DCE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CBEA3CD2-6FF4-4EF7-BE42-912D1BE70AC9"
+    },
+    "Transcript": {
+        "TranscriptId": "12CD40FA-BD92-4B19-835B-E1D3573587F1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

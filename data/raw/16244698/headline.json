@@ -1,0 +1,71 @@
+{
+    "EventId": 16244698,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 UCO Bank Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-07-17T11:01:41",
+    "Duration": {
+        "StartDateTime": "2025-01-21T10:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T10:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "UCO Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UCBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T10:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22-6480-0114",
+        "Password": "251 622 94505",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T12:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F94D437-0DA6-4084-8B63-B4D8E7F6B315"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6142B1C6-7029-4781-9230-47864268652A"
+    },
+    "Transcript": {
+        "TranscriptId": "5AD15C0B-461E-4EA4-89D0-96B3A2A8A42B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

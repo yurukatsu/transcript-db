@@ -1,0 +1,64 @@
+{
+    "EventId": 16212357,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Ally Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T17:51:06.047000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "557C32E4-1CB9-4FEB-A091-2F1F9E306942",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ally Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ALLY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E062A897-B1FB-4ECB-A15D-527DE65015A1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0ADDFA6C-9264-4FFC-B701-28BFDC9237E7"
+    },
+    "Transcript": {
+        "TranscriptId": "CA2BC565-A89A-4051-8E13-9D8A657E3DCC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

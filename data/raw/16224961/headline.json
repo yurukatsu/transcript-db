@@ -1,0 +1,59 @@
+{
+    "EventId": 16224961,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Origin Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-27T13:08:30.837000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Origin Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-9292721574",
+        "Password": "53414",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0A652DE-B3A2-4F63-BAD8-350164113D15"
+    },
+    "Transcript": {
+        "TranscriptId": "C80DD70A-F808-4E22-8B9A-D707A573712D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

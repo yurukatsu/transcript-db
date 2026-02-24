@@ -1,0 +1,75 @@
+{
+    "EventId": 16232342,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Stifel Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T19:51:24.780000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6899720F-3308-429F-BA2C-1B1E1647FE3F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Stifel Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T14:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8664091555",
+        "Password": "7408307",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "948A0E39-A18C-432C-AE35-1D81E9B2F135"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8DFC8670-DEF6-4309-98E0-82C74ADFEE92"
+    },
+    "Transcript": {
+        "TranscriptId": "CAEB3B29-02AD-400F-93D7-06E75ED59BF6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

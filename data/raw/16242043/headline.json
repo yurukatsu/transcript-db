@@ -1,0 +1,59 @@
+{
+    "EventId": 16242043,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Star Health and Allied Insurance Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-04T04:20:53.470000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T03:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T03:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Star Health and Allied Insurance Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STAU.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T03:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T03:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8667462133",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T05:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9783E281-5AFD-4998-854C-095AB062D5AC"
+    },
+    "Transcript": {
+        "TranscriptId": "AC7F7F84-713D-48EE-AF48-99EB85DD35D7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16226190,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Karur Vysya Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-20T17:38:58.007000",
+    "Duration": {
+        "StartDateTime": "2025-01-20T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-20T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Karur Vysya Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KARU.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-20T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801383",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-20T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CD8C62BF-3024-4A05-9A81-7A89299344CB"
+    },
+    "Transcript": {
+        "TranscriptId": "74205FD5-3B9B-4C48-BB77-913FFA3CD1B9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

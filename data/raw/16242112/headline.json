@@ -1,0 +1,59 @@
+{
+    "EventId": 16242112,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Aditya Birla Sun Life AMC Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-21T03:46:58",
+    "Duration": {
+        "StartDateTime": "2025-01-28T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T10:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Aditya Birla Sun Life Amc Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ADIE.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T10:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801527",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FBA8D5B0-00E8-431F-A5A2-133596B4FB31"
+    },
+    "Transcript": {
+        "TranscriptId": "0D4C1B69-027F-4D45-BE8F-9BFF965F328D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

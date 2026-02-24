@@ -1,0 +1,835 @@
+{
+    "event_id": "16220025",
+    "last_edited": "2025-01-29T21:21:07",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139653593647\nEvent Name: Full Year 2024 Bank Negara Indonesia (Persero) Tbk PT Earnings Call\nEvent Date: 2025-01-22T09:00:00 UTC\n\nC: Sigit Pebrianto;Bank Negara Indonesia (Persero) Tbk PT;Investor & Capital Market Communication Manager\nC: Royke Tumilaar;Bank Negara Indonesia (Persero) Tbk PT;President Director\nC: Paolo Kartadjoemena;Bank Negara Indonesia (Persero) Tbk PT;Director of Digital and Integrated Transaction Banking\nC: Novita Anggraini;Bank Negara Indonesia (Persero) Tbk PT;Managing Director of Finance, Chief Financial Officer\nC: David Pirzada;Bank Negara Indonesia (Persero) Tbk PT;Director of Risk Management\n  ",
+    "transcript": {
+        "speakers": {
+            "sigitpebrianto": {
+                "id": "sigitpebrianto",
+                "first_name": "Sigit",
+                "last_name": "Pebrianto",
+                "company_name": "Bank Negara Indonesia (Persero) Tbk PT",
+                "position": "Investor & Capital Market Communication Manager",
+                "identified": true,
+                "organizer": true
+            },
+            "royketumilaar": {
+                "id": "royketumilaar",
+                "first_name": "Royke",
+                "last_name": "Tumilaar",
+                "company_name": "Bank Negara Indonesia (Persero) Tbk PT",
+                "position": "President Director",
+                "identified": true,
+                "organizer": true
+            },
+            "paolokartadjoemena": {
+                "id": "paolokartadjoemena",
+                "first_name": "Paolo",
+                "last_name": "Kartadjoemena",
+                "company_name": "Bank Negara Indonesia (Persero) Tbk PT",
+                "position": "Director of Digital and Integrated Transaction Banking",
+                "identified": true,
+                "organizer": true
+            },
+            "novitaanggraini": {
+                "id": "novitaanggraini",
+                "first_name": "Novita",
+                "last_name": "Anggraini",
+                "company_name": "Bank Negara Indonesia (Persero) Tbk PT",
+                "position": "Managing Director of Finance, Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "davidpirzada": {
+                "id": "davidpirzada",
+                "first_name": "David",
+                "last_name": "Pirzada",
+                "company_name": "Bank Negara Indonesia (Persero) Tbk PT",
+                "position": "Director of Risk Management",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "sigitpebrianto",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:22",
+                                    "text": "Good afternoon, ladies and gentlemen."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:23",
+                                    "text": "On behalf of PT Bank Negara Indonesia, (Persero) Tbk or BNI, I'd like to extend a warm welcome to each of you."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:29",
+                                    "text": "We are thrilled to have such a distinguished group of partners and colleagues here with us in our headquarter on BNI earnings call for the full year of 2024."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:40",
+                                    "text": "It's been a while since we're together."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:41",
+                                    "text": "It's nice to see you all."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:43",
+                                    "text": "We hope that you are as excited as we are for what promises to be an insightful and productive gathering."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:50",
+                                    "text": "Please give a round of applause for all of us."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:52",
+                                    "text": "It's a real pleasure to have analysts and shareholders here as we gather to reflect on BNI's progress, share some exciting and wonderful updates and discuss the outlook together, whether you travelled a long distance, especially to those who came all the way from Singapore, thank you so much."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:13",
+                                    "text": "We deeply appreciate the time and effort that you have invested in being here."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:17",
+                                    "text": "And for audience on Zoom, welcome, and thank you for making the time for BNI."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:22",
+                                    "text": "We've got a lot of important information to share with you, insights into our strategy, financial performance, and future plans."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:30",
+                                    "text": "So we hope that you'll find today both informative and also engaging."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:35",
+                                    "text": "I would like to remind you that this is more than just a gathering."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:39",
+                                    "text": "It's also a platform to exchange ideas."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:42",
+                                    "text": "So I encourage you to ask questions, share your insights after the presentation."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:47",
+                                    "text": "And for Zoom audience, just simply type your questions into the Q&A box on your Zoom apps."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:52",
+                                    "text": "We have an exciting line-up of speakers and presentations tailored to provide followable perspectives."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:00",
+                                    "text": "And of course, there will be plenty of time to network and engage with one another during the break."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:06",
+                                    "text": "But before that, I'd like to introduce our Board of Directors who are here with us."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:11",
+                                    "text": "First, our President Director, Baba Royke; Deputy President Director, Baa Putrama; Digital and Integrated Transaction Banking Director, Baba Paolo; Finance Director, Ibu Novita; Risk Management Director, Baba David; and the rest of our BOD and senior executives are here as well with us."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:01",
+                                    "text": "For our Zoom audience, we have uploaded our latest corporate presentations in the chat room, also on our website, www.bni.co.id and then choose our Investor Relations menu."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:14",
+                                    "text": "If you have any technical issues, please reach out to our team on our e-mail address, ir@bni.co.id or into the Q&A box."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:22",
+                                    "text": "As usual, Ba Royke, our CEO, will begin the sharing session with our management highlights, which one of them will convey on the results of BNI corporate transformation in the last four years."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:34",
+                                    "text": "And then Paolo will continue with some updates on wonder by BNI and its grab -- impact towards our saving accounts."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:42",
+                                    "text": "And after that, Ibu Novita will proceed with our financial performance highlights, and Ba David will conclude the presentation with our asset quality updates."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:51",
+                                    "text": "And after that, we will have a Q&A session."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:54",
+                                    "text": "And now without further ado, I would like to ask Ba Royke to start the session."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:00",
+                                    "text": "Please, Ba Royke."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "royketumilaar",
+                            "segments": [
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:02",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:03",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:05",
+                                    "text": "Thank you for attending BNI earnings calls today."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:10",
+                                    "text": "We are glad to see there are more participants coming offline today, with some of you coming from Singapore."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:21",
+                                    "text": "I will start the session by giving some brief update on our latest quarter development, where our core business remained resilient."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:33",
+                                    "text": "Quarterly PPOP grew by 9% year-on-year and reaching new high level at IDR9.5 trillion."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:43",
+                                    "text": "Savings grew by 11% year-on-year, higher than industry growth at 6.6% as of November."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:54",
+                                    "text": "Loan growth was also at 12%, supported by our core segment, Corporate and Consumers."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:03",
+                                    "text": "If you recall, last year, we are struggling with our NIM, which fell on 4% on first semester."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:15",
+                                    "text": "Entering the second semester, our NIM started to rebound with exit quarterly NIM at 4.5% and full year 2024 NIM at 4.2%."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:27",
+                                    "text": "Asset quality improved further with NPL ratio just below 2%, and loan-at-risk ratio declined to 10.3%."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:39",
+                                    "text": "Despite resilient asset quality, we see that it's wise to continue being prudent and conservative during current global environment."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:51",
+                                    "text": "Last quarter, we got revenue windfall from core subsidy around IDR500 billion."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:59",
+                                    "text": "We choose to use this windfall to book general provisioning charge using management discretion."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:08",
+                                    "text": "I want to share a flashback of our transformation journey and the new corporate direction going forward."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:16",
+                                    "text": "Since 2020, we have made progresses on multiple aspects of the bank, starting from solidifying capital, where now we stand at 21% total CAR and 20% Tier 1 CAR."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:36",
+                                    "text": "Asset portfolio mix has shifted towards higher risk-adjusted return segment, where Corporate and Consumers grew by 12% CAGR, while small and middle segment were flattish at new loan replaces legacy portfolio."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:57",
+                                    "text": "As a result of this portfolio strategy, risk weighting for loan book improved from 82% on 2020 to 70% as last year."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:11",
+                                    "text": "This translated cost of credit reduction toward this 1.1% level."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:19",
+                                    "text": "On enabler side, we invested a lot in IT capability and digital offerings to our clients with the launching of Wondr mobile apps last year."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:32",
+                                    "text": "We -- at the management team, are fully aware the culture transformation is crucial to make sure continuity of transformation spirit."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:44",
+                                    "text": "We emphasize on building this culture and reward top performing employees accordingly by implementing performance-based remuneration."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:57",
+                                    "text": "Number wise, we managed to increase ROE toward 14.2% last year and double dividend payout from 25% to 50% last year."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:09",
+                                    "text": "Starting on this year, we are shifting gear to funding franchise as our key focus for the next five years."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:19",
+                                    "text": "We believe bank's profitability will be sustainable only we have a low-cost funding advantage."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:28",
+                                    "text": "Everything else will follow automatically."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:31",
+                                    "text": "This year, we have strategic initiative to do branch transformations."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:36",
+                                    "text": "Successful branch transformation will result in retail, transactional CASA as well as more diversified asset growth, including SME and Consumer segments."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:50",
+                                    "text": "As for 2025 corporate guidance, we are looking to grow our loan book by 8% to 10%, assuming third-party fund growth by -- at 10%."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:04",
+                                    "text": "If the system liquidity improves, loan growth realization could be stronger given strong underlying loan demand."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:14",
+                                    "text": "However, if system liquidity deteriorates, we will be focused more on NIM than loan growth."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:26",
+                                    "text": "Credit cost is targeted at around 1% level as asset quality is already becoming our hygiene factor in running business."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:37",
+                                    "text": "Net interest margin may range between 4% to 4.2%, similar with last year seasonality."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:48",
+                                    "text": "NIM may be a bit weak in first semester before improving in second semester."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:57",
+                                    "text": "The reason we set a conservative guidance on NIM because we see cost of fund remains a key challenge in this year."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:06",
+                                    "text": "Exchange rate is still volatile with downward trend."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:12",
+                                    "text": "This situation may result in less room for Central Bank to do monetary easing, especially with US rate expectation higher for longer."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:23",
+                                    "text": "Money supply growth may be challenging in the first semester due to risk crowding out effect from delayed government spending and front-loaded bond issuance."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:37",
+                                    "text": "While there is a lag catalyst on cost of fund from macroeconomic standpoint, we have to have a company-specific strategy to win CASA market share and improve our funding structure."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:10:53",
+                                    "text": "I will ask Ba Paolo, Director of Digital, to share on this."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:59",
+                                    "text": "Please, Ba Paolo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "paolokartadjoemena",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:02",
+                                    "text": "Thank you, Ba Royke."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:04",
+                                    "text": "The basic principle of our strategy is to strengthen funding franchise by increasing consumer engagement to do transactions through our digital platforms."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:15",
+                                    "text": "Within the Wholesale segment, the number of users for BNI Direct has reached 173,000 users or an increase of 15% year-on-year, and the number of transactions increased by 37% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:31",
+                                    "text": "As a result, the average balance of our current accounts rose 6% year-on-year during 2024."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:11:40",
+                                    "text": "Aligned with our goal to boost transactional accounts and reduce our dependency on special rate current accounts, at the end of 2024, transactional current accounts represented about 72% of our total current accounts versus 66% the year before."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:59",
+                                    "text": "Within Retail Banking, the number of mobile app users has reached 23.4 million consumers or a 44% year-on-year increase."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:09",
+                                    "text": "And the number of transaction has also grown at 51% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:15",
+                                    "text": "At the end of 2024, our savings growth was 11% year-on-year, above the industry growth rate."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:24",
+                                    "text": "On this occasion, I will also spend more time elaborating on the progress of our mobile app, Wondr by BNI, and the recent positive trends on savings growth."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:36",
+                                    "text": "Since its launching in July of last year, Wondr has been gaining momentum with 5.3 million registered users as of December 2024."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:46",
+                                    "text": "We added almost 1 million users on a monthly basis."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:50",
+                                    "text": "What's interesting is the active user rate in Wondr is 65% versus our previous mobile banking app, which is around 30% active user rate."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:01",
+                                    "text": "This indicates that more consumers are pleased with the new application and also shown by the increase in the number of transaction frequency, where last quarter, on average, Wondr users did 35 transactions per quarter versus 19 transactions in the previous app."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:21",
+                                    "text": "Note that both the previous mobile banking app and Wondr is still coexisting while we phase out the previous app."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:31",
+                                    "text": "We are going to increase consumer engagement in Wondr by doing a series of promotions as well as improving the features of the application."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:41",
+                                    "text": "One of the new features will make Wondr have a more global payment capability through multicurrency account, cross-border QR payments as well as tap-to-pay NFC."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:54",
+                                    "text": "Other aspects of feature updates will include improved wealth management function with multiple investment product options as well as personalized product management."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:08",
+                                    "text": "The management team of BNI has started to shift priority to focus on low-cost funding, and loan growth will follow."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:16",
+                                    "text": "I want to highlight recent positive development where our savings growth was growing at 11% year-on-year last year."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:25",
+                                    "text": "And most of the savings growth actually came in the second semester, coincidentally after we launched Wondr by BNI."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:32",
+                                    "text": "While there must be multiple factors contributing to this positive trend in savings, we cannot downplay Wondr's impact on this."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:41",
+                                    "text": "In terms of new-to-bank customer acquisition, we also saw a much stronger trend in the second semester last year with 1.6 million new customer acquisition versus 1.2 million in the first semester."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:54",
+                                    "text": "We believe the key to build a stronger CASA franchise is by increasing customer engagement."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:01",
+                                    "text": "In the previous slide, we showed data where Wondr consumers transacted almost twice as frequent as non-Wondr customers."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:09",
+                                    "text": "This higher customer engagement rate translates to higher savings balance, where the average wallet size among Wondr users is around IDR17 million or significantly higher than non-Wondr users."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:23",
+                                    "text": "We also pay attention on the importance of having a very well-diversified funding base."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:30",
+                                    "text": "Last year, we made remarkable progress where within savings accounts, the majority of the growth came from retail customers, growing at 17% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:41",
+                                    "text": "Wealth management client savings was flat as they are more focused on investment products."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:48",
+                                    "text": "Next, Ibu Novita will continue the presentation with our financial performance."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:52",
+                                    "text": "Please, Ibu Novita."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:53",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "novitaanggraini",
+                            "segments": [
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:54",
+                                    "text": "Thank you, Paolo."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:56",
+                                    "text": "Now we will discuss more details on our financial results of 2024."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:02",
+                                    "text": "Our balance sheet management strategy last year was focusing on efficiency in terms of funding and lending."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:09",
+                                    "text": "As we received RRR incentive from Central Bank of around 3 percentage points, we can reduce current account and placement in Central Bank and then use proceeds to fund our loan growth at 11.6% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:26",
+                                    "text": "And taking advantage on RRR incentive, we could increase our LDR towards 96%."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:34",
+                                    "text": "We deliberately managed our special rate, current accounts."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:38",
+                                    "text": "So the total current account special rate declined by 11.5% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:45",
+                                    "text": "The contraction in current account happened at the same time, our saving growth was quite strong at 11% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:53",
+                                    "text": "So net-net, overall third-party fund flat year-on-year."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:58",
+                                    "text": "The quarterly trends seem encouraging with both net interest income and PPOP showed consistent improvement every quarter."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:11",
+                                    "text": "Our exit quarterly NEE and PPOP on quarter four loan grew by 9% as compared to fourth quarter 2023."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:23",
+                                    "text": "This comes after series of loan repricing as well as disciplined funding mix shift toward low-cost deposit."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:32",
+                                    "text": "Our fee income grew by 10.2% year-on-year, driven by marketable securities, foreign currency business and bill payment transaction via Wondr apps."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:44",
+                                    "text": "Recovery income increased by almost 20% year-on-year as we speed up legacy portfolio cleanup by doing aggressive write-off last year."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:55",
+                                    "text": "Operating expense grew by 6.9% higher than revenue growth as we are still investing a lot on digitalization with the launching of Wondr apps and BNI Direct last year."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:18:09",
+                                    "text": "Anomaly in our fourth quarter provision charges, which was around IDR1 trillion higher than previous quarter, there are two reasons behind this."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:18:20",
+                                    "text": "First, we use revenue windfall from KUR subsidy payment around IDR500 billion as management discretion provisioning."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:18:31",
+                                    "text": "So this is purely for conservatism purpose."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:18:39",
+                                    "text": "And then second, we did write-off for Sritex Group exposure that [Royke] required us to increase provision level beforehand."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:18:50",
+                                    "text": "Net income increased by 2.7% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:18:57",
+                                    "text": "BNI loan growth last year was 11.6% year-on-year, driven by corporate segment with 17.6% growth, followed by Consumer loan at 14.5% growth rate."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:19:13",
+                                    "text": "Medium segment still contracted by 2%."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:19:17",
+                                    "text": "SME segment declined by 10.8%, driven by sharp reduction in KUR portfolio, minus 24.8% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:19:30",
+                                    "text": "Our subsidiaries continue to contribute more to group level Hibank grew by 76% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:19:39",
+                                    "text": "BNI Finance growth was 88% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:19:44",
+                                    "text": "Even though the subsidiaries are still new, they are already profitable."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:19:49",
+                                    "text": "Loan yield trend was generally stable compared with our last quarter last year."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:19:55",
+                                    "text": "Some pressure on foreign exchange loan yield was due to SOFR rate reduction last quarter."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:20:03",
+                                    "text": "On a full-year basis, our loan yield was also stable despite concern on aggressive competition in Corporate segment."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:20:12",
+                                    "text": "Our exit quarterly cost of fund last year was 2.65%, slightly higher than third quarter cost of fund, but still lower as we compare to first semester."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:20:25",
+                                    "text": "The small increase in cost of fund because of competition for funding as well as higher SRBI yield, which increased by 32 basis points during last quarter towards 7.25% by end of December last year."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:20:45",
+                                    "text": "Saving growth, 11% year-on-year."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:20:49",
+                                    "text": "So thanks to this growth, we had some room to manage out special [current] account as well as less dependent on term deposit."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:20:58",
+                                    "text": "Next, Ba David will proceed with our asset quality update."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:02",
+                                    "text": "Please, Ba David."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidpirzada",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:21:04",
+                                    "text": "Thank you, Ibu Novita."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:21:06",
+                                    "text": "During 2024, our asset quality was generally trending better."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:13",
+                                    "text": "Loan-at-risk ratio declined from 12.9% to 10.3% from across all segments."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:20",
+                                    "text": "NPL ratio was slightly improved from 2.1% with notable improvement in Corporate segment, while we still need to do more homework in medium and small segments."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:33",
+                                    "text": "Write-off last year was IDR18.7 trillion, equivalent to 2.5% of loan book, but we believe that this was already at its peak and will come off this year."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:21:46",
+                                    "text": "As part of our effort to clean up our balance sheet faster, we downgraded and wrote off around 2.5% loan book during 2024."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:56",
+                                    "text": "While this seems high, we want to reassure that around 75% of the NPL and formation write-off were coming from legacy portfolio."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:07",
+                                    "text": "In other words, the NPL formation and write-off from new portfolio was only around 0.6% of the loan book."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:16",
+                                    "text": "Hence, we could reiterate that our steady-state credit cost in the long run will remain low at 1% only."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:25",
+                                    "text": "At the end of last year, our NPL coverage was 256% and LAR coverage was 49%."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:34",
+                                    "text": "These ratios will gradually decline along with lower NPL and also a reduction in LAR ratio, but we are going to maintain it at a healthy level above pre-pandemic."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:47",
+                                    "text": "NPL coverage ratio will be maintained above 200%."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:51",
+                                    "text": "And also, LAR coverage ratio will be maintained above 40% level."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:57",
+                                    "text": "Overall loan loss reserve to total loan now stands at 5%, which we believe is more than sufficient given our conservative loan underwriting policy."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

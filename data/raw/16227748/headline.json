@@ -1,0 +1,60 @@
+{
+    "EventId": 16227748,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Southside Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T17:47:25",
+    "Duration": {
+        "StartDateTime": "2025-01-29T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Southside Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBSI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0AEC10CE-D7EB-4EF2-B154-C084746031FE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5E8ED29F-0895-482C-9016-E7E29D90E4DB"
+    },
+    "Transcript": {
+        "TranscriptId": "CE957F03-7E14-4D1B-AD76-360538921A0F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

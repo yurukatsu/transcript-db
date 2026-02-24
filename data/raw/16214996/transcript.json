@@ -1,0 +1,2089 @@
+{
+    "event_id": "16214996",
+    "last_edited": "2025-01-17T19:08:18",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137564783647\nEvent Name: Q4 2024 Independent Bank Corp (Massachusetts) Earnings Call\nEvent Date: 2025-01-17T15:00:00 UTC\n\nP: Operator;;\nC: Jeffrey Tangel;Independent Bank Corp (Massachusetts);President, Chief Executive Officer, Director\nC: Mark Ruggiero;Independent Bank Corp (Massachusetts);Chief Financial Officer and Executive Vice President - Consumer Lending of Rockland Trust\nP: Steve Moss;Raymond James;Analyst\nP: Mark Fitzgibbon;Piper Sandler & Co;Analyst\nP: Laurie Hunsicker;Seaport Research Partners;Analyst\nP: Chris o'connell;Keefe, Bruyette & Woods, Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jeffreytangel": {
+                "id": "jeffreytangel",
+                "first_name": "Jeffrey",
+                "last_name": "Tangel",
+                "company_name": "Independent Bank Corp (Massachusetts)",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "markruggiero": {
+                "id": "markruggiero",
+                "first_name": "Mark",
+                "last_name": "Ruggiero",
+                "company_name": "Independent Bank Corp (Massachusetts)",
+                "position": "Chief Financial Officer and Executive Vice President - Consumer Lending of Rockland Trust",
+                "identified": true,
+                "organizer": true
+            },
+            "stevemoss": {
+                "id": "stevemoss",
+                "first_name": "Steve",
+                "last_name": "Moss",
+                "company_name": "Raymond James",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markfitzgibbon": {
+                "id": "markfitzgibbon",
+                "first_name": "Mark",
+                "last_name": "Fitzgibbon",
+                "company_name": "Piper Sandler & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "lauriehunsicker": {
+                "id": "lauriehunsicker",
+                "first_name": "Laurie",
+                "last_name": "Hunsicker",
+                "company_name": "Seaport Research Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "chriso'connell": {
+                "id": "chriso'connell",
+                "first_name": "Chris",
+                "last_name": "o'connell",
+                "company_name": "Keefe, Bruyette & Woods, Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good day and welcome to the Independent Bank Corp fourth quarter, 2024 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:05",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:05",
+                                    "text": "Actual results may differ materially from these statements due to a number of factors including those described in our earnings release and other SEC filings."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:39",
+                                    "text": "We undertake no obligation to publicly update any such statements."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:43",
+                                    "text": "In addition, some of our discussions today may include references to certain non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:49",
+                                    "text": "Information about these non-GAAP measures including reconciliation to GAAP measures may be found in our earnings release and other SEC filings."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:58",
+                                    "text": "These SEC filings can be accessed via the investor relations section of our website matters relating to our pending acquisition of enterprise Bank core will be addressed in a registration statement on form S4 to be filed by independent with the SEC that will include a proxy statement for a special meeting of enterprises shareholders to approve the proposed transaction."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:19",
+                                    "text": "And that will also constitute a prospectus for the independent common stock that will be issued as part of the proposed transaction."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:26",
+                                    "text": "Information regarding the persons who may under the SEC's rules be deemed to be participants in the solicitation of proxies from the enterprise shareholders in connection with the proposed transaction will be set forth in the registration statement."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:40",
+                                    "text": "We urge you to read the registration statement when it becomes available because it will contain important information."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:46",
+                                    "text": "Finally, please also note that this event is being recorded."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:50",
+                                    "text": "I would now like to turn the conference over to Jeffrey Tengel, CEO."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:54",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:56",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:57",
+                                    "text": "Good morning and thanks for joining us today."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:59",
+                                    "text": "I'm accompanied this morning by CFO and head of Consumer Lending Mark Ruggiero."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:05",
+                                    "text": "I'm pleased to report solid fourth quarter results driven by net interest margin improvement, stable credit trends and double-digit annualized growth in our C&I and small business loan segments."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:16",
+                                    "text": "Importantly, our average deposits grew at an approximate 3% annualized rate."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:22",
+                                    "text": "Our pre-provision net revenue ROA was 148 on an operating basis and our tangible book value improved 1% from the third quarter and 6.4% from the year ago quarter."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:36",
+                                    "text": "As always, this performance reflects our team's continued commitment to developing and deepening customer relationships."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:43",
+                                    "text": "Mark will elaborate on our financial results in a few minutes."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:48",
+                                    "text": "As I reflect on 2024, I believe we made solid progress on several of our key strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:55",
+                                    "text": "First, we made steady progress towards reducing our commercial real estate concentration."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:01",
+                                    "text": "C&I and small business loans were up 4% and 12% respectively."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:06",
+                                    "text": "In 2024."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:07",
+                                    "text": "Conversely, CRE and construction imbalances were essentially flat due to normal amortization and the intentional reduction of transactional CRE business."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:18",
+                                    "text": "At year end, our CRE concentration stood at $305, down 2% from the third quarter."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:25",
+                                    "text": "We will continue to reduce transactional CRE business and free up capacity to support our legacy commercial real estate relationships."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:34",
+                                    "text": "In 2024 we hired 10 new C&I bankers reflecting the desirability of our platform and the award-winning culture of Rockland Trust."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:44",
+                                    "text": "C&I loan production of approximately $785 million was up 28% in 2024."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:52",
+                                    "text": "Importantly, C&I loan production represented 50% of total commercial loan production in 2024."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:59",
+                                    "text": "Up from 40% in 2023."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:02",
+                                    "text": "We also originated $81 million of business banking loans up 8% from 2023."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:10",
+                                    "text": "And finally, we hired a seasoned banker to lead a newly established not for profit vertical within our commercial banking business, which should bolster both commercial loans and deposits."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:22",
+                                    "text": "I would note that this quarter we reclassified owner-occupied tree loans from the tree bucket to the C&I bucket."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:28",
+                                    "text": "We believe this more accurately reflects the purpose and risk of owner occupied loans and is consistent with industry standards and regulatory guidance."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:37",
+                                    "text": "The prior periods have been restated to allow for ease of comparison."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:43",
+                                    "text": "Second, in December, we entered into an agreement to acquire Enterprise Bancorp."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:48",
+                                    "text": "This transaction will add density to our existing markets while expanding the Rockland Trust franchise into Northern Mass and Southern New Hampshire."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:57",
+                                    "text": "As we mentioned in December, our franchises fit together like two puzzle pieces."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:02",
+                                    "text": "We have made in person visits to All 27 enterprise branches, all of which will remain open, post close and have had numerous cross functional meetings with the enterprise team across all business units."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:16",
+                                    "text": "No surprise, we've been extremely pleased with the collective outcome of these meetings which have validated our assumption namely that their business practices, strong focus on the customer experience and engagement of their colleagues' mirrors that of Rockland Trust."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:31",
+                                    "text": "We are even more convinced about the strategic and financial merits of this deal."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:37",
+                                    "text": "Third, we finalized plans to upgrade our core FIS processing platform."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:42",
+                                    "text": "The move to a new platform within the FIS ecosystem will improve our technology, infrastructure, enhance efficiency and support the future growth of the bank."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:52",
+                                    "text": "We plan to convert our systems in May of 2026."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:57",
+                                    "text": "Fourth, we prudently grew deposits which has been a historical strength of ours."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:02",
+                                    "text": "In the fourth quarter, the cost of deposits was 1.65% highlighting the immense value of our deposit franchise."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:11",
+                                    "text": "Mark will provide additional color on our deposits in a few minutes."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:17",
+                                    "text": "Fifth, our wealth management business continues to be a key value driver."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:21",
+                                    "text": "We grew our AUA by 7.6% in 2024 to $7 billion."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:27",
+                                    "text": "Inclusive of the December market pullback."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:30",
+                                    "text": "This business works seamlessly with our retail and commercial colleagues to deliver a holistic experience that resonates with our clients."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:39",
+                                    "text": "The breadth of these services provides one stop shopping for our clients that includes not only investment management but financial planning, estate planning, tax prep, insurance, and business advisory services."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:52",
+                                    "text": "This full suite of products is a differentiating factor for our wealth, business."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:58",
+                                    "text": "And lastly, I would be remiss if I did not mention our historical disciplined credit underwriting and portfolio management."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:05",
+                                    "text": "Rockland Trust's solid loan underwriting has consistently resulted in low loan losses through various economic cycles."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:12",
+                                    "text": "Net charge offs have averaged five basis points over the last 10 years."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:17",
+                                    "text": "While we clearly have some already identified troubled office loans, we have been proactive in monitoring and addressing these credits, many of which were originated by banks that we acquired."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:29",
+                                    "text": "As we look into 2025, we remain optimistic about our abilities to navigate an uncertain interest rate environment."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:36",
+                                    "text": "We will continue to focus on those actions, we have control over and look to capitalize on our historical strength."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:43",
+                                    "text": "There's no magic to our value proposition."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:46",
+                                    "text": "We just do community banking really well and believe our current market position represents a high level of opportunity and we remain focused on long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:58",
+                                    "text": "A top priority in 2025 will be closing the enterprise acquisition and integrating the two companies."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:05",
+                                    "text": "There are a lot of synergies to be captured that are not in any of our estimates."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:09",
+                                    "text": "We will also continue to focus on loan portfolio diversification and prudent expense management."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:15",
+                                    "text": "While we build a best-in-class organization."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:20",
+                                    "text": "Underscoring every measure of success is a talented team of engaged, passionate and highly talented colleagues focused on making a difference for the customers and communities we serve."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:32",
+                                    "text": "That is why we are proud to be named a top place to work in Massachusetts by the Boston Globe for the 16th consecutive year."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:41",
+                                    "text": "In summary, we are fully equipped to deliver the consistent results."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:44",
+                                    "text": "The market expects with a skilled and experienced management team, ample capital, attractive markets, disciplined credit, underwriting, strong brand recognition, operating scale, a broad consumer, commercial and wealth, customer base and an energized and engaged workforce."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:04",
+                                    "text": "In short, I believe we are well positioned to realize the benefits of the enterprise acquisition and continue to take market share in the Northeast."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:13",
+                                    "text": "On that note, I'll turn it over to Mark."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:15",
+                                    "text": "Thanks, Jeff."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:17",
+                                    "text": "I will now take us through the earnings presentation deck that was included in our 8K filing and is available on our website in today's investor portal."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:26",
+                                    "text": "Starting on slide 3 of the deck 2024 4th quarter, GAAP net income was $50 million and diluted EPS was a $1.18 resulting in a 1.02% Return On Assets."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:39",
+                                    "text": "A 6.64% Return On Average Common Equity and a 9.96% Return On Average Tangible Common Equity."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:48",
+                                    "text": "Excluding $1.9 million of merger and acquisition expenses and their related tax benefit."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:55",
+                                    "text": "The adjusted operating net income for the quarter was $51.4 million representing a 1.05% return on assets."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:04",
+                                    "text": "A 6.82% return on average common equity and a 10.23% return on average tangible common equity."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:13",
+                                    "text": "The results are largely in line with expectations highlighted by modest margin expansion offset by some level of outsized expenses that I'll provide additional color on in a bit."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:24",
+                                    "text": "Tangible book value per share increased by $0.39 during the quarter, reflecting solid earnings retention offset by a negative $0.30 impact from other comprehensive unrealized losses."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:37",
+                                    "text": "And as Jeff mentioned, tangible book value per share increased $2.83 for the full calendar year."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:44",
+                                    "text": "Despite the approximately $31 million of share buyback activity earlier in the year."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:51",
+                                    "text": "Turn to slide 4, the deposit story continues to be a positive one as average balances increased by $109 million or 0.7% for the quarter."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:01",
+                                    "text": "While the period end balance decline of $135 million reflects typical seasonal outflows within our business and municipal segments."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:11",
+                                    "text": "The overall mix of deposits remains stable with noninterest bearing DDA comprising 28.7% of total deposits at year end."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:21",
+                                    "text": "Fueling the positive deposit momentum core households experience net growth for the quarter with total net growth of 2.8% for the full year."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:31",
+                                    "text": "In addition, as we have highlighted over the last few quarters, this deposit stabilization provides a clear path for us to be able to reduce the cost of deposits in conjunction with the fourth quarter and any future federal reserve rate cuts."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:47",
+                                    "text": "Moving to slide 5, I'll quickly note that these balances reflect the owner occupied commercial real estate reclass that Jeff just alluded to earlier."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:56",
+                                    "text": "Regarding activity for the quarter."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:58",
+                                    "text": "Advances in the construction book and solid closings and CNI drove a healthy net increase in total commercial balances."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:05",
+                                    "text": "While small business regained strong growth after a fairly muted prior quarter."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:11",
+                                    "text": "The approved commercial pipeline sits at $259 million as of December 31st."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:17",
+                                    "text": "On the consumer side, both residential mortgage and home equity balances were up nicely in the quarter as we continue to see consistent demand across the footprint in both products."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:28",
+                                    "text": "Shifting gears to asset quality on slides 6 and 7, I'll highlight some of the key developments for the quarter."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:36",
+                                    "text": "In summary, total nonperforming loans remained relatively stable at $101.5 million or 0.70% of total loans as of year-end, Notable developments on the largest nonperforming loans as detailed here on slide, six are as follows."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:55",
+                                    "text": "The $53.8 million office loan remains in workout status with resolution expected from a short sale of the underlying collateral."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:05",
+                                    "text": "There is a signed offer pending with the offer price serving as the basis for the increase in the specific reserve of $3.9 million to a total of $26.3 million."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:17",
+                                    "text": "As the process is still in the early stages."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:19",
+                                    "text": "We are anticipating resolution to occur in the second quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:25",
+                                    "text": "The second loan on the list, an $11.7 million office loan is also anticipated to be resolved via a short sale of the property."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:34",
+                                    "text": "This too has a pending offer with the office price serving as the basis for an increase in the in the specific reserve on that loan of $2.2 million during the quarter."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:45",
+                                    "text": "We are hopeful for a 2025 first quarter resolution this loan."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:50",
+                                    "text": "And third, the equipment rental C&I loan remain unchanged in balances as of December 31st, but on a positive front, a $6 million partial paydown was received subsequent to year end as a result of collateral sales under the bankruptcy proceedings."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:07",
+                                    "text": "Ultimate resolution of the remaining $5.8 million in outstandings will be determined by additional collateral sales."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:15",
+                                    "text": "As noted on slide 7 these loans along with the modest loan growth noted earlier drove the $7.5 million in provision for loan loss for the quarter."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:26",
+                                    "text": "Increasing the allowance as a percentage of loans to 1.17%."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:30",
+                                    "text": "As of year-end."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:32",
+                                    "text": "Jumping to slide 9 in a deeper dive on office exposure, we highlight that the total criticized and classified office loans remain virtually unchanged from the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:43",
+                                    "text": "We already touched upon the two largest nonperforming office loans."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:47",
+                                    "text": "While one other notable update would be in regard to the $30 million syndicated loan that reached maturity in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:56",
+                                    "text": "For this loan, the borrower is receiving new tenant interest for some of the recently vacated space as well as renewing some existing leases which will all be incorporated in a new appraisal expected to be finalized and presented to the bank group during the first quarter."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:12",
+                                    "text": "With a potential modification and or ultimate resolution still unknown."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:17",
+                                    "text": "No impact on balances or specific reserve was warranted in the quarter."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:22",
+                                    "text": "In terms of office loan maturities for calendar year 2025 the vast majority and number of units are pass rated and performing without any known issues."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:32",
+                                    "text": "The status of the large first quarter. nonperforming loan already discussed."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:37",
+                                    "text": "Switching gears to slide 11, we highlight the net interest margin improved by four basis points in the fourth quarter to 3.33% and improve two basis points on a core basis when excluding outsized benefit from interest recoveries on payoffs and purchase accounting accretion."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:56",
+                                    "text": "The drivers of the fourth quarter margin performance should remain intact, as we think about the environment going forward."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:03",
+                                    "text": "Along those lines, we have added slide 12 to provide additional detail on the company's expectations regarding the overall interest rate risk profile."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:13",
+                                    "text": "Summarize the bank has approximately 21% of its loan portfolio net of hedge positions that are tied to the short end of the curve and would reprice consistent with any future fed reserve rate moves."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:26",
+                                    "text": "Similarly, we estimate an approximate 20% deposit EBITDA on our overall non time related deposits and an approximate 80% EBITDA on time deposits."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:38",
+                                    "text": "The effective timing of which would be in line with the future maturities of that book."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:43",
+                                    "text": "Lastly, we currently have low levels of cash and borrowings that are tied to the short end of the curve."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:16:50",
+                                    "text": "From a fixed rate repricing perspective, we project that the cash flows on our securities and loan books will reprice into a longer-term rate curve that will drive yields, spread increases on those cash flows of approximately 251, 125 basis points respectively."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:07",
+                                    "text": "Based on the current yield curve."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:10",
+                                    "text": "The estimated impact of these moving pieces is reflected here on this slide and serves as the basis for the margin guidance that I'll share with the rest of the full year 2025 guidance shortly."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:22",
+                                    "text": "Moving to slide 13 noninterest income decreased in the fourth quarter driven primarily by reduced loan level derivative swap income and reduced unrealized gains on equity securities."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:35",
+                                    "text": "Overall wealth management income stayed relatively consistent with the prior quarter as the market correction in December challenged revenue growth with overall assets under management ending the year at $7 billion."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:48",
+                                    "text": "Total expenses increased during the quarter though partially impacted by a couple of large nonrecurring items including a $550,000 onetime expense for final resolution a lease termination of an exited East Boston branch."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:05",
+                                    "text": "As well as $764,000 of unrealized losses on equity securities in the aforementioned $1.9 million of merger and acquisition expenses."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:17",
+                                    "text": "And lastly for the tax rate for the quarter was approximately 20.5% down from prior quarters as a result of additional tax credit investments made during the quarter."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:28",
+                                    "text": "As well as the statutory release of a $1.2 million uncertain tax position in conjunction with the 2023 tax return filing during the quarter."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:39",
+                                    "text": "In closing out my comments, I'll turn to slide 17 for full year 2025 guidance."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:46",
+                                    "text": "As Jeff mentioned, we will keep you apprised of any new developments related to the closing of Enterprise Bank Corp as that process develops."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:53",
+                                    "text": "For now, we reaffirm the high level results as presented at announcement with the caveat being the uncertainty for fair value adjustment impact depending on the rate environment at closing."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:05",
+                                    "text": "The rest of the guidance I'll provide now relates to independent bank Corp as a standalone entity."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:12",
+                                    "text": "In terms of loan and deposit growth, we anticipate low to mid-single digit percentage increases for the full year."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:19",
+                                    "text": "Regarding the noninterest margin as I laid out earlier, we believe the repricing of fixed rate assets will drive approximately 12 to 15 basis points of margin expansion over the course of the year, meaning approximately 3 to 4 basis points of expansion each quarter."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:36",
+                                    "text": "Given the overall profile of the balance sheet, any additional federal reserve cuts are expected to have a neutral to slightly modest benefit."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:45",
+                                    "text": "On the overall margin forecast for the year."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:49",
+                                    "text": "Regarding asset quality, we anticipate resolution of the larger nonperforming assets already discussed with minimal impact on provision levels as the expected loss on those loans has already been recognized."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:02",
+                                    "text": "As we have been saying through the entire year, we will still expect to see some more bumps along the way, but given our view of the portfolio today, we would expect provision levels to come down from 2024 results and be driven by loan growth and any negative credit migration that's not already identified."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:20",
+                                    "text": "Regarding non-interest income, we expect a mid-single digit percentage increase for full year 2025 versus 2024 and for noninterest expense, we would suggest core expenses excluding M&A to increase at a mid-single digit pace as well."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:38",
+                                    "text": "As we work through integration with enterprise, we are also committed to moving forward with a significant core system upgrade which Jeff just mentioned earlier."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:46",
+                                    "text": "The upgrade will likely be effective in the first half of 2026 with no material impact on the future expense run rate."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:54",
+                                    "text": "However, we anticipate onetime expenses in 2025."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:58",
+                                    "text": "In the $3 million range related to noncapitalized implementation costs and we will highlight that spend separately throughout the year."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:21:07",
+                                    "text": "Lastly, the tax rate for the full year is expected to be around 23%."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:21:12",
+                                    "text": "And with that, we will now open it up for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:23",
+                                    "text": "(Operator Instruction)"
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:23",
+                                    "text": "Steve Moss, Raymond James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevemoss",
+                            "segments": [
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:33",
+                                    "text": "Hey guys, good morning."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:57",
+                                    "text": "Maybe just starting off with the loan growth outlook for 2025 year."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:22:03",
+                                    "text": "Feels like a little bit of a step up with including mid-single digits for the upcoming year."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:22:07",
+                                    "text": "Jeff, I know, you mentioned at the beginning of the call highlighting a number of hires just kind of curious."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:12",
+                                    "text": "Have you seen an improvement in loan demand here in the last couple of months or is it more just the hires you highlighted in terms of expectations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:22",
+                                    "text": "Unbalanced, I think it's more the people that we've hired."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:27",
+                                    "text": "The customer sentiment we get is still, kind of cautiously optimistic, but I wouldn't characterize it as being, we're seeing like any kind of robust economic activity."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:40",
+                                    "text": "So I would, I would characterize it more as some of the people that we're hiring and taking share."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevemoss",
+                            "segments": [
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:22:47",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:48",
+                                    "text": "And then in terms of the margin outlook here, I guess the details in the deck really were helpful, but I just was curious with regard to the reference rates you guys put for loans and securities."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:23:02",
+                                    "text": "I'm assuming you're referring to the treasury curve."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:23:05",
+                                    "text": "So are you thinking in terms of new loans coming on."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:23:09",
+                                    "text": "They're coming on around a 6% rate am I reading that correctly?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:23:12",
+                                    "text": "No, fourth quarter see we experienced probably mid sixes, certainly with the tick up here in the last few weeks."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:23:21",
+                                    "text": "There's the potential that we see new volumes coming on around 7%."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:23:26",
+                                    "text": "But we are seeing, the weighted average coupon of what's rolling off in the low to mid fives, in any given quarter."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:23:36",
+                                    "text": "So that's sort of the basis for the 125-basis point spread that we referenced in the material."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevemoss",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:44",
+                                    "text": "Okay, great appreciate that."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:47",
+                                    "text": "And then just one last one for me."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:50",
+                                    "text": "In terms of the $49 million in past dues in office, just curious is the one of those I'm assuming is the $30 million substandard that you guys gave the update on."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:01",
+                                    "text": "And is there just an, is there another loan within that past due bucket there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:07",
+                                    "text": "Yes, there is. -- That's right that the $30 million is the largest, there's another $7 million office loan that we actually highlighted earlier in 2024."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:21",
+                                    "text": "That one point was subject to."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:23",
+                                    "text": "A note sale that deal had fallen through we believe there's another opportunity for a note sale here that is pending and then there's also, I believe an $11 million past due that is also in negotiations right now of a short sale and that's the loan we took an additional $2.2 million reserve during the quarter on."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:52",
+                                    "text": "So it's primarily three loans that make up the majority of that most."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:57",
+                                    "text": "Most of which we've talked about."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:58",
+                                    "text": "That's right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevemoss",
+                            "segments": [
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:01",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:02",
+                                    "text": "Well, I really appreciate all the color and a nice quarter."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:25:11",
+                                    "text": "Thanks guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:11",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:11",
+                                    "text": "Mark Fitzgibbon, Piper Sandler & Co."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:15",
+                                    "text": "Hey guys."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:16",
+                                    "text": "Happy Friday."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:17",
+                                    "text": "Happy Friday."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:20",
+                                    "text": "Mark, just to be clear that the uptick in delinquencies was the $11 million past due."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:25:25",
+                                    "text": "Is that correct?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:27",
+                                    "text": "No, there was a lot of moving pieces, the uptick in delinquencies this quarter is the syndicated Downtown Boston loan for $30 million."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:36",
+                                    "text": "So that reached maturity in the fourth quarter and obviously is now an early-stage delinquency without a modification at this point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:25:46",
+                                    "text": "Fair enough."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:25:47",
+                                    "text": "And then just sort of at a high level, another bank in your in New England did a call this morning and they said they see the inflection point in credit quality being sort of mid-2025."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:01",
+                                    "text": "I'm curious if you guys would agree with that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:06",
+                                    "text": "Kind of hard to say, it does feel like it's getting a little bit better but these things are, each loan is so unique."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:17",
+                                    "text": "So if we were talking, if we're speaking broadly, I would say, I wouldn't necessarily argue with that."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:23",
+                                    "text": "I'm not here to call the pivot point, but I wouldn't necessarily disagree"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:29",
+                                    "text": "[persev]."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:29",
+                                    "text": "But it is because of the especially with some of the legacy East Boston Savings loans we have that are sizable."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:38",
+                                    "text": "I'll feel a lot better answering that question if we get a number of these, note sales and short sales accomplished in the next quarter or two and are on the other side of that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:26:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:26:51",
+                                    "text": "And then I guess I was curious, your thoughts around reclassifying owner occupied commercial real estate to C&I guess I'm curious, what if any benefit do you sort of get from that other than the optics of it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:07",
+                                    "text": "Well, I mean, as long as I've been doing this."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:11",
+                                    "text": "I've always thought of owner occupied [CRE] as C&I, because your ultimate repayment is coming from typically a company that's making something or distributing something."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:23",
+                                    "text": "And it's a much different risk and a much different asset class than kind of investor, commercial real estate."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:30",
+                                    "text": "And so just even internally in our reporting, I think it helps orient you to what kind of risk we're taking on the balance sheet and what the composition of that of the balance sheet is."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:42",
+                                    "text": "And then as it gets reflected externally, I'm assuming that the investment community is smart enough to know, that when we break out the difference between owner occupied and nonowner occupied that they can do the math, but I guess we're just doing it for them in some respects that."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:01",
+                                    "text": "But I do think it's the right way to profile it if you think about what goes into the CRE concentration that the regulators measure owner occupied CRE is not included in that measure."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:12",
+                                    "text": "So it's just trying to be consistent across the entire portfolio as to how we view the risk."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:20",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:21",
+                                    "text": "And then lastly, on the wealth business, I guess I was curious if you could share with us what client flows look like in the quarter versus the impact from market appreciation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:32",
+                                    "text": "Sure, Mark."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:33",
+                                    "text": "We saw about $20 million or so of net outflows for the quarter."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:39",
+                                    "text": "As new and new originations have been strong but slowed down a little bit in the last couple of quarters."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:46",
+                                    "text": "Market for the quarter, we still saw net market appreciation, but the flows have been fairly neutral the last couple of quarters."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markfitzgibbon",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:58",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:07",
+                                    "text": "Laurie Hunsicker, Seaport Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:13",
+                                    "text": "Hi, thanks, good morning."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:14",
+                                    "text": "I just wondered Mark if we could start with your spot margin here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:20",
+                                    "text": "So December spot margin was 333 on a core basis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:28",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:30",
+                                    "text": "And then just going back to that $30 million."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:36",
+                                    "text": "There are no specific reserves on that the moment correct."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:40",
+                                    "text": "Correct"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:42",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:42",
+                                    "text": "And then the new appraisal comes this quarter."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:47",
+                                    "text": "Just want to make sure I got that correct."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:48",
+                                    "text": "Yeah."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:49",
+                                    "text": "That's our expectation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:51",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:52",
+                                    "text": "And then as of last quarter I had in my notes that was 77% occupied."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:58",
+                                    "text": "Do you have an updated occupancy number on that right now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:02",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:02",
+                                    "text": "So we think with the potential for a new tenant coming in to vacate some of the partially vacated space, from a larger loss of a tenant that that would get back to around 80% in the near term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:19",
+                                    "text": "And the other thing to keep in mind here, Laurie is some of the new tenants are still burning through a free rent period which impacts some of the near term cash flows."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:31",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:31",
+                                    "text": "Yeah, and along those lines, I have the debt service sitting at about 10, do you have an update on that or?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:40",
+                                    "text": "I think, again some of it is when you say debt service is it IO or are we talking about amortization, which is obviously some of the things we're talking to the client about now that."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:51",
+                                    "text": "If it's IO at their current occupancy, I think they are positive cash flow."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:56",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:30:59",
+                                    "text": "Okay, got it."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:01",
+                                    "text": "As always, thank you for all the color on your office."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:04",
+                                    "text": "Just wanted to shift over last question expenses."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:09",
+                                    "text": "Mark and I appreciate the expense guide, but can you help us think about the mid-single digit growth?"
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:15",
+                                    "text": "What number you're specifically using?"
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:18",
+                                    "text": "I'm looking at core noninterest expense at about $404.7 million."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:24",
+                                    "text": "I don't know if that's a good number."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:25",
+                                    "text": "And then is that the right number to use or is there a different number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:31:31",
+                                    "text": "That's the right number."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:31:32",
+                                    "text": "And then the other expense line just looking linked quarter going from $22.5 million to $26.8 million."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:31:44",
+                                    "text": "I know, you had some things in there like the life insurance adjustment last quarter and the credit on the debit processing, et cetera."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:31:51",
+                                    "text": "But can you just can you just maybe high-level step us through the difference in those two buckets just so that we have a, an apple to apples on a core comparison there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:04",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:06",
+                                    "text": "I know, one of the items I noted in the prepared comments was with some of the noise we get on the equity securities."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:12",
+                                    "text": "So just to reiterate it, we look at that on a quarter to quarter basis."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:16",
+                                    "text": "So if we see unrealized gains for the full quarter, we'll report that as noninterest income for that quarter."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:24",
+                                    "text": "If there's unrealized losses, net for the quarter, that will flow through as a noninterest expense."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:30",
+                                    "text": "So in the fourth quarter, we had net unrealized losses to the tune of about $800,000."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:32:37",
+                                    "text": "So that's obviously a volatile number impacting the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:32:43",
+                                    "text": "We had some outsized consulting related expenses in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:32:50",
+                                    "text": "Some projects that just timing wise had trailed into the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:32:54",
+                                    "text": "So consulting that we typically have run rate in every given quarter that was up about $700,000 or $800,000 quarter over quarter."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:05",
+                                    "text": "We did see a bit more check fraud losses in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:11",
+                                    "text": "One instance in particular, like we've heard with other banks as well."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:15",
+                                    "text": "There's some issue with, treasurers' checks, believe it or not that are getting put back to banks."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:22",
+                                    "text": "So we conservatively took that loss now."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:25",
+                                    "text": "As we continue to research and negotiate to see if we get a recovery on that."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:33:31",
+                                    "text": "So we had some outsized check losses in the fourth quarter as well."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:33:35",
+                                    "text": "So and -- then the treasurer check situation is about $350,000, but we had some other check losses as well during the quarter of two or $300,000 outsized."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:33:52",
+                                    "text": "I think those are the biggest components, Larry off the top of my head."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lauriehunsicker",
+                            "segments": [
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:33:56",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:33:57",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:33:58",
+                                    "text": "I'll leave it there."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:33:58",
+                                    "text": "Thanks so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:33:59",
+                                    "text": "Christopher O'Connell, KBW."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:34:15",
+                                    "text": "Hey morning, Jeff and Mark."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevemoss",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:34:17",
+                                    "text": "Hey Chris."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:34:19",
+                                    "text": "Just wanted to see if you could provide any details on the core conversion set for next year."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:34:26",
+                                    "text": "And just, how significant of an upgrade is it for you guys?"
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:34:30",
+                                    "text": "What do you see as the largest benefits?"
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:34:36",
+                                    "text": "Does it allow you to expand into any kind of new verticals or anything like that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:34:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:34:41",
+                                    "text": "So the platform we're on right now just to put it in context, we're the largest bank on it and the average size bank on the platform we're on right now is around one or $2 billion."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:34:56",
+                                    "text": "So we've really outgrown it."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:34:59",
+                                    "text": "The platform we're migrating to would be very consistent with, a number of our peers and some companies much larger than ours two, three, four times as big as we are."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:35:10",
+                                    "text": "So it really, it's one, it's way more efficient and so it'll create some efficiencies to it'll enable us to have greater product capability."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:35:20",
+                                    "text": "Because it's much easier to plug APIs into this platform."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:35:24",
+                                    "text": "And it's just a more it's a platform that's more consistent with the size and complexity that we are, can handle, multibank loans."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:35:35",
+                                    "text": "Whereas the platform we're on right now struggles to do that a bit."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:35:39",
+                                    "text": "So it's a meaningful upgrade."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:35:43",
+                                    "text": "It's something that we spent a lot of time looking at to make sure it was something we thought we should do."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:35:50",
+                                    "text": "And ultimately, we came to the conclusion that if we were going to continue to grow and to service our customers."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:35:56",
+                                    "text": "The way that we want to and the way that they expect to be serviced, we really needed a platform that was it would enable us to do that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:36:05",
+                                    "text": "I would just add Chris, a couple of specifics to, areas that we're really good at where technology could, can only make us better."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:36:13",
+                                    "text": "I would suggest cash management and, our wire function right now could certainly use an upgrade and this new platform provides meaningful efficiencies."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:36:26",
+                                    "text": "And treasury management, capabilities and then a second area, we have a lot of activity through the branches."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:36:34",
+                                    "text": "It's one of our strongest core differentiators, but right now that's, a bit manual and inefficient in terms of getting some of the branch related activity and in communications to the back-office functions."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:36:49",
+                                    "text": "So this would streamline communication, case management, customer relationship type notes between the front lines and the back office which for a bank like us, is very valuable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:37:06",
+                                    "text": "Great, appreciate the color."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:37:09",
+                                    "text": "And then is there any update, I guess on the sub debt timing related to the deal?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:37:18",
+                                    "text": "No specific update quite yet on that, but we are still planning to look to execute here when we believe we'll get, we'll get Brett's best pricing and certainty of execution."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:37:32",
+                                    "text": "As I noted at announcement time, we're not going to necessarily try and time the market perfectly here to line it up right."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:37:40",
+                                    "text": "Before we plan to close, we'll be working with our partners to, like I say, assess the market and look to execute when we think the timing is right."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:37:52",
+                                    "text": "So if that means it's, a couple of months before the close, we're okay with that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:37:59",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:38:00",
+                                    "text": "And then as it relates to the deal, we've seen a number of competitors, with recently announced deals, coming in at a little bit of a faster pace than they have perhaps over the past, two or three years."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:38:15",
+                                    "text": "So far, I know, it's early in the process, have you seen any change in tone or discussions or your relationship with the regulators so far with this deal?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:38:28",
+                                    "text": "So far, I would say no, but we had a really good relationship coming into, prior to making the announcement."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:38:35",
+                                    "text": "But we haven't heard anything that has given us pause and nor have we heard anything from the regulators, I would suggest it's going to be, an expedited approval."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:38:47",
+                                    "text": "So we're going to continue to plan the way we always would and we'll react to the approval process as it unfolds."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:38:59",
+                                    "text": "Great, thank you."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:00",
+                                    "text": "And then on slide 12, I just wanted to clarify, the on the longer-term fixed rate repricing for the loans and securities, you have the annualized margin impact of the 12 basis points to 15 basis points."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:17",
+                                    "text": "Is that a longer term as in, maturing over the next year or two years or is that the entire back book for the loans?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:39:29",
+                                    "text": "And that's a good question."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:39:31",
+                                    "text": "That's essentially a one-year outlook, meaning, call it a basis point a month of what we expect to reprice over the next year."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:39:41",
+                                    "text": "So a point in time a year from now is where we'd see sort of a full 12 basis points to 15 basis points, baked into the margin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:39:51",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:39:51",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:39:53",
+                                    "text": "And then based on the rest of the details on that side, kind of the short-term, net 1 basis points to 2 basis points."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:03",
+                                    "text": "And what we've already seen come through with 100 basis points of fed cuts and then."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:12",
+                                    "text": "On the prior side, you have a good detail and kind of the time deposit maturities which are, heavily weighted towards, one and two Q25."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:40:23",
+                                    "text": "Do you expect to see more of an outsized margin pick up in the first quarter or the first and second quarter of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:40:35",
+                                    "text": "Yes, certainly the CD repricing dynamic, I think would drive what we're reflecting on this slide, which is potentially, a couple of basis points."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:40:48",
+                                    "text": "Over the next quarter or two that you would not necessarily maybe get in the second half of the year."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:40:55",
+                                    "text": "Where maybe the CD repricing dynamic is not as beneficial."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:40:59",
+                                    "text": "So I think the core deposit and loan movements will essentially offset each other."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:41:07",
+                                    "text": "As you're highlighting the CD repricing would give us that net lift of a few basis points in the first half of the year."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:41:16",
+                                    "text": "And then if there are no other cuts, I think that short end of the curve impact, essentially becomes a [move] point and it's the longer-term repricing that drives the margin expansion."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chriso'connell",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:30",
+                                    "text": "Great.."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:30",
+                                    "text": "Thanks for taking my questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markruggiero",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:33",
+                                    "text": "No problem."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:38",
+                                    "text": "This concludes our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:41:41",
+                                    "text": "I would like to turn the conference back over to Jeffrey Tangel, for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreytangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:41:46",
+                                    "text": "Thanks, and I appreciate everybody's interest in Rockland, Trust, [INDB] I have a great day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:41:59",
+                                    "text": "The conference has now concluded."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:42:01",
+                                    "text": "Thank you for attending today's presentation."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:42:04",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

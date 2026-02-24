@@ -1,0 +1,60 @@
+{
+    "EventId": 16221855,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Skandinaviska Enskilda Banken AB Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-02-07T16:21:43.297000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T08:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T08:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Skandinaviska Enskilda Banken AB",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SEBa.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T10:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "144B1FCD-FFE4-44F7-A416-7C068B7F6214"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6B62E93C-C1F8-450D-ADDB-87D62E44AE78"
+    },
+    "Transcript": {
+        "TranscriptId": "F300A4B1-FFBA-4B6E-99DE-8E03FE194F39",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

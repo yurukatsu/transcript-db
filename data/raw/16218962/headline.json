@@ -1,0 +1,71 @@
+{
+    "EventId": 16218962,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Eastern Bankshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T17:17:43.313000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Eastern Bankshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005498228",
+        "Password": "65981",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "77AD098F-73BF-4A1D-97B8-BF2B8F614C2E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D252473-ADEA-4ADF-9BD5-F0F4EFDB0686"
+    },
+    "Transcript": {
+        "TranscriptId": "3D50D8B1-3CE5-470A-BD58-ED22B13A4DD1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

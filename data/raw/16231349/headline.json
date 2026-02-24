@@ -1,0 +1,59 @@
+{
+    "EventId": 16231349,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 CSB Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-03T18:01:34.700000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CSB Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSBB.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801315",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FE30004F-3B0F-42E5-8FA5-1782D4E00083"
+    },
+    "Transcript": {
+        "TranscriptId": "A36F571A-05E5-480A-815E-2E1C478F6C3B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

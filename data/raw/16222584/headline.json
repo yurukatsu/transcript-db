@@ -1,0 +1,71 @@
+{
+    "EventId": 16222584,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 First Internet Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T21:33:04.003000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Internet Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INBK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005498228",
+        "Password": "28199",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36ABF2E2-6A45-4AC1-B163-B2D0E652C875"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4E31E95C-4F08-4589-894A-ACA49C38020C"
+    },
+    "Transcript": {
+        "TranscriptId": "532BF094-C07A-40CE-878F-45DB2347CCD2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

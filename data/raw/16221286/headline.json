@@ -1,0 +1,59 @@
+{
+    "EventId": 16221286,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Nippon Life India Asset Management Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-24T06:56:51",
+    "Duration": {
+        "StartDateTime": "2025-01-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nippon Life India Asset Management Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NIPF.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801527",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4C76A6FC-D72F-4C1D-8FEA-67991BA53715"
+    },
+    "Transcript": {
+        "TranscriptId": "F244080F-332D-4920-90C2-9DEFF1EEC12C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": true
+}

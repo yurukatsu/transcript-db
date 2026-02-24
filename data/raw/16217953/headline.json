@@ -1,0 +1,64 @@
+{
+    "EventId": 16217953,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Interactive Brokers Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-04-16T13:40:34.537000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "01C7F0D0-EC53-4DBD-AF3D-DA4B9BE809EF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Interactive Brokers Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBKR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8F8AD3A0-FDA6-4739-B3B8-90AE7DA0512A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9FE16E57-334F-4C38-931A-23B8041E9D65"
+    },
+    "Transcript": {
+        "TranscriptId": "3EF8D929-634C-4998-B701-6264680FD1FE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

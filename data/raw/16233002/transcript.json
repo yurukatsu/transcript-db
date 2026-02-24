@@ -1,0 +1,2778 @@
+{
+    "event_id": "16233002",
+    "last_edited": "2025-01-29T18:53:27",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137019008171\nEvent Name: Q3 2025 Motilal Oswal Financial Services Ltd Earnings Call\nEvent Date: 2025-01-29T06:30:00 UTC\n\nP: Operator;;\nC: Manish Kayal;Motilal Oswal Financial Services Ltd;Head - Investor Relations\nC: Navin Agarwal;Motilal Oswal Financial Services Ltd;Non-Executive Director\nC: Ajay Menon;Motilal Oswal Financial Services Ltd;Whole-Time Director\nC: Shalibhadra Shah;Motilal Oswal Financial Services Ltd;Chief Financial Officer\nC: Ashish Shanker;Motilal Oswal Financial Services Ltd;CEO, Private Wealth Management\nC: Unidentified Company Representative;;\nP: Uday Pai;Investec Bank (UK) Plc;Analyst\nP: Vivek Ramakrishnan;DSP Mutual Fund;Analyst\nP: Abhijeet Sakhare;Kotak Securities (Institutional Equities);Analyst\nP: Manan Mundra;;Private Investor\nP: Umang Shah;Kotak Mutual Fund;Analyst\nP: Dipanjan Ghosh;Citi;Analyst\nP: Avinash Singh;Emkay Global Financial Services Ltd;Analyst\nP: Sanil Desai;ICICIdirect;Analyst\nP: Lalit Deo;Equirus Securities;Analyst\nP: Sanjaya Satapathy;Ampersand Capital LLP;Analyst\nP: Unidentified Participant;;\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "manishkayal": {
+                "id": "manishkayal",
+                "first_name": "Manish",
+                "last_name": "Kayal",
+                "company_name": "Motilal Oswal Financial Services Ltd",
+                "position": "Head - Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "navinagarwal": {
+                "id": "navinagarwal",
+                "first_name": "Navin",
+                "last_name": "Agarwal",
+                "company_name": "Motilal Oswal Financial Services Ltd",
+                "position": "Non-Executive Director",
+                "identified": true,
+                "organizer": true
+            },
+            "ajaymenon": {
+                "id": "ajaymenon",
+                "first_name": "Ajay",
+                "last_name": "Menon",
+                "company_name": "Motilal Oswal Financial Services Ltd",
+                "position": "Whole-Time Director",
+                "identified": true,
+                "organizer": true
+            },
+            "shalibhadrashah": {
+                "id": "shalibhadrashah",
+                "first_name": "Shalibhadra",
+                "last_name": "Shah",
+                "company_name": "Motilal Oswal Financial Services Ltd",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "ashishshanker": {
+                "id": "ashishshanker",
+                "first_name": "Ashish",
+                "last_name": "Shanker",
+                "company_name": "Motilal Oswal Financial Services Ltd",
+                "position": "CEO, Private Wealth Management",
+                "identified": true,
+                "organizer": true
+            },
+            "unidentifiedcompanyrepresentative": {
+                "id": "unidentifiedcompanyrepresentative",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": true
+            },
+            "udaypai": {
+                "id": "udaypai",
+                "first_name": "Uday",
+                "last_name": "Pai",
+                "company_name": "Investec Bank (UK) Plc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vivekramakrishnan": {
+                "id": "vivekramakrishnan",
+                "first_name": "Vivek",
+                "last_name": "Ramakrishnan",
+                "company_name": "DSP Mutual Fund",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "abhijeetsakhare": {
+                "id": "abhijeetsakhare",
+                "first_name": "Abhijeet",
+                "last_name": "Sakhare",
+                "company_name": "Kotak Securities (Institutional Equities)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mananmundra": {
+                "id": "mananmundra",
+                "first_name": "Manan",
+                "last_name": "Mundra",
+                "company_name": "",
+                "position": "Private Investor",
+                "identified": true,
+                "organizer": false
+            },
+            "umangshah": {
+                "id": "umangshah",
+                "first_name": "Umang",
+                "last_name": "Shah",
+                "company_name": "Kotak Mutual Fund",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "dipanjanghosh": {
+                "id": "dipanjanghosh",
+                "first_name": "Dipanjan",
+                "last_name": "Ghosh",
+                "company_name": "Citi",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "avinashsingh": {
+                "id": "avinashsingh",
+                "first_name": "Avinash",
+                "last_name": "Singh",
+                "company_name": "Emkay Global Financial Services Ltd",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sanildesai": {
+                "id": "sanildesai",
+                "first_name": "Sanil",
+                "last_name": "Desai",
+                "company_name": "ICICIdirect",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "lalitdeo": {
+                "id": "lalitdeo",
+                "first_name": "Lalit",
+                "last_name": "Deo",
+                "company_name": "Equirus Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sanjayasatapathy": {
+                "id": "sanjayasatapathy",
+                "first_name": "Sanjaya",
+                "last_name": "Satapathy",
+                "company_name": "Ampersand Capital LLP",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Ladies and gentlemen, good day, and welcome to the Q3 FY25 earnings conference call of Motilal Oswal Financial Services Limited."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:12",
+                                    "text": "(Operator Instructions) Please note that this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:16",
+                                    "text": "I now hand the conference over to Mr. Manish Kayal."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:34",
+                                    "text": "Thank you, and over to you, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "manishkayal",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:37",
+                                    "text": "Thank you, Rio."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:39",
+                                    "text": "Good afternoon, and a warm welcome to all the participants to Motilal Oswal Financial Services Limited earnings call to discuss the results for Q3 and nine months FY25 period."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:49",
+                                    "text": "I'm Manish Kayal."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:50",
+                                    "text": "I look up the investor relations in the firm."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:53",
+                                    "text": "We hope that you have got an opportunity to go through our investor deck and the press release uploaded on stock exchanges yesterday and also on our website."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:02",
+                                    "text": "We have also uploaded the Excel data book on our website that has the operational and financial numbers."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:07",
+                                    "text": "Before we proceed with this call, please note that today's discussion may include forward-looking statements, and these forward-looking statements are tentative based on current analysis and anticipation of the management."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:18",
+                                    "text": "Actual results may vary and subject to risks and uncertainties that could impact future outcomes and includes volatility in the securities market, economic and political conditions, new regulations, government policies and volatility in the interest rates that may impact our businesses."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:35",
+                                    "text": "We encourage you to consider these factors when evaluating our performance."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:39",
+                                    "text": "On today's call, the company is represented by Mr. Raamdeo Agrawal, our Chairman; Mr. Motilal Oswal, Managing Director and CEO; Mr. Navin Agarwal, Group Managing Director; Mr. Ajay Menon, CEO of the Wealth Management Business; Mr. Prateek Agrawal, MD and CEO, Asset Management Business; Mr. Ashish Shanker, CEO of Private Wealth Management; Mr. Sukesh Bhowal, CEO of Home Finance Housing Finance; Mr. Shalibhadra Shah, Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:07",
+                                    "text": "We'll start this call with an opening remark by Navin, and then we'll have a Q&A session."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:13",
+                                    "text": "With this, I now request Navin to start the call by sharing his thoughts."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:17",
+                                    "text": "Over to you, Navin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "navinagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:23",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:24",
+                                    "text": "It is my pleasure to welcome all of you once again to our earnings call to discuss the corporate performance for the quarter ending December of 2024."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:33",
+                                    "text": "I will start by highlighting some of the group-level achievements and then go down to the segment-wise business performance."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:41",
+                                    "text": "As of December of '24, Motilal Oswal Group has crossed a major milestone by servicing more than 10 million customers, comprising of 6.8 million unique mutual fund folios and over 4.7 million unique broking accounts, putting us in a very leading position in both the businesses that we operate."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:09",
+                                    "text": "Our operating revenue for the third quarter was at INR1,345 crores, which is up by 43% year on year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:17",
+                                    "text": "And our operating profit after taxes were at INR525 crores, continuing the strong growth trajectory that we have been reporting for the past quarters at 38% year on year."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:29",
+                                    "text": "Our assets under advice crossed the INR6 lakh crore mark, which is up by 62% year on year."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:35",
+                                    "text": "Annual recurring revenue as a percentage of the group revenues are well over 50% and at 56% for the third quarter."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:44",
+                                    "text": "Our fee-based revenue contribution to the total revenues increased from 30% in the same quarter of last year to 41% in this quarter."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:53",
+                                    "text": "Our net worth, as of December '24, stood at INR11,569 crores."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:58",
+                                    "text": "This is up by 40% year on year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:00",
+                                    "text": "And our annualized return on equity stands at 36%."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:05",
+                                    "text": "Based on the strong operating profitability, the Board of Directors have decided to distribute an interim dividend of INR5 per share to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:15",
+                                    "text": "Last year, our interim dividend was also the full year dividend."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:20",
+                                    "text": "And as you can see, we have stepped up the dividend in line with the growth in the profits of the firm."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:26",
+                                    "text": "Turning to the segmental performance."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:28",
+                                    "text": "Our Wealth Management business comprises of retail broking business, the distribution businesses as well as NII income."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:36",
+                                    "text": "Our total assets under advice in the Wealth Management business grew to INR308,000 crores, up by 67% year on year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:44",
+                                    "text": "Our third quarter acquisition of clients stood at 1.6 lakh clients, which is up by 13% on a year-on-year basis."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:55",
+                                    "text": "Our revenues for the business stood at INR570 crores, up by 30% year on year, and profit after tax is at INR190 crores, which is up by 16% year on year."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:05",
+                                    "text": "Our retail cash business broking volumes ADTO have grown by 19% YoY to INR3,230 crores."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:14",
+                                    "text": "Our cash market volume share has gone up to 7.4%."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:19",
+                                    "text": "This was 5.6% in FY21."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:22",
+                                    "text": "And so we've seen almost a 200 basis points gain over the course of the last four years, notwithstanding the substantial change in the market structure where discount brokers now account for a large part of the overall volume market share."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:36",
+                                    "text": "Our F&O premium market share stands at 7.8%, and our total ADTO market share stands at 7.6% for the third quarter."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:47",
+                                    "text": "The quarter witnessed reduced volumes on a quarter-on-quarter basis due to the new F&O regulations as well as market correction."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:55",
+                                    "text": "We have seen similar instances in the year 2022 and even before, where such instances of contraction -- temporary contraction in market volumes have followed by strong growth, typically after a lag of couple of quarters."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:10",
+                                    "text": "Our confidence, this time around stems from the fact that the demat account addition of 10 million accounts during the quarter, last quarter, implied a growth of 33% on a YoY basis, 6% on a quarter-on-quarter basis, taking the total base of demat accounts to 185 million."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:29",
+                                    "text": "This number was 40 million at the onset of COVID back in January of 2020."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:36",
+                                    "text": "Given the continued low penetration of financial savings in the overall savings and the rising mutual fund folios as well as demat accounts, we expect the growth trajectory to continue in the coming years."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:50",
+                                    "text": "On the other side, broking industry will also see further consolidation in the hands of the larger players due to many reasons, including increasing compliance costs and norms are being one of them."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:01",
+                                    "text": "And hence, we expect Motilal Oswal to be the largest full service broker in the country and to benefit from this consolidation."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:10",
+                                    "text": "Turning to distribution."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:11",
+                                    "text": "We have a strong focus on increasing our distribution book."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:14",
+                                    "text": "This will be led by cross-sell to our existing 4.5 million strong client base apart from acquiring new clients."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:21",
+                                    "text": "And for this purpose, we've created a dedicated distribution team, which is now a strong 600 people with plans to increase this to 1,000 people in the near future."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:31",
+                                    "text": "Around 60% of our DP AUM comprise of clients with more than INR1 crore DP balance, implying serious cross-sellability to these clients."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:42",
+                                    "text": "With these initiatives, we plan to grow our distribution book multifold, and it stands at about INR30,000 crores currently."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:49",
+                                    "text": "Our distribution AUM grew by 38% year on year to INR32,000 crores."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:54",
+                                    "text": "Distribution net flows quadrupled to about INR3,000 crores during the quarter."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:59",
+                                    "text": "Distribution revenues grew by 90% year on year to INR104 crores."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:04",
+                                    "text": "And its contribution to the total revenues from this segment increased from 13% in the same quarter last year to 18% in this quarter."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:12",
+                                    "text": "The third aspect of the Wealth Management business is the NII, net interest income, which grew by nearly 40% year on year due to growth in the lending book as well as improvement in spreads, which improved from 5.9% in the same quarter last year to 6.8% in the current quarter."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:29",
+                                    "text": "That was a deep dive into our Wealth Management business."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:33",
+                                    "text": "Turning now to the Asset and Private Wealth businesses, comprising of asset management, private equity and private wealth business."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:39",
+                                    "text": "The overall revenues for these businesses stood at INR551 crores, a very strong growth of 57% year on year, while profits were at INR234 crores, even stronger growth due to operating leverage at 63% growth over the same period last year."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:56",
+                                    "text": "Starting with the Asset Management business, the strong performance momentum across mutual funds, PMSs and AIFs, coupled with rising distribution network, resulted in gross flows in the third quarter of INR23,300 crores, which is up by 362% year on year."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:12",
+                                    "text": "Our Asset Management net flows also grew multifold from INR2,400 crores in the same quarter last year to INR18,500 crores in the third quarter of this year, which is more than 7 times YoY, led by 97% of the AUM are meaningfully outperforming the underlying benchmarks."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:32",
+                                    "text": "As you know, we had announced earlier that we crossed 1 lakh crore AUM milestone in July."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:38",
+                                    "text": "And by December, I'm happy to state that our asset management AUM stands at over INR130,000 crores, up by over 100% year on year."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:47",
+                                    "text": "Our mutual fund AUM out of this INR130,000 crores stood at INR98,000 crores, up by 128% year on year."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:56",
+                                    "text": "We added 16 lakh SIPs in the third quarter."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:59",
+                                    "text": "Our SIP flows for the third quarter stood at INR2,922 crores, resulting in an SIP AUM book of nearly INR21,000 crores as of December of '24."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:10",
+                                    "text": "I'm happy to share that our mutual fund market share continues to rise."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:14",
+                                    "text": "Our gross sales market share increased from 1.9% in the third quarter of last year to 5.8% in the third quarter of this year."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:22",
+                                    "text": "Our net sales market share increased from 3% in the same quarter last year to 9.7% in the third quarter of this year."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:29",
+                                    "text": "And finally, our SIP market share increased from 1.5% in the same quarter last year to 3.8% in the third quarter of this year."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:37",
+                                    "text": "Also, a side of mutual funds, our alternate AUM grew by 50% year on year to nearly INR33,000 crores."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:46",
+                                    "text": "We are now amongst the top players in terms of incremental flows even in alternates, led by strong performance and rising distribution network."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:56",
+                                    "text": "Our AMC business has strong processes in place to deliver reasonable returns for our unitholders, and we expect MOAMC to be among the top players in the segment, supported by strong scale-up in distribution as well."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:12",
+                                    "text": "Turning to the Private Equity and Real Estate businesses."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:15",
+                                    "text": "These businesses have a fee earning AUM of INR10,560 crores and a mark-to-market AUM of over INR17,000 crores."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:24",
+                                    "text": "A substantial amount of carry, as we have explained in the past calls, will be earned on these funds."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:30",
+                                    "text": "The third quarter revenues for this business stands at INR52 crores, up by 34%."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:35",
+                                    "text": "Here again, like mutual funds and other alternate assets, we believe that there is low penetration of private equity real estate products compared to the Western world and a long runway for growth."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:46",
+                                    "text": "Our revenues for Asset Management and PRE business collectively were at INR274 crores, up by 54%, and profit stood at INR137 crores, up by 65%."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:57",
+                                    "text": "Turning to the Private Wealth Management business."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:59",
+                                    "text": "The rising wealth among HNIs/UHNIs will drive strong growth for our Private Wealth business."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:05",
+                                    "text": "We continue to take several initiatives in this business."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:08",
+                                    "text": "In the nine months, we focused on several senior level hiring to strengthen the overall leadership strength of the business."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:18",
+                                    "text": "This improves our UHNI and family office proposition, and positions us strongly to be a leading player in the private wealth business in the next three years' time."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:26",
+                                    "text": "Our private wealth AUM stands at about INR150,000 crores as of December, up by 34% year on year."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:33",
+                                    "text": "Revenue stood at INR278 crores for the quarter, up by 63% year on year."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:38",
+                                    "text": "Profits stood at INR97 crores, up by 57% year on year."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:43",
+                                    "text": "For the nine-month period too, we have seen very strong growth rates."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:47",
+                                    "text": "Our revenues grew by 48% to INR706 crores while profits grew by 45% to INR246 crores."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:56",
+                                    "text": "The total relationship manager count increased by 27% year on year to 600 crores."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:03",
+                                    "text": "The stronger revenue growth that you saw during the nine-month period is clearly an outcome of the improved productivity that we have guided for."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:10",
+                                    "text": "We expect improvement in productivity to continue in the coming quarters and the next couple of years as only 29% of all our RMs have a vintage of over three years."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:21",
+                                    "text": "Turning to our Capital Market businesses, which is Institutional Equities and Investment Banking."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:26",
+                                    "text": "Revenues for the third quarter stood at INR151 crores, up by 70% year on year."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:31",
+                                    "text": "Fee income stood at INR60 crores, up by 154% year on year."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:35",
+                                    "text": "Profit after tax stood at INR61 crores, up by 50% year on year."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:40",
+                                    "text": "In the Institutional Equities business, we now have a 70-plus equity research and corporate access team."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:47",
+                                    "text": "This team covers over 300 companies across 24 sectors, catering to about 900 institutional clients."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:53",
+                                    "text": "The Investment Banking business has seen a meaningful scale up."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:58",
+                                    "text": "We have completed 35 deals, aggregating to INR46,000 crores in the nine-month period."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:03",
+                                    "text": "Once again, we are very happy to share that we were ranked number one all India in the QIP league tables for the nine months ending December '24."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:15",
+                                    "text": "We've strengthened our team over the last few quarters."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:17",
+                                    "text": "And given that our deal pipeline, including IPOs, is the richest ever, it gives us strong growth visibility in the coming quarters."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:27",
+                                    "text": "Turning to our Housing Finance business."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:29",
+                                    "text": "Our AUM for this business grew by 15% year on year to INR4,343 crores."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:34",
+                                    "text": "We have meaningfully invested in our sales team."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:38",
+                                    "text": "Our RM count has increased by 46% to 1,246 numbers."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:44",
+                                    "text": "Disbursements, as a consequence, has gone up by 92% year on year to INR1,000 crores with quarter 3 disbursement at INR394 crores, up by 67% year on year."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:55",
+                                    "text": "The NII for the business stood at INR88 crores, up by 10% year on year."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:59",
+                                    "text": "And the asset quality continues to be quite good with gross NPAs of 140 basis points and net NPAs of 80 basis points."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:09",
+                                    "text": "Finally, turning to our treasury investments."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:11",
+                                    "text": "Our total equity investments, including alternate funds, grew to INR8,464 crores, up by 44% year on year as of December '24."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:23",
+                                    "text": "Our 10-year CAGR growth rate of this treasury book, led by an XIRR of over 20% and reinvestment of our cash flows, has also been over 40% for the last 10 years' time."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:37",
+                                    "text": "To conclude, we believe that the cumulative household savings, which was $14 trillion in the last quarter century or last 25 years as per a study that we have published will rise to nearly $126 trillion in the next 25 years."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:56",
+                                    "text": "Importantly, there will be a higher share of financial savings, allocation to equities, exposure to alternates and greater concentration of wealth as we create this additional $126 trillion of savings."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:11",
+                                    "text": "This, we believe, is really the mega trend that is driving multiple businesses of the group, whether it's the asset management business, wealth management business, private wealth business, alternate capital markets."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:21",
+                                    "text": "Nearly every business of ours will be favorably impacted by the financialization of this huge pool of $126 trillion of savings."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:31",
+                                    "text": "We have already delivered a profit after tax CAGR of 42% over the last 10 years and a net worth CAGR of 24% over the last 10 years, while maintaining strong payouts, doing three buybacks, not raising any capital since our IPO back in 2007."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:48",
+                                    "text": "We expect these mega trends supported by a strong brand, very strong balance sheet will help us deliver continued best-in-class earnings growth and return ratios to our shareholders."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:58",
+                                    "text": "We now open the floor for Q&A."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:03",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:03",
+                                    "text": "(Operator Instructions) Uday Pai, Investec."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "udaypai",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:04",
+                                    "text": "I have multiple questions on the Wealth Management side."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:41",
+                                    "text": "So firstly, this quarter, you saw a mix of your APs and direct revenue shifting towards more of direct."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:51",
+                                    "text": "And simultaneously, you saw a quarter-on-quarter decline in market share, both in terms of cash ADTO and F&O premium."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:00",
+                                    "text": "So can you give some color on that as to what has happened?"
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:04",
+                                    "text": "And secondly, have we changed the pricing in F&O because there is a change in regulation and it impacts your revenue directly."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:12",
+                                    "text": "That's on the wealth side."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:15",
+                                    "text": "And on the Private Wealth Management side, while your distribution income has increased meaningfully quarter-on-quarter basis, your AUM has not increased."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:25",
+                                    "text": "So is there some kind of transactional products or insurance-like products which are not included in AUM, but in accounts for some revenue?"
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:37",
+                                    "text": "Those are the questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ajaymenon",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:43",
+                                    "text": "On the Wealth Management side, as you spoke about the fall in the market share on cash and F&O and regarding the pricing, surely, the per lot pricing based on the contract size increase has been implemented for our customers based on the changes in the lot size, which is a normal process, which we had done earlier when it got reduced and now when it got increased."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:05",
+                                    "text": "So that's the standard thing, which we do."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:08",
+                                    "text": "Coming to the overall market share, you must have seen the changes which have happened across the market for derivatives and similar overall trend in the market."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:19",
+                                    "text": "And typically, we have seen in our customer base with the advisory facilities which we have in the short term that we surely have a bigger impact when the markets go down."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:30",
+                                    "text": "And similarly, we see a bigger impact on the positive side also."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:34",
+                                    "text": "So I think it is more of a trend because of the immediate fall in the market where we have slightly fallen in the market share."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:39",
+                                    "text": "But if you look at the overall revenue, we are much better off in the overall perspective when we look at the revenue side of it."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:45",
+                                    "text": "Coming to the"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:47",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:47",
+                                    "text": "As far as the Private Wealth Management assets are concerned, so while net flows during the quarter is at INR5,300 crores, but the overall assets have marginally dipped because of the mark-to-market on the assets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:24",
+                                    "text": "(Operator Instructions) Vivek Ramakrishnan, DSP Mutual Fund."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vivekramakrishnan",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:30",
+                                    "text": "I have two questions on the lending book on the Wealth Management business as well as in the housing finance companies."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:39",
+                                    "text": "In Wealth Management, as well as private wealth management, your lending book has been coming down."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:45",
+                                    "text": "I guess that is linked to market volatility and decline."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:48",
+                                    "text": "But do you see the trend reversing or in terms of people not wanting to do as much speculative activity or taking margin trading funding as in the past?"
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:58",
+                                    "text": "And you also mentioned that the margins have expanded, so I wanted to know in the competitive business like this, what would be the sustainable level of margins."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:07",
+                                    "text": "So that's on the Wealth Management business."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:08",
+                                    "text": "I'll just ask the HFC business question also."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:11",
+                                    "text": "Are you seeing that the credit quality is holding up because in many parts of the business you're seeing, actually, your numbers are quite strong."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:19",
+                                    "text": "And what I wanted to ask was your credit costs are actually a negative number this quarter."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:23",
+                                    "text": "So what drove that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:24",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:27",
+                                    "text": "As far as the lending book is concerned on the wealth management side, so actually, if you see, there is a wealth and both private wealth, there is a marginal dip on a sequential basis of about 5%."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:42",
+                                    "text": "So you will see that while markets have corrected very sharply, but this book has largely been resilient to that."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:48",
+                                    "text": "So there's only a marginal dip, which is there."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:51",
+                                    "text": "However, actually, NIIs have gone up, and in fact, because of the improvement of our spreads also because our cost of funds have come down by 30 basis points on a sequential basis."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:05",
+                                    "text": "Housing, if you could just repeat the question, yes?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vivekramakrishnan",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:08",
+                                    "text": "Negative credit cost."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:10",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:10",
+                                    "text": "So the negative credit cost is actually a function of recoveries from our past written-off cases because earlier, what we had written off in FY 2019-20, we had a recovery from those assets."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:26",
+                                    "text": "And that is why you see the credit cost, to that extent, is a reversal in the quarter 3 P&L."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:33",
+                                    "text": "However, on a steady-state basis, our asset quality has been very strong."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:37",
+                                    "text": "So there's no incremental provision cost also in our quarterly P&L."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:43",
+                                    "text": "(Operator Instructions) Abhijeet Sakhare, Kotak Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijeetsakhare",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:04",
+                                    "text": "I had a question on the Private Wealth business."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:06",
+                                    "text": "If you could give some broad breakup of the overall AUM there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:28",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:23:33",
+                                    "text": "So actually, the ARR assets is at INR32,000 crores."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:23:39",
+                                    "text": "And the transaction bearing assets are at INR116,000 crores."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:23:44",
+                                    "text": "And within this INR116,000 crores of transaction bearing assets, INR46,000 crores is the custody assets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijeetsakhare",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:23:52",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:23:52",
+                                    "text": "Got that."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:23:52",
+                                    "text": "And the ARR asset, is there a further split that you can share in terms of, let's say, equity debt, fixed income?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:04",
+                                    "text": "So actually, these are distribution assets into mutual funds and alternate assets."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:09",
+                                    "text": "So the total ARR assets are INR26,000 crores of distribution assets, almost INR3,000 crores of advisory assets and INR2,700 crores of lending book."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "abhijeetsakhare",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:21",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:23",
+                                    "text": "Got that."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:24:25",
+                                    "text": "And last one is -- if -- between the private wealth and your alternates business, what would be the overall, what you call, cross-sell or double count of AUM?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ajaymenon",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:00",
+                                    "text": "So we'll come back with this cross-sell number."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:04",
+                                    "text": "We don't have it handy here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:38",
+                                    "text": "(Operator Instructions) Manan Mundra, individual investor."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:41",
+                                    "text": "I have two questions relating to customers' stickiness."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:47",
+                                    "text": "First is, if you can provide the customer vintage-wise revenue, just if we segregate them in separate buckets, for example, zero to two years, three to six years, and six years and above."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:00",
+                                    "text": "So that's one."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:01",
+                                    "text": "Second is client revenue, whether the client revenue increases as their age increases because generally, the income of the clients also increases with their age."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:26:14",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:15",
+                                    "text": "So this is -- this question is for which business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:19",
+                                    "text": "This is for broking, wealth management business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:24",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:24",
+                                    "text": "So as the vintage improves, all our revenues have been increasing for our clients that is there."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:32",
+                                    "text": "So that's because not only we have broking, but we also do the cross-sell, and our cross-sell ratio has been improving."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:39",
+                                    "text": "So that's how it is."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:40",
+                                    "text": "So we don't provide the exact numbers of the vintage of the customer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:45",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:46",
+                                    "text": "And whether the -- as the age of the clients are increasing, do we -- are we getting additional shares from additional revenue from those clients?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:56",
+                                    "text": "Yes, that's what I mentioned."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:26:57",
+                                    "text": "So as the vintage improves across every bucket, we see the increase in the revenue from the same customer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:04",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:05",
+                                    "text": "And have we seen any disproportionate rise in the margin calls from the clients -- for the clients because of the recent fall in the market?"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:13",
+                                    "text": "And do we see any systemic risks around that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:18",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:18",
+                                    "text": "Actually, we have seen that the -- because of the changes which SEBI has implemented on the margins and after margins, the impact of the fall is very minimal, and we don't see any big impact coming on an overnight basis."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:31",
+                                    "text": "And there's a lot of cash which the clients are carrying currently, and we don't see a big pressure on the selling as such because of the fall in the markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:27:41",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:27:43",
+                                    "text": "And the last is, have we implemented any support services?"
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:27:49",
+                                    "text": "We are giving distribution products like insurance and credit products as well."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:27:54",
+                                    "text": "So -- so have we -- do we have any support infrastructure if customers are facing any issues around that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:02",
+                                    "text": "So we have our complete separate team for the distribution side."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:06",
+                                    "text": "We have a -- as told in the initial of the call, there are 600 people dedicated for the distribution business."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:12",
+                                    "text": "Plus from the insurance perspective, we have a dedicated team, plus the insurance companies have their own team, which sits out of our office for these focuses."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:20",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:21",
+                                    "text": "And the last and final is, have we -- do we have any restrictions because of any regulations around sharing data from one entity to another, for example, sharing housing finance company data with AMC or vice versa?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "navinagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:28:43",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:28:44",
+                                    "text": "We have growth across all the businesses."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:28:47",
+                                    "text": "Many of them are regulated by different regulators."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:28:50",
+                                    "text": "So these businesses operate stand-alone as separate entities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mananmundra",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:28:55",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:28:56",
+                                    "text": "So do we have any issues for cross-selling because of those restrictions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "navinagarwal",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:01",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:01",
+                                    "text": "So let's say the broking business has its own customer base."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:06",
+                                    "text": "And they are free -- open architecture to sell the best products."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:10",
+                                    "text": "And if it turns out that -- any of the firm's products turn out to be the best product, and that is an option that is available also."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:21",
+                                    "text": "Sorry, I'll just -- so cross-sell does not necessarily mean the firm's products."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:25",
+                                    "text": "Cross-sell could mean third-party products."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:28",
+                                    "text": "Yes, please go ahead with the next question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:31",
+                                    "text": "Umang Shah, Kotak Mutual Fund."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "umangshah",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:37",
+                                    "text": "Congratulations on a good quarter."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:38",
+                                    "text": "I had two questions pertaining to the asset management business."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:29:44",
+                                    "text": "One is, if you could just throw some light, I mean, last few weeks have been fairly volatile in markets."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:52",
+                                    "text": "And if you could just share some of the trends that you guys are witnessing into your -- in terms of the net flows or the SIP registrations, how the flows have been, given that markets have been volatile and some of our schemes have also seen a fair bit of softness in terms of performance."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:13",
+                                    "text": "So that's the first one."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:14",
+                                    "text": "And on the SIP bit, probably if you could also throw some color in terms of while the gross number looks extremely strong, I mean, it's sort of an ongoing debate in the industry about gross and net."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:26",
+                                    "text": "If you could just throw some color on that, that would be really helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:30",
+                                    "text": "So on the SIP front, our gross and net is very similar."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:38",
+                                    "text": "Second, in terms of incremental flows that we are getting, well, January is the second strongest month that we have had incremental flows in our history."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:56",
+                                    "text": "The strongest -- the earlier strongest was December; January and November look similar."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:05",
+                                    "text": "Overall, our net new flows, market share is higher than our AUM market share."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:15",
+                                    "text": "Even today in all cohorts, you look at it city-wise, you look at it distributor-wise, in any cohort, our new flow market share -- net new flow market share is multiple times our AUM market share."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "umangshah",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:38",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:40",
+                                    "text": "Just one more question on the asset management piece, while on the wealth and the private wealth piece, we have detailed our strategy in terms of expanding distribution."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:49",
+                                    "text": "On the asset management piece, just wanted to understand have we added more to our distribution maybe through different channels?"
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:00",
+                                    "text": "Just a little more color on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:03",
+                                    "text": "So we are expanding very strongly all across."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:07",
+                                    "text": "So to give you substance, beginning of the year, the AMC business had 250-odd people."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:16",
+                                    "text": "Today, we hope to end the year with over 600."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:20",
+                                    "text": "Most of the incremental has gone into expanding our on-the ground city presence, and beefing up the sales team."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:30",
+                                    "text": "So it is both spread and depth."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:34",
+                                    "text": "On top of it, we have also gotten into, I would say, industry first, industry second, telecalling team to sell to our investors and other investors."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:53",
+                                    "text": "So very, very strong growth on the ground and profitable growth as well."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:05",
+                                    "text": "So I think we are pretty good on that front."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "umangshah",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:11",
+                                    "text": "Just one last question, which I want to just squeeze in."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:13",
+                                    "text": "On our housing finance business, I mean, in the past, we have guided for a more normalized growth of about 15% to 20% on AUM."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:25",
+                                    "text": "Do we still hold same guidance?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:28",
+                                    "text": "Or are there any changes to that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:33",
+                                    "text": "Umang, so we hold the same guidance to that."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:36",
+                                    "text": "In fact, we hold the 20% increase in the AUM guidance for this financial year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "umangshah",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:42",
+                                    "text": "And going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:45",
+                                    "text": "So going forward, this run rate will improve because if you see, we have been continuously adding talent on our sales side."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:53",
+                                    "text": "So in fact, our RM count in FY24 was doubled over FY23."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:59",
+                                    "text": "Similar in FY25, this base is up by another 50%."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:34:03",
+                                    "text": "So we are clearly building a capacity of RMs to improve our disbursement run rate, and that's why you will see the AUM growth to be better overall with the additions in the RMs as well as improvement in the product a little also, which has happened in the last one year as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:34:29",
+                                    "text": "Dipanjan Ghosh, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipanjanghosh",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:35",
+                                    "text": "Just a few questions from my side."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:37",
+                                    "text": "First, on the Private Wealth business."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:40",
+                                    "text": "If I look at your overall transactional income, ex of broking income, it seems that has gone up meaningfully during the quarter compared to a steady-state run rate."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:51",
+                                    "text": "So is there some carry income that has been booked or some sort of syndication activity that you have done?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:56",
+                                    "text": "If you can give some color on that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:57",
+                                    "text": "So that would be my first question."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:35:01",
+                                    "text": "My second question would be, while you mentioned that your overall flows on the mutual fund side has been quite Strong, maybe similar to November levels or maybe one of the best in the history of the company."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:35:14",
+                                    "text": "I wanted to get some color on, when you talk to, let's say, feet on street or your distributors, what are they sensing in terms of incremental sentiment because this is probably the first time retail customers are seeing a prolonged -- likely to see a prolonged period of paying out there?"
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:35:32",
+                                    "text": "The third and the last question is more on -- again, going back to the Private Wealth division and maybe in sync with the Capital Markets division, you mentioned that your pipeline on the IB side is holding up quite well."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:45",
+                                    "text": "But when you talk to, let's say, your clients, what is hope that you see a prolification of some of these deals?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:52",
+                                    "text": "And in that context, from a new client addition in the private wealth side or new money getting created, how do you see the trajectory maybe in FY26?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:36:04",
+                                    "text": "So let me take the first question on the Private Wealth Management business."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:36:08",
+                                    "text": "So in the last quarter, we've seen increased activity of alternate asset sales."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:36:14",
+                                    "text": "So we've seen a lot of activity from ultra-HNI family offices in the co-investment space."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:36:20",
+                                    "text": "So that has contributed to the increase in transactional revenue."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:25",
+                                    "text": "Point number three, yes, there is a lot of increase in activity on the IB side."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:32",
+                                    "text": "And we are increasing coverage over monetization events, over large liquidation events, so we should see a lot of traction around that in terms of new client acquisition and new client sales in FY26."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:52",
+                                    "text": "In terms of distributors and the client response to this correction, well, if I share with you the trends that we have seen over the past four weeks on the mutual fund side, we have seen some reduction."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:37:16",
+                                    "text": "We believe we haven't lost market share."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:37:20",
+                                    "text": "So this should be industry-level reduction in net flows."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:37:25",
+                                    "text": "So that is something that we have noticed."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:37:28",
+                                    "text": "On the alternate side, I think our flows adds close to record levels."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:37:36",
+                                    "text": "So there, we haven't seen any slowdown."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:37:39",
+                                    "text": "So if we look at it, the behavior of retail versus HNI, so I think the HNI part is holding up much better."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:37:46",
+                                    "text": "They are taking it as an opportunity."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:49",
+                                    "text": "The correction gives them a great opportunity to put in the next -- lot of money to work."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:56",
+                                    "text": "Retail may be behaving a tad differently."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipanjanghosh",
+                            "segments": [
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:00",
+                                    "text": "Just one small follow-up, if I may, on the first question."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:38:04",
+                                    "text": "When you mentioned that the activity levels were strong in 3Q and maybe more on alternate side, so the transactional income that you have booked would be the upfront fees that is still permissible, right?"
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:38:14",
+                                    "text": "Is my understanding correct?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:38:15",
+                                    "text": "That's right, that's right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:38:24",
+                                    "text": "Avinash Singh, Emkay Global."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "avinashsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:27",
+                                    "text": "Congratulations on a great set of numbers."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:33",
+                                    "text": "A couple of questions."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:34",
+                                    "text": "The first one, if you can help us in terms of your asset management, AUM, how much of it is within your group ecosystem distribution, like wealth and private wealth?"
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:50",
+                                    "text": "Together, how much they contribute to this distribution?"
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:38:54",
+                                    "text": "And in your data, say, disclosure, where these are get captured?"
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:38:58",
+                                    "text": "Do they get captured in direct and/or wealth management piece?"
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:39:02",
+                                    "text": "So that's question number one."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:39:04",
+                                    "text": "And on the private wealth side, the thing here is that, of course, you have been kind of in expansion mode ramping up your RM and all."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:39:13",
+                                    "text": "So the question is that if I were to look at in terms of your kind of a focused segment, do you have -- I mean, where this private wealth split in, I mean, like INR5 crore per client investable asset or higher or lower?"
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:39:28",
+                                    "text": "Or put it the other way, what is the median typically investable asset, not the customer you said, investable asset you will have as your kind of a focus segment for the private wealth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:39:40",
+                                    "text": "On the first question, on the captive AUM, for the asset management business, so actually, between wealth and private wealth, the asset size is just 15% of our AMC AUM."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:39:52",
+                                    "text": "And this number is also moderately coming down."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:57",
+                                    "text": "As far the Private Wealth business"
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:40:00",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:40:00",
+                                    "text": "If you look at families with a financial net worth of INR25 crores plus in the private wealth management business, we onboard with INR3 crores plus."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:40:18",
+                                    "text": "Sanil Desai, ICICI Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanildesai",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:40:25",
+                                    "text": "So I just wanted to ask that what kind of traction is seen in the net flows and the new NFOs which Moti has launched?"
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:40:33",
+                                    "text": "Because I think in last one or two concall, the strategy was said that to expand the AMC business you were targeting around one NFO per month."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:40:42",
+                                    "text": "So how has that strategy been?"
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:40:44",
+                                    "text": "What is the pipeline of NFOs?"
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:46",
+                                    "text": "And if I may, then in this period where there has been market weakness, has there been any weakness in the flows seen in the NFOs?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:58",
+                                    "text": "So as we speak, we are just opening our innovation fund."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:41:03",
+                                    "text": "This is the first stage of that fund loans."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:41:06",
+                                    "text": "So we will get the trends over a period of time."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:41:10",
+                                    "text": "Otherwise, we have been launching a flew of new products overall with very, very satisfactory inflows during the NFO period."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:41:23",
+                                    "text": "And post NFO is when we have seen very, very strong scale-ups in several of our products."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:41:32",
+                                    "text": "So something like a business cycle fund, multi-cap fund, small cap fund, they were -- and large cap, when they were launched was OpEx size."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:41:46",
+                                    "text": "But today, they account for a very large part of the net inflows in that cohort."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:41:54",
+                                    "text": "And the current sizes are multi-times our launch sizes."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:59",
+                                    "text": "So that has definitely happened to us."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:01",
+                                    "text": "So now our spread of inflows is very well diversified."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanildesai",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:42:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:42:10",
+                                    "text": "And just a small follow-up."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:42:13",
+                                    "text": "Has our strategy changed because of the market weakness of launching one NFO per month or is that broadly same going ahead?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:42:20",
+                                    "text": "(spoken in foreign language)"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:42:20",
+                                    "text": "Lalit Deo, Equirus Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lalitdeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:42:40",
+                                    "text": "Sir, just two questions."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:42:41",
+                                    "text": "So firstly, in the Private Wealth Management side, so like in this particular quarter, like we have seen a strong addition of the family."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:42:49",
+                                    "text": "However, in terms of net sales, that number might not have picked up very well."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:42:56",
+                                    "text": "So just wanted to understand, like when we onboard a family, then do we get that initial INR3 crore per family at one go?"
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:43:03",
+                                    "text": "Or is it like spread over multiple months?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:43:08",
+                                    "text": "Typically, we would onboard a family if we find that the financial net worth is about INR25 crores at a lower amount as well, but then the endeavor will be to get the family up to INR3 crores plus within a year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lalitdeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:43:17",
+                                    "text": "And similar to that, so we are seeing addition in the family side."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:43:26",
+                                    "text": "So probably the RMs that we have added over the last three years, so they are -- their productivity levels are improving."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:43:31",
+                                    "text": "So from here on, do we plan to add more RMs or first to improve the productivity of the existing RM base and then look to add more RMs further?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:43:44",
+                                    "text": "No, we continue to invest in both engines."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:43:46",
+                                    "text": "So first is, addition of new wealth managers is a constant effort."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:43:50",
+                                    "text": "And second is, all the wealth managers who are onboard and below three years of vintage, we continue to work on the productivity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lalitdeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:44:00",
+                                    "text": "And sir, just thirdly, AMC side of it, just wanted to understand, like so we have seen good traction in the flow of the alternate side."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:08",
+                                    "text": "So like probably how should we look at it for like for FY26?"
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:12",
+                                    "text": "Like do we have any production pipelines at this moment?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:44:16",
+                                    "text": "So we have -- so let's understand who we are."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:22",
+                                    "text": "We are a growth-focused house."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:25",
+                                    "text": "We seek to make money for our investors by looking at spaces, businesses where earnings growth quotient can be an order higher than the index earnings growth quotient."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:44:39",
+                                    "text": "So towards that, if you see our alternate platters, we have five strategies, which look at the problem from different sides."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:44:50",
+                                    "text": "If we think founders, promoters, can drive growth faster, we have one."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:44:56",
+                                    "text": "If we think there are spaces in the market where the tailwind of value migration will aid growth, there's another."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:45:03",
+                                    "text": "Third cut could be mid- to mega, if there are businesses which today being small, have a better propensity of growth, that's the third one."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:45:15",
+                                    "text": "We have another one where -- NTDOP, where we are looking at the next trillion dollar growth of the country, which spaces will be touched and formulate the portfolios."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:45:29",
+                                    "text": "So I think in terms of growth, we have covered all sides."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:45:36",
+                                    "text": "So on the ultimate front, our whole thought is to stick to same strategies and grow them all over a period of time."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:45:49",
+                                    "text": "So if you look at our strategies, the construct and the name, you should feel that our strategies are managed in true to label format."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lalitdeo",
+                            "segments": [
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:46:04",
+                                    "text": "And sir, just lastly, so a lot of -- so what we've been hearing like a lot of AMCs have been trying to -- due to their increase in MTM gains, a lot of AMCs have rationalized some distributor commissions."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:46:18",
+                                    "text": "So like we also have some large schemes within ourselves."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:46:22",
+                                    "text": "So do we also envisage that, like where will be trying to cut down our distributor commissions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashishshanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:46:34",
+                                    "text": "So growing profitability is going to be our endeavor."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:46:38",
+                                    "text": "We have taken some steps."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:40",
+                                    "text": "4Q will show the full impact of those steps."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:46:54",
+                                    "text": "Sanjaya Satapathy, Ampersand Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjayasatapathy",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:47:00",
+                                    "text": "Sir, two questions."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:47:02",
+                                    "text": "One on brokerage side, we hear that your market share has gone down a bit again, and you've taken some pricing action."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:47:13",
+                                    "text": "Can you just help me understand what will be the near-term as well as long-term strategy in this area for you to gain market share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:47:22",
+                                    "text": "So on the overall side, what we have seen is that we have been continuously increasing our market share."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:47:28",
+                                    "text": "If you look at the overall trend in the last two years, this blip which we have seen in this quarter is mainly because of a market where we have seen that when the markets fall, typically, because of our advisory and all that, we are also a little cautious with the investors."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:47:42",
+                                    "text": "So typically, when we see these kind of trend, there can be a blip in the overall market share."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:47:46",
+                                    "text": "But the overall trend, if you look at it from the last two years' perspective, we have been growing the market share."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:47:51",
+                                    "text": "And we feel with the quality of advice and the quality of investors where we focus on much more quality clients, our market share strategy will always be on the growth phase because of the latest changes also which has come into the picture where the contract size has gone up and the overall expiry turnover, which was not our strength compared to discounts, our overall market share should increasingly benefit in the overall scheme of things."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:48:17",
+                                    "text": "Coming to the pricing part, as I told you earlier, the pricing is mainly a factor of the number of -- the lot size."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:48:22",
+                                    "text": "So we changed based on the lot size of the contract, which has gone up now."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:48:27",
+                                    "text": "So automatically, the brokerage fee value changes based on the lot size, so which has come down when the lot size came down."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:48:34",
+                                    "text": "When the lot size went up, we increased the brokerage."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:48:35",
+                                    "text": "So it's more linear to the lot sizes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjayasatapathy",
+                            "segments": [
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:48:37",
+                                    "text": "But is there any long-term plan of aggressively tapping the retail market through technology intervention and app based, I think, with many, many others have done."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:48:54",
+                                    "text": "Can you just share your thought on that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:48:57",
+                                    "text": "So we do have a digital setup and we have a mobile app, which is very clearly aligned with the overall competition as such."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:49:06",
+                                    "text": "And we are confidently seeing increasing growth on the digital side also in our overall volumes."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:49:13",
+                                    "text": "And we are very confident on the overall growth in that segment, including the overall distribution, which we align with our overall broking business."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:49:22",
+                                    "text": "However, we are very clear that we will not be going on the discount side of the business and we are focusing on the quality."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:49:28",
+                                    "text": "Having said that, the digital business and the digital client acquisition has been increasing month-on-month for us on overall scheme of things."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjayasatapathy",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:49:37",
+                                    "text": "And last question, sir, your -- this mutual fund AUM, can you please give me a bit of a bifurcation in terms of debt equity?"
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:49:44",
+                                    "text": "And within that equity, how much is ETF and how much is non-ETF?"
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:49:50",
+                                    "text": "And very last thing that I would like to understand is that because you are one of those who have the Nasdaq ETF, et cetera, which -- and then because of which, are you seeing some better inflow?"
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:50:02",
+                                    "text": "And are you being able to kind of withstand this slowdown in Indian market better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:50:08",
+                                    "text": "Sanjaya, offshore is -- people can't invest in the offshore strategies."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:50:15",
+                                    "text": "We are limited up in those."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:50:17",
+                                    "text": "So no house can accept monies for offshore strategy."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:50:22",
+                                    "text": "So that's not the source of growth."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:50:24",
+                                    "text": "Second, of our INR1.3 lakh crore, close to INR27,000 crores is passive, of which Nasdaq and S&P is INR7,000."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:50:34",
+                                    "text": "INR10,000 crores."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:50:36",
+                                    "text": "A total of 10,000 crores, rest of it is India focused strategies."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:50:43",
+                                    "text": "ETFs are a very, very small part of total."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:46",
+                                    "text": "We have just now started to launch ETFs of several of our strategies."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:50:52",
+                                    "text": "But AUM-wise, it's not very meaningful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjayasatapathy",
+                            "segments": [
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:50:57",
+                                    "text": "So will the number of schemes go up meaningfully over the next one, two years for Motilal, and that will be the biggest -- one of the key driver of growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:51:10",
+                                    "text": "So as we understand, on the mutual fund side, people look at various cohorts, which have been decided by industry participants and investors allocate money."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:51:24",
+                                    "text": "We are, today, not there in a few cohorts."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:51:27",
+                                    "text": "We will be there as the year goes by."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:51:30",
+                                    "text": "On the thematic side, we have just started the journey."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:51:34",
+                                    "text": "If we see some of the larger houses, they have 10, 11 thematics."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:39",
+                                    "text": "We just have got two."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:41",
+                                    "text": "So over the period of three years, you -- we have a very safe launch calendar frankly."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:48",
+                                    "text": "You would see us cover a lot of ground on the active side and also on the passive side."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:51:56",
+                                    "text": "So every month, one should expect us to launch a new fund broadly speaking."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjayasatapathy",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:52:06",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:52:06",
+                                    "text": "So I don't want to kind of sound -- give any value judgment, but any publicity is good publicity as they say, and hoping that the controls, et cetera, that we saw throughout last one month, you'll leverage it positively."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:52:23",
+                                    "text": "Wish you all the best."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:52:28",
+                                    "text": "Next question is from Mahek from Emkay."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:52:32",
+                                    "text": "Just one question from my side."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:52:36",
+                                    "text": "If I look at the private wealth business, the employee cost has gone up significantly on a sequential basis."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:52:43",
+                                    "text": "So just wanted to know, is it largely on account of the RM addition?"
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:52:48",
+                                    "text": "Or is there anything else there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedcompanyrepresentative",
+                            "segments": [
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:52:52",
+                                    "text": "So as dictated in our presentation, we continue to invest in senior talent to grow the ultra-HNI and family office business as well as wealth managers."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:53:02",
+                                    "text": "And typically, as explained in the earlier calls as well, the productivity comes in as the vintage grows."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:53:17",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:53:20",
+                                    "text": "Due to time constraints, we'll have to take that as the last question."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:53:23",
+                                    "text": "I will now hand the conference back to Mr. Shalibhadra Shah for closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shalibhadrashah",
+                            "segments": [
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:53:28",
+                                    "text": "On behalf of Motilal Oswal Financial Services, I would like to thank every participant for attending the Q3 FY25 concall."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:53:36",
+                                    "text": "In case of any further queries, please do get in touch with our Investor Relations Desk or me."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:53:40",
+                                    "text": "Thank you, and have a good day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:53:42",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:53:45",
+                                    "text": "With that, we conclude today's conference."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:53:47",
+                                    "text": "Thank you for joining us, ladies and gentlemen."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:53:50",
+                                    "text": "You may now disconnect your lines."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

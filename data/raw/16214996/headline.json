@@ -1,0 +1,59 @@
+{
+    "EventId": 16214996,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Independent Bank Corp (Massachusetts) Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-20T07:28:24",
+    "Duration": {
+        "StartDateTime": "2025-01-17T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Independent Bank Corp (Massachusetts)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INDB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883367153",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7169C3C5-868E-4013-92BF-AF0502B89958"
+    },
+    "Transcript": {
+        "TranscriptId": "2A1F967F-2C4C-4D72-9A2A-5B3DC04D1DCD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

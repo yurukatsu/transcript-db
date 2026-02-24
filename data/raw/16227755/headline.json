@@ -1,0 +1,71 @@
+{
+    "EventId": 16227755,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Primis Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T15:47:03",
+    "Duration": {
+        "StartDateTime": "2025-01-29T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Primis Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4554342",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6751109D-53E8-4A5D-AEE2-FA57B43643CE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B8AFDC3D-FF20-42CD-B61F-6B0DDD48BC97"
+    },
+    "Transcript": {
+        "TranscriptId": "57F111A9-D5AE-4887-9F2B-295C8C33B111",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

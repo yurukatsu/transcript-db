@@ -1,0 +1,2053 @@
+{
+    "event_id": "16214125",
+    "last_edited": "2025-01-10T02:01:40",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138660420741\nEvent Name: NVIDIA Corp CES Fireside Chat Hosted by JPMorgan\nEvent Date: 2025-01-07T16:00:00 UTC\n\nC: Colette Kress;NVIDIA Corp;Chief Financial Officer, Executive Vice President\nP: Unidentified Participant;;\nP: Harlan Sur;J.P. Morgan Securities LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "colettekress": {
+                "id": "colettekress",
+                "first_name": "Colette",
+                "last_name": "Kress",
+                "company_name": "NVIDIA Corp",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "harlansur": {
+                "id": "harlansur",
+                "first_name": "Harlan",
+                "last_name": "Sur",
+                "company_name": "J.P. Morgan Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:02",
+                                    "text": "Welcome, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:04",
+                                    "text": "I would like to inform all participants that this conference call is being recorded, and parts of this call may also be reproduced in JPMorgan Research."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:13",
+                                    "text": "Views and opinion expressed by any external speaker on this call are those of the speaker and not of JPMorgan."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:23",
+                                    "text": "If you have any objection, you may disconnect at this time."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:26",
+                                    "text": "I would now like to turn the call over to Harlan Sur."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:30",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:34",
+                                    "text": "Happy New Year's, and welcome to JPMorgan's virtual fireside chat series here at the 2025 Consumer Electronics Show."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:40",
+                                    "text": "My name is Harlan Sur, semiconductor and semiconductor capital equipment analyst for the firm."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:46",
+                                    "text": "Very pleased to have Colette Kress, Chief Financial Officer of NVIDIA, here with us this morning."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:51",
+                                    "text": "It's been a tradition, past 11 years, to have the NVIDIA team kick off the investor events here at CES."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:58",
+                                    "text": "I've asked Colette to start us off with an overview of Jensen's keynote last night, and then we'll go ahead and kick off the Q&A."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:05",
+                                    "text": "Colette, thanks for joining us today, Happy New Year, and let me go ahead and turn it over to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:11",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:12",
+                                    "text": "Thanks, Harlan."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:13",
+                                    "text": "We're really pleased to be here."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:15",
+                                    "text": "But let me make one opening reminder, this presentation contains forward-looking statements, and investors are advised to read our reports filed with the SEC for information related to risks and uncertainties facing our business."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:31",
+                                    "text": "Well, last night, Jensen did give a keynote here at CES, a very well-attended audience, and we had some great things to announce."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:42",
+                                    "text": "We have Blackwell GeForce coming to market."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:46",
+                                    "text": "And we're excited to bring that, first, from a desktop perspective."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:01:51",
+                                    "text": "We have four different offerings coming to market."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:01:54",
+                                    "text": "This is where we have about 2x increased performance over our last generation."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:00",
+                                    "text": "And what we're seeing right now is visuals that are essentially almost fully realistic in terms of what we are putting together for Blackwell."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:09",
+                                    "text": "This also includes DLSS 4, our fourth generation of DLSS, an important piece of using AI in terms of our graphics presentations as well and improving gains year over year."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:24",
+                                    "text": "So we're very pleased with this coming to market."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:27",
+                                    "text": "We also have our notebooks that will also be coming to market later this year."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:32",
+                                    "text": "The notebooks get into a different part of our work."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:36",
+                                    "text": "It is where we focus in terms of how we can help the development of the OEM with our -- looking at the cooling perspective and incorporating a high-end GPU together with that."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:52",
+                                    "text": "So our notebooks, again, are top of line, focusing on what we can do with Max-Q technology to improve those, and you will also see those coming to market later this year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:05",
+                                    "text": "Additionally, one of the highlights that we talked about here at CES was Cosmos foundational model, a very, very important model with some of the themes that we're seeing here at CES, for sure, which is physical AI and autonomous driving and automobiles."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:25",
+                                    "text": "We have, for more than 15 years, been working in terms of the development of AV cars."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:31",
+                                    "text": "And now, we are able to produce an amazing model that is filled with all different types of videos and the ability to also include synthetic data generation."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:45",
+                                    "text": "This is terabytes, a huge amount of data that is going to be necessary for these models, both for AV, but also when you think about the robotic models that will be essential."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:58",
+                                    "text": "Right now, here at CES, looking at all of the different robotic partners that are out there, and that are here with us."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:06",
+                                    "text": "And we'll be here supporting our overall Cosmos foundation model."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:09",
+                                    "text": "Bringing that to market is very key for them."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:13",
+                                    "text": "We've also talked about our Omniverse platform."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:16",
+                                    "text": "Our Omniverse platform is very well known to be working with a lot of our automotive companies, and we now see even more of an adoption as we think about the physical AI capabilities and even with the robotics."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:30",
+                                    "text": "We have new blueprints coming to market with Omniverse, and you will also see a lot of demonstrations here today focused on that."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:40",
+                                    "text": "One of my favorite pieces that we also talk about is Nemotron."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:45",
+                                    "text": "Nemotron is also now focusing on a very important part of generative AI, which is agentic AI."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:54",
+                                    "text": "Agentic AI will be where you have agents that are actually doing the work for you."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:59",
+                                    "text": "We have created Nemotron to actually help put together a model to, with blueprints, help you design what you need in such things as fraud detection, things in terms of call centers at many companies."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:15",
+                                    "text": "So this is also a great addition to so much of our work that we already do in the ecosystem developing what is necessary for generative AI."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:25",
+                                    "text": "And then lastly, our Project DIGITS."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:28",
+                                    "text": "Our Project DIGITS is essentially a small version of our DGX, a small supercomputer that can essentially be on your desktop and be able -- for researchers, developers, folks working in terms of on AI projects."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:46",
+                                    "text": "You can have just one; you can actually put two together."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:50",
+                                    "text": "Both of these things are extremely helpful in this world right now that you can get access to that type of compute even on the desktop."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:58",
+                                    "text": "So those were some of the highlights that we announced last night."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:02",
+                                    "text": "No, that was a great overview."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:04",
+                                    "text": "I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:04",
+                                    "text": "I want to -- my first few questions are going to be on some of the things that you just highlighted from the keynote."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:11",
+                                    "text": "The first thing is -- and we've heard this from enthusiast-class gamers."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:17",
+                                    "text": "Obviously, a very strong lineup of gaming solutions with RTX 50-series announcement."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:22",
+                                    "text": "As you mentioned, 50%, 100% better performance versus your 40-series platforms."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:27",
+                                    "text": "You start shipping the RTX 50-series in January."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:30",
+                                    "text": "Now typically, when you start off a new product cycle with a strong -- you typically do start up a strong product cycle with a strong ramp."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:39",
+                                    "text": "But you did call out last earnings that your Gaming business would decline sequentially this quarter on supply constraints."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:48",
+                                    "text": "I mean, is this due to the more specialized component requirements of the RTX 50-series platforms or is there some other gating factor to what looks to be the potential for a very, very strong RTX adoption cycle?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:02",
+                                    "text": "Yeah, we absolutely believe that our Blackwell will be exceptionally well received in the market and a great cycle for us."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:11",
+                                    "text": "What we are speaking with is we, for example, are in our ending part of our Q4."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:16",
+                                    "text": "We end Q4 right now at the end of January."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:20",
+                                    "text": "So our communication, where we indicated that we would be a little soft due to supply reasons going into Q4, that supply is really about our current generation."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:33",
+                                    "text": "And we will be probably, for a while, in terms of this month, a little bit tight on that perspective."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:41",
+                                    "text": "Nothing new, nothing to be concerned."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:43",
+                                    "text": "We're all ready in terms of Blackwell, but we're just now finishing our prior architecture, and that will be a little tight."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:50",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:51",
+                                    "text": "And then, as you mentioned, and something that Jensen and you have brought up a few times, actually doing earnings and last night as well, is agentic AI."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:02",
+                                    "text": "Agentic AI, as you mentioned, represents the next generation of artificial intelligence."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:07",
+                                    "text": "It enables systems to perform complex tasks autonomously."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:10",
+                                    "text": "As Jensen said, perceive, reason, plan, act."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:14",
+                                    "text": "And the deployment of agentic AI in sectors like customer service, content creation, software engineering, healthcare, can lead to increased efficiencies, improved outcomes."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:25",
+                                    "text": "I mean, NVIDIA blueprints, as you mentioned, plays a crucial role in accelerating the adoption of agentic AI by providing reference workflows tailored to specific use cases."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:36",
+                                    "text": "How significant is agentic AI?"
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:39",
+                                    "text": "My assumption is this is very important for enterprise."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:08:43",
+                                    "text": "How important is it in driving higher inferencing adoption and software uptake amongst your enterprise customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:08:52",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:08:52",
+                                    "text": "We're definitely on a journey of AI as we move forward."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:08:57",
+                                    "text": "And what you have seen today with ChatGPT and many of the foundational models out there is tremendous help in terms of tools, tools for you that help you every single day."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:09",
+                                    "text": "And the ability for them to generate tokens and influence in terms of that inferencing has been very key."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:18",
+                                    "text": "But what we think moving forward is important to understand is, this will continue to advance to where it's agentic AI."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:25",
+                                    "text": "As we discussed, this is an ability for us to create solutions to where the work that we do every day can also be done behind the scenes using AI and with all of the different models that we have together."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:42",
+                                    "text": "That, again, is an inferencing solution after the models have been designed to put that together."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:47",
+                                    "text": "It is very important for the enterprises and also a lot of our partners that we have developed through this period of time."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:09:55",
+                                    "text": "We see AI factories that will be built around the world in many of the -- both unique countries as well as here home in the US."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:06",
+                                    "text": "We have already started our work with companies such as Accenture and Deloitte as they continue helping these enterprises design their future AIUs."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:19",
+                                    "text": "And agentic AI is going to be an important part of that for many of them."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:24",
+                                    "text": "Some of the simple things that we can all appreciate in the future in improving, and that being call centers."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:31",
+                                    "text": "Those things being, how can I test for different types of fraud?"
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:36",
+                                    "text": "How can I make sure?"
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:37",
+                                    "text": "Any type of risk management."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:10:39",
+                                    "text": "These are things that AI, with a significant amount of the data and pulling that together in a foundational model, can actually assist them with."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:10:49",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:10:50",
+                                    "text": "Let's take a step back and let's review calendar '24, right?"
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:10:55",
+                                    "text": "If you hit your guidance this quarter, revenue for calendar '24 is expected to more than double, much of which is a reflection of the team's strong product cycles combined with the aggressive build-out of GenAI."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:07",
+                                    "text": "As we look into calendar '25, consensus has you -- the team up another 50%, 60% revenue growth for your fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:16",
+                                    "text": "Help us understand the demand trends and product cycles that will drive your fiscal '26."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:11:22",
+                                    "text": "And how should we think about the team's longer-term revenue growth profile?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:11:27",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:11:29",
+                                    "text": "So if you think about the journey that we are on, it's important to understand that there's two major trends and transformations that are occurring at this time, each of them extremely large transitions and opportunities."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:11:45",
+                                    "text": "You have a $1 trillion installed base at this time of general purpose computing solutions that have been a part of us for several decades."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:11:55",
+                                    "text": "And this is the opportunity that so many see in order for us to grow."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:00",
+                                    "text": "With the data that is available and the overall improvement of the data center, accelerated computing will be essential."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:08",
+                                    "text": "You also have the work in terms of moving to AI solutions."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:12:14",
+                                    "text": "How can I better use this data with AI types of solutions in our everyday life?"
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:12:20",
+                                    "text": "And so those two transitions are not something that's going to take a year to complete."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:12:25",
+                                    "text": "It is going to be with us in terms of a journey over the next decade and more even past that."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:12:31",
+                                    "text": "So when we think about where companies are and how they are thinking about what they are building and they're building out of data centers, they are working in terms of that transition."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:12:44",
+                                    "text": "So we still have a lot of growth opportunity in the future for us."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:12:50",
+                                    "text": "And as we continue to bring different types of products to market, each of the customers are thinking of, how am I going to assign this to -- the work that they are doing in terms of on AI?"
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:05",
+                                    "text": "So each one of our generations is being designed for often many different types of use cases going forward."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:13",
+                                    "text": "So there is now a long list of different configurations that we have available, some of the most advanced configurations that have included essentially a full data center scale in terms of what we're putting together."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:28",
+                                    "text": "And that is helping us move forward and ease the adoption of this important transition that we see."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:38",
+                                    "text": "And so that's a good segue."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:39",
+                                    "text": "I want to spend a little bit of time on the Data Center business."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:42",
+                                    "text": "And with the aggressive annual product cadence within your Data Center business, the manufacturing complexity of these Blackwell-based systems and solutions and just the sheer number of SKUs supported are driving an increasingly supply chain and value chain sort of complexity dynamic."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:06",
+                                    "text": "And it's not a surprise."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:07",
+                                    "text": "I mean, as you continue to help your customers get to market faster with more system-level solutions, with more SKUs, I would assume there would be challenges given this deployment model."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:24",
+                                    "text": "And to that notion, I mean, there have been concerns on the production of GB200 racks driven by potential supply challenges in non-GPU components, across areas such as power management chips or what we call PMICs, or the NVSwitch boards that we hear about, cable cartridges and liquid-to-air sidecars."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:45",
+                                    "text": "And so, near term, I mean, are these potential issues impacting the GB200, B100, B200 shipment profile here in Q4 or first half of the year?"
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:55",
+                                    "text": "And how is the team helping to alleviate the supply chain and value chain bottlenecks for your customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:03",
+                                    "text": "So let me first start with -- our Blackwell GB200 systems and many of the other systems are some of the most advanced systems ever created in the world."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:14",
+                                    "text": "And what you are seeing is an amazing bring-to-market and adoption over a very large set of different customers."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:15:24",
+                                    "text": "Where we are in terms of completing those systems, they are a full system, is working jointly with our end customers to be assured that what they had designed and want to complete with the use of GB200 is functioning and working."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:15:40",
+                                    "text": "All is on track, all is expected."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:44",
+                                    "text": "We have not only been in production, but we are shipping Blackwell at this time."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:51",
+                                    "text": "And so we do believe our path is an important path."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:55",
+                                    "text": "We have many customers excited to be some of the first to stand up a GB."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:01",
+                                    "text": "And you're going to see a lot of different configurations of Blackwell come to market, and each of those are for different needs."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:16:10",
+                                    "text": "Is it complex?"
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:12",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:12",
+                                    "text": "This advanced work is complex work."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:15",
+                                    "text": "Are we the ideal company to bring that to market?"
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:19",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:20",
+                                    "text": "What we've done with our suppliers and what we have done with many of our partners is very unique."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:28",
+                                    "text": "Our current suppliers that we have worked with for decades are right there with us in terms of both helping us improve both supply and things that we have."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:39",
+                                    "text": "But we have also created a group of new partners that we are working with at a data center scale that they understand our liquid cooling plans, our whole plans in terms of the design of the data center and the networking."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:53",
+                                    "text": "And that has been an essential part in terms of the design of the systems that we have done."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:58",
+                                    "text": "And that work with so many different partners along with us on this journey has made, really, the design process and the installation process with many of our customers to be one of the best ones out there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:17:13",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:17:14",
+                                    "text": "And you brought up a good point, which is -- and we'll get to it in a minute."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:17:20",
+                                    "text": "But there's standing up these very complex compute-based systems with your cloud and hyperscale customers, and the challenges associated with making sure that the data center architecture and infrastructure is in place."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:37",
+                                    "text": "And it sounds like, based on your last response, that you are working with your customers and partners very closely here."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:45",
+                                    "text": "I know that on the earnings call, the team did talk about demand exceeding your supply capability."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:55",
+                                    "text": "Is that still the case?"
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:56",
+                                    "text": "Is supply -- is demand still outstripping supply?"
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:18:01",
+                                    "text": "What are the particular, let's say, components?"
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:18:03",
+                                    "text": "Is it"
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:18:04",
+                                    "text": "[CoLOS]?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:18:04",
+                                    "text": "Is it HBM?"
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:18:06",
+                                    "text": "Is it other types of components that are -- continue to be in tight supply?"
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:11",
+                                    "text": "And the key question is, when does the team expect a lot of these supply constraints to ease?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:19",
+                                    "text": "Yeah, so when you have watched us over the last seven quarters, it's really interesting to look back and say what size of compute were we able to bring to market for our customers seven quarters ago and where we are today."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:33",
+                                    "text": "And that has all been the case of our suppliers working with us not only on capacity or focusing just on units and getting us more of that supply, but working together with them in terms of cycle times and how we can even get more different suppliers for what we need to accomplish."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:18:53",
+                                    "text": "So I give a lot of the credit in terms of the work with our suppliers who are right here with us working on that."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:01",
+                                    "text": "Some of the key areas are going to keep in the next couple of quarters is advanced systems."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:09",
+                                    "text": "So we have advanced packaging."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:11",
+                                    "text": "We have some of the most advanced memory out there."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:15",
+                                    "text": "And then the work that we are doing in terms of the connectivity that is necessary in terms of these systems together also take some of the most advanced networking and the advanced networking for AI to go together."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:28",
+                                    "text": "Those are going to be the places that we will focus on."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:19:33",
+                                    "text": "Yes, at this time, demand does exceed supply."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:19:38",
+                                    "text": "But we are working through, as you've seen each and every quarter, that more and more supply is there."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:19:44",
+                                    "text": "Or said differently, we're able to increase our demand and increase our revenue each quarter as well."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:19:51",
+                                    "text": "We're going to continue to work, and that is our path as we go into this new fiscal year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:19:57",
+                                    "text": "Does that -- as your supply capability continues to improve, you continue to unlock that."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:04",
+                                    "text": "In a profile where demand is extremely strong, would that imply that the team's Data Center business can grow sequentially every single quarter through this fiscal year, you think?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:20:17",
+                                    "text": "When we think about the demand that's in front of us, it's absolutely a growth year."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:20:22",
+                                    "text": "How we look at every path in terms of every quarter, we're going to try, of course, our best."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:20:27",
+                                    "text": "But we only guide one quarter at a time, at this time."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:20:30",
+                                    "text": "But keep in mind, our focus is additionally, now, with more advanced systems, bringing those to market."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:20:40",
+                                    "text": "And again, we do believe the growth is in front of us in terms of this new fiscal year in front of us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:20:49",
+                                    "text": "Your next-generation Blackwell Ultra is set to launch in late '25."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:20:53",
+                                    "text": "And in line with the team's aggressive annual product cadence, help us understand the decision, purchasing dynamics with your customers, given that you'll still be ramping prior-generation Blackwell solution, but at the same time, that you'll be rolling out Blackwell Ultra."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:21:11",
+                                    "text": "How do you, and your customers, and the supply chain, I mean, manage the simultaneous ramp of two product families?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:21:21",
+                                    "text": "So a great effort all around."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:21:24",
+                                    "text": "But let's understand in terms of why."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:21:26",
+                                    "text": "Why is this important?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:21:27",
+                                    "text": "We're in one of the largest transitions here."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:21:30",
+                                    "text": "And each and every time that we're coming to market with new product opportunity is additional advancements, additional understanding in terms of where AI is moving towards, and then helping each one of our customers with the path that they have for AI and the types of solutions that they want to bring to market."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:21:50",
+                                    "text": "We have our own road map, but our customers do as well."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:21:54",
+                                    "text": "We are matching their road map to our road map to say, what project do you want to bring to market at that time?"
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:22:01",
+                                    "text": "Which one of our systems are going to be enabled for that different project that you have?"
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:22:08",
+                                    "text": "So this is a great opportunity for some of the most advanced systems and those in some of our future generation things of AI that you'll see moving to our top, top products."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:22:21",
+                                    "text": "But you also now have the ability to swing our enterprises to create AI factories even with existing and existing libraries, and software, and NIMs to actually help them to get market."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:22:35",
+                                    "text": "So there's something for everyone, which is important in terms of our scale."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:22:40",
+                                    "text": "If we asked a brand-new enterprise to say, would you like a GB200?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:22:46",
+                                    "text": "We'll deliver it to you and set it up."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:22:49",
+                                    "text": "That's a big undertaking for an enterprise to do."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:22:53",
+                                    "text": "But they have the ability now, working with so much of the cloud and the different offerings there, to get started working with us on their NIMs and building out different models in that perspective as well."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:07",
+                                    "text": "So is this necessary?"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:10",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:11",
+                                    "text": "The cadence is important."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:23:12",
+                                    "text": "It is the speed of what you are seeing in the industry right now, and we're keeping up with it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:23:20",
+                                    "text": "There's been -- this is the dynamic that was occurring, and I know you got some questions on this during the earnings call."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:23:27",
+                                    "text": "But there's been some concerns about performance scaling limits on some of these foundational AI models, primarily focused on the potential for diminishing returns on the pretraining phase."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:23:39",
+                                    "text": "One approach here is to augment real-world data with synthetic data."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:23:45",
+                                    "text": "There's also the emergence of new scaling models primarily around post-training optimization and also around inferencing."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:23:52",
+                                    "text": "Jensen talked a little bit about that on the earnings call, this whole notion of test time, compute inferencing."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:23:59",
+                                    "text": "So how does the NVIDIA team think about the continued scaling of models and the requirements for more GPU compute capability going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:24:08",
+                                    "text": "Yeah, we do."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:24:09",
+                                    "text": "We do believe that there are multiple scaling laws, and many of them that you discussed."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:24:15",
+                                    "text": "For a long time, folks just thought about the training and the pretraining that you train it once, and it's done and you move on."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:24:23",
+                                    "text": "And actually, in the same manner that you're always learning, you're always getting educated, you're also always training."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:24:31",
+                                    "text": "And that training is important to think that that post-training can incorporate many different aspects."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:24:37",
+                                    "text": "And as you discussed, you can move to synthetic data that says, can I approximate something in the future using any synthetic version to also expand the model and improve the model for use?"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:24:52",
+                                    "text": "And so you're going to see both the pre and the post-training and that verification process continue."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:24:59",
+                                    "text": "But there's yet a third focus as well."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:03",
+                                    "text": "This is the time to token, which is so essential."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:25:06",
+                                    "text": "What you see today is ChatGPT."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:25:08",
+                                    "text": "You ask it a question, off we go, and we've got an answer."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:25:12",
+                                    "text": "But there is this part where reasoning and long thinking is going to be essential to the work that is necessary in many of this inferencing and many of the different types of questions that will be there."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:25:25",
+                                    "text": "So this is again where a lot more scaling needs to happen."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:25:29",
+                                    "text": "This is an important reason why a system like a GB200, which is not only focused in terms of the ability to train, but a massive improvement in terms of what it can do for inferencing and what it can do in terms of saving money and saving time to token."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:25:48",
+                                    "text": "These are the important part as this reasoning and scaling of inferencing is going to be an important part."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:25:56",
+                                    "text": "We've -- maybe more near term, many of our client conversations focus on the sustainability of demand as we move into calendar '26, i.e., cloud and hyperscaler CapEx spending."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:26:14",
+                                    "text": "And the market is always concerned for the potential that there will be some capacity digestion on new product cycles, all your cloud and hyperscaler customers going to monetize their AI investments."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:26:27",
+                                    "text": "I mean, looking at it from NVIDIA's perspective, obviously, your customers are -- you're in discussion for multiple generations over multiple years."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:26:36",
+                                    "text": "You understand their initiative."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:26:39",
+                                    "text": "So how should we think about the future spending and the potential for things like digestion cycles and so on?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:49",
+                                    "text": "You commented appropriately that our work right now with most of our customers is decades-long."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:56",
+                                    "text": "And that work together, the NVIDIA team with the customer team, engineering team, working together, to find the right solutions for them and the right systems that they need to put this in market."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:27:10",
+                                    "text": "And yes, we do focus on some of the similar things together."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:27:14",
+                                    "text": "We do focus on each and every year as they further think about their investment cycle."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:27:22",
+                                    "text": "Their investment cycle says, yes, from a capital perspective, how much?"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:27:27",
+                                    "text": "And am I ready to go?"
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:27:29",
+                                    "text": "Because even if you think you just have capital, many think about the work in terms of data centers in a four to five-year projection, meaning they are looking at purchasing data center space really that far out."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:27:44",
+                                    "text": "It is a necessity because it's not something that can start up in a month."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:27:48",
+                                    "text": "It is something that needs long thought in terms of where, how much, and how to continue to make it some of the most efficient type of data centers."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:27:58",
+                                    "text": "So their needs for data center, their need also in terms of the right types of power."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:28:04",
+                                    "text": "Power for the last several decades has been the same on the grid."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:28:08",
+                                    "text": "Not much has moved from that."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:28:09",
+                                    "text": "And you're going to see a big movement, a movement in terms of how that route was used, and also new forms in terms of power to move that."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:28:19",
+                                    "text": "But the work that we're doing is not only in terms of the best performance, but what we can also do to lower the cost overall and also the most efficiency that we can get in terms of sustainability as well."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:34",
+                                    "text": "That's what accelerated computing and AI brings together."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:38",
+                                    "text": "The journey that we're on doesn't see a path of stopping."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:28:43",
+                                    "text": "The journey that we see going forward has more to come."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:28:47",
+                                    "text": "It's probably one of the most unique times where you see the adoption of a very important transition has taken place worldwide at one time."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:29:00",
+                                    "text": "In the past, what you've seen a lot of times, it goes region by region, and the influence is done by an expansion of the globe."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:29:09",
+                                    "text": "But uniquely, this is a case where the world as a whole is focusing on this."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:29:16",
+                                    "text": "I think it's interesting to see all of the different AI factories that have emerged, for example, in Europe and different areas."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:29:25",
+                                    "text": "The moving of governments from -- yes, we have done a lot of supercomputing work, we've done a lot of high-performance computing work."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:29:34",
+                                    "text": "But now, they are building AI factories and getting ready for this for their own country because it will be essential to have that AI even within their own country."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:29:46",
+                                    "text": "So that's the uniqueness that you see versus any other type of large transition."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:29:53",
+                                    "text": "Yeah, we -- one of the things I feel pretty confident about in terms of sustainability of spend is your enterprise-focused customers, vertical markets, maybe sovereign AI."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:30:07",
+                                    "text": "We recently ran a CIO survey with the world's largest global corporations in enterprise."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:30:11",
+                                    "text": "And the survey was insightful in that CIOs, on average, estimated that their current annual spend on AI was about 5% of their total IT spending budgets, but that was expected to grow to 15% to 20% of their budgets in three years."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:30:27",
+                                    "text": "So in dollar spending terms, that's like 50 -- 60% CAGR over the next three years, so a very strong growth profile, clearly implying that this is not a segment that is probably going to take the pedal off the metal any time soon as it relates to spend."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:30:47",
+                                    "text": "So the question here is, what's the anticipated contribution of enterprise vertical markets as a percent of your total Data Center businesses this year?"
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:30:56",
+                                    "text": "I know last night, for example, Jensen mentioned that automotive vertical within Data Center is already, I think, $2.5 billion, $3 billion in revenues this year."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:05",
+                                    "text": "I know Kimberly, Head of your Healthcare, was telling us beginning of last year, healthcare was driving closer to $1 billion per year type run rate."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:31:15",
+                                    "text": "And then additionally, we continue to hear that the majority of all large corporate proprietary data still resides on-prem, and customers want to keep it on-prem, which fits perfectly with your AI enterprise, software suite, and NVIDIA NIM services."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:31:31",
+                                    "text": "So if you can just give us a read on engagement activity level around enterprise, AI, and around NIM."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:31:38",
+                                    "text": "But more importantly, what is the contribution of enterprise, vertical markets, and sovereign as a percent of your total Data Center business this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:31:47",
+                                    "text": "Yeah, when you think about how we have designed our story to focus in terms of our different customers that we have, the first part that we start with, and I get asked a lot about, is in terms of our cloud providers."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:02",
+                                    "text": "But remember, when we talk about our cloud providers, there's two parts of that."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:06",
+                                    "text": "There's the part that says, yes, what they've enabled for the cloud for external use."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:10",
+                                    "text": "But remember, many of them are also building internally AI for their own models that they have done."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:18",
+                                    "text": "So it's not just in terms of enabling for the cloud."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:22",
+                                    "text": "All of those cloud providers in terms of when you think about who their customers are, are those enterprises: the start-ups, the researchers, the developers that are working on it."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:32",
+                                    "text": "It's very common to see folks start in the cloud and start their work."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:32:37",
+                                    "text": "That enables us to still be with them in terms of with NIMs and helping them in terms of our software solutions."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:32:44",
+                                    "text": "What you will see going forward and the increase in terms of enterprises is that adoption of an AI factory."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:32:54",
+                                    "text": "An AI factory may essentially be a private cloud for them."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:32:59",
+                                    "text": "It may just be fully designed in terms of what they would like to see."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:04",
+                                    "text": "But you're therefore enabling them to define and hold a whole different center specifically for them."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:12",
+                                    "text": "That also gives the ability for them to be on our software platform, complete, and in terms of the optimization, something that you rarely can get from the individual cloud providers."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:25",
+                                    "text": "So right now, after you think about our cloud service providers, and a good amount is going to the enterprise, our cloud service providers is about 50% of our Data Center business."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:35",
+                                    "text": "Flip to the other half of it, you have now a combination of enterprises and many of the different industries that you spoke about: automotive, healthcare, your industry, financial services."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:51",
+                                    "text": "These are very big markets for us."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:33:54",
+                                    "text": "As we discussed last night on the call, with the addition of the largest automotive provider, Toyota, now moving to our DriveOS, and driving to Orin for them is again a more understanding on how folks focusing on AV in the future will be here."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:17",
+                                    "text": "And even the largest car providers will continue to build upon that."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:23",
+                                    "text": "Healthcare is near and dear to our heart, and we know, very important, in terms of JPMorgan in their conference."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:29",
+                                    "text": "If we can continue that path to improve all of the data that's available, to centralize it, create foundational models, that can really solve some of the problems that we have, for decades, been looking to do."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:44",
+                                    "text": "AI can certainly do that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:46",
+                                    "text": "But these are big industries, big industry opportunities."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:34:50",
+                                    "text": "And you're seeing all of these continue to grow each and every quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:34:54",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:34:57",
+                                    "text": "We've seen, over the past 12 to 18 months, hyperscalers shifting some of their compute from merchant GPUs like NVIDIA to deploying their own custom solutions."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:11",
+                                    "text": "And all of your cloud and hyperscalers that are ramping or have plans to ramp their internal solutions over the next several years."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:18",
+                                    "text": "How do you view this sort of evolving market?"
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:22",
+                                    "text": "I don't think it's a winner-takes-all scenario."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:26",
+                                    "text": "I do think that it's a combination of a mix-and-match approach given your -- the different workloads that your customers have to support or are developing internally."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:35:38",
+                                    "text": "But how does the NVIDIA team think about the emergence and deployment of custom ASICs by some of your customers who, I think, for the foreseeable future, are going to continue to buy a lot of NVIDIA GPUs, but are also going to be developing and purchasing their own custom ASIC solutions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:35:59",
+                                    "text": "Yeah, it's very important to understand that a custom silicon, a custom ASIC, is not what we do."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:07",
+                                    "text": "It's a very, very different product from what we do."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:11",
+                                    "text": "It's not putting any of those two things side by side and looking at them in terms of our full system and full data center scale solutions, not only in terms of on the infrastructure but on the software."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:24",
+                                    "text": "It's the reason that we are used so often, because it's easy."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:31",
+                                    "text": "It is an easy adoption as much of that has already been built in the ecosystem over the last 10 to 15 years."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:40",
+                                    "text": "Our work was not something that we started, let's design a chip, in the last two years, because we saw AI coming."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:36:47",
+                                    "text": "This has been a long time coming."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:36:50",
+                                    "text": "That allows us to build the ability for anybody to focus in terms of compatibility of every single one of our systems and the software that they've done to carry with them for decades and decades."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:37:05",
+                                    "text": "That backwards compatibility and forwards compatibility is key."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:37:09",
+                                    "text": "However, there also is ASICs all the time."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:37:14",
+                                    "text": "There have been for quite a while, different types of ASICs for different small types of workloads."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:20",
+                                    "text": "And they will be there."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:22",
+                                    "text": "But that doesn't mean we look at it as any differently, and understanding that our goal is to help all in the ecosystem, all different types of customers."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:37:34",
+                                    "text": "And you're right."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:37:35",
+                                    "text": "They are still working with NVIDIA, for sure."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:37:39",
+                                    "text": "There is a full NVIDIA team in every single one of these companies that are focusing in building that."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:37:45",
+                                    "text": "Moving to some custom ASICs, there's a lot of work that has to be done, not sending it out for design and making it come back."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:37:54",
+                                    "text": "Remember, the only company that has really been successful, but again, we're way ahead of them, is the TPU."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:01",
+                                    "text": "And they have been doing this for quite some time."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:05",
+                                    "text": "But again, our focus has been on a full-scale data center that has enabled us to do that."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:11",
+                                    "text": "And I think that will continue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:15",
+                                    "text": "Let's talk about your networking franchise."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:38:17",
+                                    "text": "Your networking revenues are up 7x, 7x from 2020 when you acquired Mellanox."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:38:25",
+                                    "text": "That's a 70% CAGR."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:38:27",
+                                    "text": "I mean, phenomenal growth obviously led by the team's InfiniBand leadership, but now expanding aggressively into Ethernet networking."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:38:36",
+                                    "text": "You've talked about a multibillion-dollar pipeline in your Spectrum-X Ethernet portfolio."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:38:41",
+                                    "text": "You still have the X800 ramp ahead of you."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:38:46",
+                                    "text": "Can you just give us a rough sense on your networking business mix today, InfiniBand versus Ethernet?"
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:38:52",
+                                    "text": "And what's the timing of the Quantum/Spectrum-X800 ramp, right?"
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:38:58",
+                                    "text": "We hear that there's very strong demand for that platform."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:01",
+                                    "text": "But it seems like it's one to two quarters behind Blackwell."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:05",
+                                    "text": "Wanted to get your sense on timing relative to the Blackwell ramp."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:39:11",
+                                    "text": "Let's go back on the acquisition of Mellanox."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:39:15",
+                                    "text": "Mellanox, I hear, yes, it is networking."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:39:19",
+                                    "text": "But the connectivity and the decision to acquire and partner with them was a very well thought through, but also a very important understanding of a brilliant set of engineers that can work side by side in terms of the existing NVIDIA computing engineers."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:39:40",
+                                    "text": "It has been absolutely a great process."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:39:43",
+                                    "text": "And the work that started off first was saying, how do we incorporate networking in all of our systems?"
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:39:50",
+                                    "text": "We're going to data center scale, and we need to focus every part of that time, that that data is running through the data center, the speeds on how it can move there."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:02",
+                                    "text": "No other partner outside of Mellanox understood and says, we know what that means and we know how we put that together."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:11",
+                                    "text": "Over the last couple of years, we have moved more and more together in terms of aligning the architectures that are coming to market, in terms of what they're doing as well as what we're doing, for example, with Blackwell or Blackwell into the future."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:40:23",
+                                    "text": "That's an important part because they're all working together, they're all designing together, we're going to come to the market together, so more and more than you will see of that."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:40:32",
+                                    "text": "The focus of not just the prior thought of higher speeds and what can we do in terms of in a supercomputer and high-performance computing, it is really about the connectivity and the connectivity of AI."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:40:46",
+                                    "text": "When you think through the inferencing focus and how important the NVLink, NVLink Switch, and every piece of that, that is incorporated in our GB200 systems, that is essential."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:41:02",
+                                    "text": "So it is not that we're moving to Ethernet."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:41:05",
+                                    "text": "We are moving to Spectrum-X, which is Ethernet for AI."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:41:10",
+                                    "text": "Our entire focus is on AI solutions."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:41:14",
+                                    "text": "And we do have a very well-understood position in what the market needs, and working together with a team that's with us inside to build what is necessary for Ethernet on AI."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:32",
+                                    "text": "So we're excited in terms of that growth."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:35",
+                                    "text": "When we talk about our ability to help our customers understand the importance of the networking, not just the compute infrastructure, that has been now for years where they say, yes, it is not enough to just have the best compute infrastructure."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:53",
+                                    "text": "You also need to incorporate the best networking."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:57",
+                                    "text": "And we have seen that, and I think more and more of that will be in the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:42:01",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:42:02",
+                                    "text": "And that's exactly what we hear from your customers as well."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:42:06",
+                                    "text": "It's not just about the compute."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:42:07",
+                                    "text": "In order to develop the best highest performance, most optimized solution, driving the best TCO, it's a combination of optimizing the compute with the networking, with the memory, and the storage, so totally agree with you there."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:42:23",
+                                    "text": "But the last couple of minutes that we have left, I did want to touch on one thing, which is moving over to gaming and consumer side of your business, it's 8% to 10% of your overall business."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:42:34",
+                                    "text": "It's back above $3 billion per quarter."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:42:38",
+                                    "text": "The proliferation of AI at the edge represents a unique opportunity to expand your installed base beyond gaming and into consumer PCs to take advantage of the whole AI PC potential upgrade cycle that's still in front of the industry."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:42:56",
+                                    "text": "How is the team approaching this opportunity?"
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:42:59",
+                                    "text": "What initiatives are you undertaking to capitalize on it?"
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:43:01",
+                                    "text": "I know Jensen unveiled and you mentioned the two Project DIGITS last night, for example, which I would call a souped-up AI supercomputing PC. Can the NVIDIA team take Project DIGITS, scale it down to a GPU/ARM-based CPU for AI personal computing form factors optimized to run Windows-based consumer AI applications, and in what time period?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:43:31",
+                                    "text": "When you think about our consumer business, and even from the onset of the adoption of ray tracing, it also incorporated AI solutions."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:43:41",
+                                    "text": "And more and more of that will be a part of our gaming."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:43:45",
+                                    "text": "But it goes even beyond that."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:43:46",
+                                    "text": "When we think about folks thinking about an AI PC, will everything be done in cloud -- or here's a situation where you can take Project DIGITS and just work right there on your desktop."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:43:58",
+                                    "text": "You can take any one of your high-level workstations, high-level notebooks, high desktop, incorporate it."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:44:04",
+                                    "text": "It is already incorporated with the best technology and GPUs that can help you in terms of AI."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:12",
+                                    "text": "So it's really interesting when folks say, I need an AI PC. You've got one."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:17",
+                                    "text": "You've got a GeForce PC. You're ready to go in this market."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:44:23",
+                                    "text": "So now, even seeing so many of the independents and seeing all of the creatives working in terms of AI solutions to create all of the different types of marketing campaigns, all of their different types of branding, everything that they do in terms of cataloging and putting that, that is all on our PCs, or said differently, our AI PCs."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:47",
+                                    "text": "So the market we know is expanding its use cases."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:51",
+                                    "text": "But the unique thing that we have, we're already there."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:44:54",
+                                    "text": "We're already there."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:44:55",
+                                    "text": "Some of them are just -- I'm ready to go with even more and more advancements that NVIDIA will bring together to put into that AI PC, but I'm already on GPUs to do that."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:45:07",
+                                    "text": "So we are uniquely positioned in that, and you will see more and more focus in terms of that."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:45:12",
+                                    "text": "What we announced in terms of Project DIGITS is a first for us in terms of what we can do at a desktop size."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:45:19",
+                                    "text": "And we'll take this to market, and then we'll see in terms of what's next after that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:45:25",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:45:25",
+                                    "text": "Well, Colette, I want to thank you for supporting our CES events these past few years."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:45:30",
+                                    "text": "I look forward to continuing to monitor the progress of the team, which looks to be another strong year for NVIDIA."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:45:38",
+                                    "text": "So thank you for all the support, and look forward to a great year from NVIDIA."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:45:43",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "colettekress",
+                            "segments": [
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:45:45",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:45:45",
+                                    "text": "Thank you, Harlan."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:45:46",
+                                    "text": "Great to be with you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harlansur",
+                            "segments": [
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:45:47",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

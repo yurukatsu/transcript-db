@@ -1,0 +1,71 @@
+{
+    "EventId": 16223533,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Cathay General Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-24T15:20:48",
+    "Duration": {
+        "StartDateTime": "2025-01-22T23:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T00:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cathay General Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CATY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161377",
+        "Password": "10195683",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T01:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "165E68FA-2F75-47D3-9128-0F3A0DA4EC61"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T01:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "340585C1-8F06-4D1E-863D-CF34CF3A79C5"
+    },
+    "Transcript": {
+        "TranscriptId": "1540CF1E-BD3F-4F26-A16A-45D49F1DFF47",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

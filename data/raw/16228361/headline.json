@@ -1,0 +1,71 @@
+{
+    "EventId": 16228361,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Cohen & Steers Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-04-16T14:25:04.730000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cohen & Steers Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8494569",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6697BD01-EF86-4417-BB0C-0314DD1B0B5B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5F11B69F-4A12-455D-A180-92134171AC02"
+    },
+    "Transcript": {
+        "TranscriptId": "D3354B4E-1FAD-4EC8-8C7B-F324E7C2BDAD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

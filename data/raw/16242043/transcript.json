@@ -1,0 +1,3210 @@
+{
+    "event_id": "16242043",
+    "last_edited": "2025-02-04T04:19:00",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139629425323\nEvent Name: Q3 2025 Star Health and Allied Insurance Company Ltd Earnings Call\nEvent Date: 2025-01-29T03:00:00 UTC\n\nP: Operator;;\nC: Pratik Patil;Adfactors PR Pvt. Ltd.;Analyst\nC: Anand Roy;Star Health and Allied Insurance Company Ltd;Chief Executive Officer, Managing Director, Executive Director\nC: Aditya Biyani;Star Health and Allied Insurance Company Ltd;Chief Strategy and Investor Relations Officer\nC: Nilesh Kambli;Star Health and Allied Insurance Company Ltd;Chief Financial Officer\nC: Amitabh Jain;Star Health and Allied Insurance Company Ltd;Chief Operating Officer\nC: Aneesh Srivastava;Star Health and Allied Insurance Company Ltd;Chief Investment Officer\nP: Shreya Shivani;CLSA India Pvt. Ltd.;Analyst\nP: Avinash Singh;Emkay Global Financial Services Ltd.;Analyst\nP: Prayesh Jain;Motilal Oswal Financial Services Ltd.;Analyst\nP: Supratim Datta;Ambit Pvt. Ltd.;Analyst\nP: Madhukar Ladha;Nuvama Wealth Management Ltd.;\nP: Uday Pai;Investec Capital Services (India) Pvt. Ltd.;Analyst\nP: Prakash Kapadia;Spark PWM Pvt. Ltd.;Analyst\nP: Dipanjan Ghosh;Citigroup Global Markets India Pvt Ltd.;Analyst\nP: Jayant Kharote;Jefferies India Pvt. Ltd.;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "pratikpatil": {
+                "id": "pratikpatil",
+                "first_name": "Pratik",
+                "last_name": "Patil",
+                "company_name": "Adfactors PR Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": true
+            },
+            "anandroy": {
+                "id": "anandroy",
+                "first_name": "Anand",
+                "last_name": "Roy",
+                "company_name": "Star Health and Allied Insurance Company Ltd",
+                "position": "Chief Executive Officer, Managing Director, Executive Director",
+                "identified": true,
+                "organizer": true
+            },
+            "adityabiyani": {
+                "id": "adityabiyani",
+                "first_name": "Aditya",
+                "last_name": "Biyani",
+                "company_name": "Star Health and Allied Insurance Company Ltd",
+                "position": "Chief Strategy and Investor Relations Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "nileshkambli": {
+                "id": "nileshkambli",
+                "first_name": "Nilesh",
+                "last_name": "Kambli",
+                "company_name": "Star Health and Allied Insurance Company Ltd",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "amitabhjain": {
+                "id": "amitabhjain",
+                "first_name": "Amitabh",
+                "last_name": "Jain",
+                "company_name": "Star Health and Allied Insurance Company Ltd",
+                "position": "Chief Operating Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "aneeshsrivastava": {
+                "id": "aneeshsrivastava",
+                "first_name": "Aneesh",
+                "last_name": "Srivastava",
+                "company_name": "Star Health and Allied Insurance Company Ltd",
+                "position": "Chief Investment Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "shreyashivani": {
+                "id": "shreyashivani",
+                "first_name": "Shreya",
+                "last_name": "Shivani",
+                "company_name": "CLSA India Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "avinashsingh": {
+                "id": "avinashsingh",
+                "first_name": "Avinash",
+                "last_name": "Singh",
+                "company_name": "Emkay Global Financial Services Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "prayeshjain": {
+                "id": "prayeshjain",
+                "first_name": "Prayesh",
+                "last_name": "Jain",
+                "company_name": "Motilal Oswal Financial Services Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "supratimdatta": {
+                "id": "supratimdatta",
+                "first_name": "Supratim",
+                "last_name": "Datta",
+                "company_name": "Ambit Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "madhukarladha": {
+                "id": "madhukarladha",
+                "first_name": "Madhukar",
+                "last_name": "Ladha",
+                "company_name": "Nuvama Wealth Management Ltd.",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "udaypai": {
+                "id": "udaypai",
+                "first_name": "Uday",
+                "last_name": "Pai",
+                "company_name": "Investec Capital Services (India) Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "prakashkapadia": {
+                "id": "prakashkapadia",
+                "first_name": "Prakash",
+                "last_name": "Kapadia",
+                "company_name": "Spark PWM Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "dipanjanghosh": {
+                "id": "dipanjanghosh",
+                "first_name": "Dipanjan",
+                "last_name": "Ghosh",
+                "company_name": "Citigroup Global Markets India Pvt Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jayantkharote": {
+                "id": "jayantkharote",
+                "first_name": "Jayant",
+                "last_name": "Kharote",
+                "company_name": "Jefferies India Pvt. Ltd.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Ladies and gentlemen, good day, and welcome to the Star Health and Allied Insurance Company Limited Q3 and 9 Months FY 2025 Earnings Conference Call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:23",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:23",
+                                    "text": "I now hand the conference over to Mr. Pratik Patil from Adfactors PR Investor Relations team."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:31",
+                                    "text": "Thank you, and over to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pratikpatil",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:34",
+                                    "text": "Thank you, Ashushli."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:35",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:37",
+                                    "text": "From the senior management, we have with us: Mr. Anand Roy, Managing Director and Chief Executive Officer; Mr. Nilesh Kambli, Chief Financial Officer; Mr. Aneesh Srivastava, Chief Investment Officer; Mr. Amitabh Jain, Chief Operating Officer; and Mr. Aditya Biyani, Chief Strategy and Investor Relations Officer."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:59",
+                                    "text": "Before we begin the conference call, I would like to mention that some of the statements made during the course of today's call may be forward-looking in nature, including those related to the future financial and operating performances, benefits and synergies of the company's strategies, future opportunities and growth of the market of the company's services."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:21",
+                                    "text": "Further, I would like to mention that some of the statements made today in conference call may involve risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:29",
+                                    "text": "Thank you, and over to you, Mr. Anand Roy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:34",
+                                    "text": "Thank you, Pratik, and a very good morning to all of you."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:37",
+                                    "text": "As we begin today's earnings call, let me take a moment, first of all, to wish everyone a happy and prosperous new year 2025."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:46",
+                                    "text": "I know it's towards the end of January, but it's the first time we are connecting."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:49",
+                                    "text": "So it's a privilege to connect with you today as we step into what promises to be a year of very positive changes and welcoming regulations for our industry."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:59",
+                                    "text": "To take you through the details, I would like to hand over the mic to our colleague, Aditya."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:05",
+                                    "text": "Aditya, over to you, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adityabiyani",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:06",
+                                    "text": "Thank you, Anand."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:07",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:08",
+                                    "text": "I'm wishing everyone a very happy and prosperous 2025."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:12",
+                                    "text": "The insurance landscape is evolving rapidly, shaped by significant regulatory and accounting developments."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:20",
+                                    "text": "These changes, while complex, are a reflection of our industry's maturing framework, one that emphasizes transparency, global alignment, and customer-centric approach."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:31",
+                                    "text": "Let me take a moment to outline how each of these regulatory changes will impact the industry and why they are critical."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:41",
+                                    "text": "Firstly, the new reporting framework for long-term policies effective October 1, 2024, marks a shift in premium recognition."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:51",
+                                    "text": "Previously, insurers could account for the entire premium of a long-term policy in a single year, reflecting a higher gross written premium."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:00",
+                                    "text": "Under the new framework, the premiums will be annualized, with the total premium divided by the policy tenure and recorded proportionately for each year."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:09",
+                                    "text": "For instance, for a three-year policy, only one-third of the total premium will be recognized in the first year's gross written premium."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:18",
+                                    "text": "This change will lead to a reduction in the reported gross written premium, which, in turn, will reflect changes in net earned premium and net return premium having an impact on the expense ratio and loss ratio of the insurer."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:33",
+                                    "text": "At Star Health, we are following 1/365 unexpired risk reserve method, resulting in no deviation in net earned premium under the new regulatory framework."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:45",
+                                    "text": "Secondly, the adoption of IFRS standard is on the cards for implementation in the next couple of years, which marks a pivotal shift and now ensures aligned revenue and expenses."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:57",
+                                    "text": "This transition will enhance clarity in key financial metrics, including net earned premium, investment income, and acquisition costs."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:06",
+                                    "text": "Under IFRS, net acquisition costs will be deferred in line with the policy tenure and will reflect true economic return on equity."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:15",
+                                    "text": "Additionally, these updated standards will enable greater transparency and improve comparability between industry players with implementation of 1/n methodology mentioned about."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:27",
+                                    "text": "There is a partial move towards the IFRS reporting in terms of net acquisition cost, which gets accounted in the future."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:34",
+                                    "text": "Thirdly, the expenses of management regulations, which came into full from April 1, 2023, mandates maintaining an EOM to gross written premium cap of 35% for SAHI players."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:49",
+                                    "text": "At Star Health, we are well below this requirement, which enables us to strategically focus on retail market expansion and an enhanced service delivery."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:00",
+                                    "text": "Moving on to the industry performance on 1/n basis."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:04",
+                                    "text": "In nine months FY25, health insurance industry has grown by 11% and has reached INR94,908 crores."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:14",
+                                    "text": "This robust growth was driven by 14.3% growth in retail health and 12.4% growth in group health."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:24",
+                                    "text": "In order to maintain consistency, clarity, and comparability of numbers, we will be showcasing our business numbers in 1/n and without 1/n for this financial year."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:35",
+                                    "text": "Coming to Star Health performance, in nine months FY25, results 1/n stream work on an overall basis."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:44",
+                                    "text": "Our GWP has grown by 16%, and the French GWP grew by 27%."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:50",
+                                    "text": "Coming to our retail health segment, our overall business has grown by 14%, and the fresh retail health GWP grew by 22%."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:59",
+                                    "text": "We have retained our retail health market share, which now stands at 32.2%, which is 3 times2 larger than the second player in the industry."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:08",
+                                    "text": "Fresh retail number of policy growth stood at 13%, emphasizing our focus on volume growth and value growth."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:16",
+                                    "text": "Our fresh to renewal ratio for nine months FY25 is 24 is to 76 as against 22 is to 78 over the same corresponding period last year."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:28",
+                                    "text": "We continue our focus on the Risk First, Growth Later strategy, and these numbers are in context of this strategy with the prudent and tighter underwriting standards."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:40",
+                                    "text": "Now moving on to our four engines of growth, A, B, C, D, without 1/n basis for the first nine months."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:48",
+                                    "text": "Firstly, I would like to highlight, A, agency."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:51",
+                                    "text": "Our agency vertical contributed around 80% of our overall business in nine months FY25."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:57",
+                                    "text": "Our agency strength has increased to 761,000 agents with net addition of 19,000 agents in the December quarter."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:05",
+                                    "text": "The agent recruitment number has now reached 66,000 in the first nine months of this financial year."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:11",
+                                    "text": "We have also seen a strong 14% increase in fresh GWP in nine months FY25 over last year through this channel."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:19",
+                                    "text": "Agency activation for nine months FY25 has grown by 13% over nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:27",
+                                    "text": "Coming to banca, in nine months FY25, our banca channel contributed 8% to our total business, and the business has grown by 20% on an overall basis."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:38",
+                                    "text": "Our number of banca partners now stands at 69%."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:42",
+                                    "text": "In this quarter, we added names like Bajaj Finance and NeoGrowth to our portfolio."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:48",
+                                    "text": "C is for corporate."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:50",
+                                    "text": "In nine months financial year '25, our corporate business contributed 4% to overall business."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:56",
+                                    "text": "Our proprietary over-the-counter SME calculator has strengthened our association with intermediaries who have been generating new business focusing on SME and MSME business segment."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:08",
+                                    "text": "Coming to digital business, our digital business comprises of our own direct-to-consumer online brokers and web aggregators, which contributed to 8% to our overall business in nine months financial year '25."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:21",
+                                    "text": "Our own direct-to-consumer channel contributes 72% to the digital business, and the remaining 28% comes from online brokers and web aggregators."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:31",
+                                    "text": "Our fresh business from digital grew by 58%."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:37",
+                                    "text": "Coming to the financial performance for nine months FY25 on 1/n basis."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:43",
+                                    "text": "Our combined ratio for nine months FY25 stood at 101.8% versus 98.3% in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:54",
+                                    "text": "I would just like to highlight our combined ratio without 1/n stands at 101.3% for nine months FY25."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:02",
+                                    "text": "Our claims ratio for nine months FY25 stood at 70.7% versus 67.3% in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:12",
+                                    "text": "We would also like to highlight our retail loss ratio for nine months FY25, which stands at 69.2% and group loss ratio is 90.4%."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:23",
+                                    "text": "Expense ratio for nine months FY25 stood at 31.2% versus 31% in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:34",
+                                    "text": "I would like to highlight the expense ratio on without 1/n."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:38",
+                                    "text": "It stands at 30.6% for nine months FY25."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:43",
+                                    "text": "For nine-months FY25, PBT stood at INR862 crores."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:48",
+                                    "text": "PAT for nine months FY25 stood at INR645 crores."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:52",
+                                    "text": "Our non-annualized ROE for nine months FY25 stood at 9.7%."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:58",
+                                    "text": "Our investment income in nine months FY25 has grown to INR996 crores versus INR790 crores in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:07",
+                                    "text": "Our investment assets have grown by 15% and have reached INR16,666 crores in nine months FY25."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:15",
+                                    "text": "Solvency of the company as on December '24 was 2.22 times compared to the regulatory requirement of 1.5 times."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:25",
+                                    "text": "Coming to the other key highlights, our NPL score stands at 56% for the quarter ended on December '24."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:35",
+                                    "text": "Our claims NPA stands at 63% as of December 31, 2024, versus 53% on September 30, 2024."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:47",
+                                    "text": "Our claims rejection rate stands at 10.22% for the quarter ended December 31, 2024."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:57",
+                                    "text": "Our renewal persistency has improved to 87% on a number of qualities."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:03",
+                                    "text": "Our app downloads have reached 8.6 million as on nine months FY25."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:09",
+                                    "text": "Our monthly active users have crossed 1 million as of December '24."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:14",
+                                    "text": "The organic traffic to our website has grown by 28% over the last nine months."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:20",
+                                    "text": "The digital issuance as a percentage of premium collection stands at 70% in nine months FY25 versus 65% in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:31",
+                                    "text": "The PSC and wellness contribution to total claims outgrowth stands at 0.6%."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:37",
+                                    "text": "Our home healthcare initiative has now been expanded to 100 locations and has been widely embraced by customers steadily gaining recognition."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:47",
+                                    "text": "With support of trusted partners like Apollo, Max@Home Health, and Fortis, we ensure reliable personalized care that meets the diverse needs of customers across India."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:59",
+                                    "text": "The average sum insured of new policies has increased by 10% to INR10.6 lakh per policy."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:05",
+                                    "text": "INR5 lakh in about uninsured policies now constitute 82% of our retail health portfolio versus 77% in nine months FY24."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:16",
+                                    "text": "The share of long-term policy within our GWP has increased to 10% in nine months FY25 versus 7% in nine months FY24, all without 1/n."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:29",
+                                    "text": "We have had to align our product pricing strategy to match the market reality."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:34",
+                                    "text": "Up to January '25, we have implemented price increase across five products, which is approximately 65% of our retail health portfolio."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:45",
+                                    "text": "Our recently launched new product, Super Star, offering unbound flexibility and customization, offers 21 optional covers in addition to its exhaustive list of rates covered."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:59",
+                                    "text": "Unique benefits such as Freeze Your Age, limitless care, Super Star covers, wellness programs, and premium waiver make it stand out in the market."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:09",
+                                    "text": "We are proud to share that Super Star has achieved remarkable success, driving fresh growth for the business."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:16",
+                                    "text": "It has also become the top-selling product on our digital platform and also on the leading well-aggregated digital partners."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:25",
+                                    "text": "And with all these updates, we can now open the floor for Q&A."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:29",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:31",
+                                    "text": "(Operator Instructions) Shreya Shivani, CLSA."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:37",
+                                    "text": "Yes, good morning."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:42",
+                                    "text": "Thank you for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:43",
+                                    "text": "I have two questions."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:47",
+                                    "text": "First, I wanted a clarification."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:09",
+                                    "text": "You mentioned that your GWP growth without 1/n is 16%."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:19",
+                                    "text": "However, in your sub notes in the P&L, you've given that about three -- you've given the exact amount of claims that have been deferred because of this 1/n accounting."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:34",
+                                    "text": "If I adjust for that, your -- which is about INR30 lakhs or so."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:38",
+                                    "text": "If I adjust for that, the growth will look more like 13.5% to 14%."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:43",
+                                    "text": "I just wanted a clarification if what I heard was correct."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:47",
+                                    "text": "Second, what I wanted to understand was on the commissions and how it may have paid out in this quarter."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:52",
+                                    "text": "So clearly, your reinsurance also got deferred along with the 1/n long-term policies, which means that the income that you were earning from the reinsurance commission has become smaller."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:03",
+                                    "text": "So ideally, your commission absolute amount should have picked up in the quarter."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:08",
+                                    "text": "Should have been larger than at least the last quarter."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:11",
+                                    "text": "I mean, that was the rough math I was arriving at, but that's not the trend that has come up about."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:16",
+                                    "text": "So if you can help me understand how that -- why that hasn't played out?"
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:21",
+                                    "text": "And also the way the expense ratios have become elevated, it's fair to say that this is going to be the standard going ahead."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:28",
+                                    "text": "So are we looking at a fourth quarter where we usually -- the reserves are added, which means our PAT can be much, much lower."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:37",
+                                    "text": "In fact, it could be a very weak quarter going into fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:42",
+                                    "text": "Those are my questions."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:43",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:47",
+                                    "text": "Shreya, so on the GWP growth, the number you're talking about is quarter three, which is 13.7%."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:54",
+                                    "text": "For the nine months, with the 1/n impact, it is 16%."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:00",
+                                    "text": "In terms of RI commission for longer, there's no RI commission."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:05",
+                                    "text": "But if you're comparing it with last year, last year, we had the IR commission taking -- which came in Q3, which was effective April 1, 2023, from April '23 to December '23."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:16",
+                                    "text": "That's a onetime impact in Q3 last year, which is spread out in all the quarters this time."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:16:22",
+                                    "text": "And in Q3, we had an impact, because the bottom by end on long-term policies, there is no saving, as well as there is no interest commission."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:16:30",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:16:30",
+                                    "text": "So the reinsurance treaty itself, as during this time, there is no change because of the way the accounting is done."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:37",
+                                    "text": "Is that -- is my understanding correct?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:16:40",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:16:41",
+                                    "text": "There is a bit -- because of the change in accounting, there is a deferment of reinsurance cushion, which has happened."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:16:46",
+                                    "text": "Because I'm not booking the topline; and hence, there is no saving and no IR commission."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:16:50",
+                                    "text": "There is a change."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:16:52",
+                                    "text": "Okay, okay."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:53",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:54",
+                                    "text": "And the reinsurance period is about 6.2% or so."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:58",
+                                    "text": "Will this be the steady state going ahead?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:17:02",
+                                    "text": "Yes, it will be in the similar range with the mix of products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:17:07",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:17:08",
+                                    "text": "And on the fourth quarter -- yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:17:12",
+                                    "text": "On the fourth quarter, with the speeding -- with the one bank accounting coming in, there will be a deployment of cost in terms of the long-term policies."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:17:23",
+                                    "text": "So there will not be much impact on the package what we see."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:28",
+                                    "text": "The top IR commission and the cost are also getting deferred."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:34",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:34",
+                                    "text": "But see, this quarter, we got a bit of support because it's a quarter where third quarter is when we renewed the reserves."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:41",
+                                    "text": "The URR is changing; URR is negative."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:44",
+                                    "text": "Both quarters -- usually when that number becomes much bigger, right, so the PAT is always sequentially -- our fourth-quarter PAT is always weaker."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:52",
+                                    "text": "Now your expense ratios are also elevated."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:54",
+                                    "text": "Unless there is a very sharp deferred improvement in the loss ratio in the quarter can -- this can be released, right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:18:02",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:18:02",
+                                    "text": "Shreya, I will explain to you on a one-on-one basis, but what will happen is you are -- because there is a deferment of GWP, there will be a lesser impact on the URR aspect."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:11",
+                                    "text": "The earned payment is not changed."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:13",
+                                    "text": "Expenses stood only -- accounting number, because of the lower -- actually, the expense ratio shows an increase."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:20",
+                                    "text": "On a like-to-like basis, there is no increase."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:18:22",
+                                    "text": "In fact, we are doing well on the expense ratio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "shreyashivani",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:18:25",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:18:25",
+                                    "text": "Okay, sure."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:18:26",
+                                    "text": "Those are my questions."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:18:27",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:18:32",
+                                    "text": "Avinash Singh, Emkay Global."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "avinashsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:18:35",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:38",
+                                    "text": "Thanks for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:39",
+                                    "text": "The first question, again, kind of for data keeping."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:43",
+                                    "text": "If we look at this impact on GWP from 1/n, that's close to INR300-odd crores of -- or like, say, 8% decline in the quarter."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:56",
+                                    "text": "I mean, if I do sort of a very, very crude simple math, assuming that, okay, the AFS long-term policy to be three years, is it correct to assume that nearly close to 12% of your entire GWP in this quarter was kind of that impacted by this 1/n accounting?"
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:19:16",
+                                    "text": "So broadly, that the 12% is a figure for 1/n?"
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:19:20",
+                                    "text": "So that's question one."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:19:24",
+                                    "text": "And secondly, more again, I mean, this is more from, I would say, a very, very fundamental investment perspective that you have been kind of taking excess in terms of pricing or whatever you can do with your network hospital, yet the claims ratio remains way beyond the comfort zone of -- for a model as a standalone health insurer, I mean, you would like it to at least go below say 67-odd percent."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:19:52",
+                                    "text": "Currently, you are running even for the nine months, near 70% or so, 70-plus."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:19:57",
+                                    "text": "So the question is that -- okay, I mean, how long do you see this that you and the market reality is going to take before -- I mean, we are anywhere closer to what is the desirable sort of range in terms of claims raise."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:20:12",
+                                    "text": "I mean, of course, expense and all are sorted."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:20:14",
+                                    "text": "So there is not much, I think, that you can do there."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:20:17",
+                                    "text": "So for you, it becomes a kind of an imperative to whatever you can do on the claims side."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:20:21",
+                                    "text": "And there, of course, despite your access, things are not kind of improving the way you would like to."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:20:26",
+                                    "text": "So I mean, what kind of a timeline would you see before these things start to play -- I mean, play out and the numbers look somewhere where you could be comfortable relatively to that effect?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitabhjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:20:42",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:20:42",
+                                    "text": "So on your second question regarding the loss ratio, if you look at it sequentially, the loss ratio has come down from quarter two to quarter three by almost 1.4%."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:20:58",
+                                    "text": "But if you look at it further, if we segregate between retail -- and retail has actually come down by almost close to 2%, roughly 180 basis points."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:21:09",
+                                    "text": "So clearly, there is improvement."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:21:12",
+                                    "text": "Yes, we would like it to be better than this, and some of the actions that we've been taking are towards that."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:21:20",
+                                    "text": "But there's been a consistent increase in frequency and severity, largely driven by heightened awareness and cashless availability, accessibility, active reach out by hospitals, and generally a more higher preference for going for surgical interventions rather than wait for conservative treatments and all."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:21:45",
+                                    "text": "So keeping that in mind, we've taken consistent price increases across our products."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:21:52",
+                                    "text": "And by the time we enter Q4, which is our biggest quarter, we already repriced close to 65% of our retail portfolio."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:22:03",
+                                    "text": "So to that extent, I think whatever we need to do, given all the changes we are seeing, we have done most of that, and we should start seeing the impact of this coming in the next few quarters."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:22:16",
+                                    "text": "And as far as the bank and group business is concerned, yes, there has been more worsening on that side."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:22:24",
+                                    "text": "And those are annual policies where we can intervene much faster and do corrections much faster."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:22:31",
+                                    "text": "So those corrections we've already taken in Q3; and therefore, going forward, that would look better."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aneeshsrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:22:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:22:41",
+                                    "text": "Avinash, in terms of your first question, there is a mix of two years and three years as well."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:22:46",
+                                    "text": "So the long term for Q3 will be 9% of our portfolio. 91% continues to be valuable."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "avinashsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:22:54",
+                                    "text": "So just as a follow up, if it was 9% than the impact timing because of on 1/n, that is coming close to 7%, 8%."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:01",
+                                    "text": "So I mean, if it was 9%, then typically, you will account nearly, say, assuming that took it two, three years."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:23:07",
+                                    "text": "So three-odd percent will come to impact."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:23:09",
+                                    "text": "Should have been lesser because the impact appears to be 2% or 2.8% of your reason."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:23:14",
+                                    "text": "That's why I sort of asked that to keep this higher."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aneeshsrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:23:17",
+                                    "text": "Yes, it will be for normalizing as we keep on booking the premium going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "avinashsingh",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:23:23",
+                                    "text": "And just -- again, just a quick follow up, I mean how had been the growth trend looking so far in January?"
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:23:28",
+                                    "text": "Because, I mean, today, we are on 29."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:23:30",
+                                    "text": "You would have senses."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:23:31",
+                                    "text": "Because December, for whatever reason, despite there's more 1/n was weaker industry."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:23:36",
+                                    "text": "So how has been -- because you are -- you've taken the price hike as well."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:23:39",
+                                    "text": "So how has been kind of a growth trend looking in the month of January?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:23:43",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:23:47",
+                                    "text": "Anand here."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:49",
+                                    "text": "As you rightly said, there has been a lot of changes in the quarter three, both from regulatory framework as well as the macro situation."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:56",
+                                    "text": "So we saw some disturbance at that time."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:58",
+                                    "text": "But quarter four, January growth looks very, very positive."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:24:02",
+                                    "text": "In fact, on all the areas on the retail side, we are doing very well, and we hope to close this year on a very, very positive note."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:24:27",
+                                    "text": "(Operator Instructions) Prayesh Jain, Motilal Oswal."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:24:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:24:32",
+                                    "text": "Hi, good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:34",
+                                    "text": "My first question is on the expense ratio, right?"
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:38",
+                                    "text": "That has stagnated around 30% and we've been growing at 15%, 16%."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:47",
+                                    "text": "Do we conclude out of this that the incremental acquisition is coming at a higher expense cost versus the -- what was the trend previously?"
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:58",
+                                    "text": "And this is the levels or possibly even we can see some increase as the price-to-renewal ratio kind of increases further?"
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:25:06",
+                                    "text": "Do you think that this expense of management ratio will continue to -- or trend flattish?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:25:13",
+                                    "text": "Or we can see some scale benefits if we grow at 15%, 16%?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitabhjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:25:20",
+                                    "text": "Yes, so what we have seen is budget growth flattish."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:25:24",
+                                    "text": "We have been improving our share of banca business, which is benefit product, which is a higher procurement cost."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:25:30",
+                                    "text": "The second type is for retail business."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:31",
+                                    "text": "Also the proposal of long term has been increasing for us."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:35",
+                                    "text": "So from April and September also has a proportion of long-term business."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:38",
+                                    "text": "So that was accounted upfront under our expense report, 1/n tool."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:25:43",
+                                    "text": "Hence, the expectation looks to be flattish as we implement 1/n, as we're getting scale benefits, this will keep on coming down as we speak."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:52",
+                                    "text": "So we see -- we continue to get into the 0.5%, 0.7%, 0.5% benefit going ahead, specifically on 1/n implementation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:26:03",
+                                    "text": "So you're saying including 1/n, there will be still benefits of 0.5%, 0.7%?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitabhjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:26:10",
+                                    "text": "No, we have to normalize it for 1/n."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:26:12",
+                                    "text": "And on a like-for-like basis, there will be a benefit which will come in."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:16",
+                                    "text": "It will move."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:17",
+                                    "text": "If the weight has moved up, then it will keep on coming down again because of these things."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:23",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:24",
+                                    "text": "Second question is on your -- the combined ratio of each of these segments, if you can share that."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:33",
+                                    "text": "You shared loss ratios, but the combined ratios in each of these segments, the retail and the group for nine months, that would be helpful."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:41",
+                                    "text": "And secondly, just a suggestion, if you could report 1/n numbers on a monthly -- excluding 1/n numbers on a monthly basis, that would be pretty helpful to us."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:52",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:57",
+                                    "text": "We'll take the next question from the line of Supratim Datta -- should we take the next question, sir?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:27:07",
+                                    "text": "Prayesh, can you repeat your question again, please?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:27:12",
+                                    "text": "One second, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:13",
+                                    "text": "The second question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:16",
+                                    "text": "Prayesh?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:17",
+                                    "text": "Yes, sir."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:18",
+                                    "text": "Can you hear me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:27:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:20",
+                                    "text": "Right now, audible."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:22",
+                                    "text": "Asking the combined ratio of group and retail for the nine months."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:29",
+                                    "text": "If you can share that, that would be helpful."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:27:32",
+                                    "text": "And a suggestion was to start giving 1/n numbers on a monthly -- excluding 1/n numbers on a growth basis on a monthly basis, that would be helpful to us."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:27:43",
+                                    "text": "That was a suggestion, but question is on the combined ratio of group and retail."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:27:49",
+                                    "text": "Duly noted."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:27:49",
+                                    "text": "I think we've already shared the retail loss ratios and group loss ratios."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:27:56",
+                                    "text": "Considering retail is more driven by an agency, we are a retail-driven organization."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:01",
+                                    "text": "So more or less, if you see a combined ratio for the organization, it will reflect the retail loss ratios too -- retail combined ratios too."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:10",
+                                    "text": "And in the future, we will make a note of it."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:13",
+                                    "text": "And if possible, we will try to share the combined ratios too, but no commitment right now on the conference call."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prayeshjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:28:21",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:28:21",
+                                    "text": "Thank you so much and all the best."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:22",
+                                    "text": "Supratim Datta, AMBIT."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "supratimdatta",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:29",
+                                    "text": "Thanks for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:28:33",
+                                    "text": "My first question is on the loss ratio, and I understand that you have"
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:28:36",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:28:36",
+                                    "text": "Supratim, can you use your handset mode, please?"
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:28:38",
+                                    "text": "You are not very clear."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "supratimdatta",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:28:40",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:28:41",
+                                    "text": "Can you hear me now?"
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:28:42",
+                                    "text": "Is this better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:28:42",
+                                    "text": "Can you speak a bit louder, please?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "supratimdatta",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:28:46",
+                                    "text": "Is this better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:28:48",
+                                    "text": "Yes, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "supratimdatta",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:28:50",
+                                    "text": "Yes, so what I'm saying is you have repriced 65% of your portfolio, and you expect that to positively impact loss ratio."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:29:00",
+                                    "text": "But if I remember last year as well, you had repriced the FHO product, which contributed around 40% of your portfolio by around 25%."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:29:08",
+                                    "text": "However, we haven't seen that positive impact come in this year."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:29:13",
+                                    "text": "Your retail loss ratios for nine months is around 300, 350 basis points higher than what we were doing last year."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:29:19",
+                                    "text": "So I just wanted to understand why do you think this, and the pricing actions will be different from what happened last year?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:29:27",
+                                    "text": "If you could give us some color on that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:29:29",
+                                    "text": "Because from a regulatory side, what we have seen is the regulator keeps tightening, be it the kind of policies that you underwrite, that there is tightening on that."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:29:40",
+                                    "text": "Or on the claims and claim repudiations, there seems to be more focus on that, both from a regulatory as well as political standpoint."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:29:48",
+                                    "text": "So in this backdrop, how -- why should -- why do you think these current price hikes should be sufficient to drive an improvement?"
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:29:57",
+                                    "text": "If you could give us some color on that."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:29:58",
+                                    "text": "That's the first question."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:29:59",
+                                    "text": "On the second one, if I look at the group business of yours, you went out of this in FY23."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:30:08",
+                                    "text": "Again, you went in, in FY24."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:30:10",
+                                    "text": "The idea was that SMEs will result in better loss ratios."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:30:15",
+                                    "text": "However, that experience hasn't really played out."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:30:18",
+                                    "text": "Now then from here, do you think that we expected to exit this business again?"
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:30:24",
+                                    "text": "Or do you think a price hike will be sufficient enough to address this?"
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:30:28",
+                                    "text": "Because this is, again, a very highly competitive business and -- at the overall level."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:30:34",
+                                    "text": "So I just wanted to understand what is our strategy going to be here from this point onwards."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:30:40",
+                                    "text": "That, again, would give us some clarity."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:30:43",
+                                    "text": "And lastly, on the new business growth and the fresh business growth that you pointed out, last half -- second quarter, you had indicated that the first half fresh business growth was around 31%."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:30:56",
+                                    "text": "And this time, you are saying nine months is around 22%."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:30:59",
+                                    "text": "So third quarter, has there been a slowdown?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:31:01",
+                                    "text": "Or how should we read that?"
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:31:03",
+                                    "text": "Or have I gotten my data wrong."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:31:05",
+                                    "text": "If you could give some clarity on that, that would be helpful."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:31:07",
+                                    "text": "Tank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitabhjain",
+                            "segments": [
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:31:08",
+                                    "text": "Supratim, Amitabh here."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:31:12",
+                                    "text": "So what is very clear is that pricing alone cannot solve for the entire portfolio loss ratio management."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:31:23",
+                                    "text": "And therefore, along with price increases, we are taking various portfolio corrective -- correction measures based on micro segmentation of our portfolio, which is to do with which products, which markets, what kind of add-ons, et cetera, also the overall strategy on what we do for specific markets in terms of the way we handle our distribution."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:31:56",
+                                    "text": "So all of that will go along with pricing to make some of these impacts."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:32:01",
+                                    "text": "And of course, the work that is happening on the supply side, which is how we deal with the providers and so on."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:32:08",
+                                    "text": "So it's a 360-degree approach that we have to take, and we are working on all of that to make things happen."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:32:17",
+                                    "text": "We are aware that pricing alone won't solve for it."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:32:20",
+                                    "text": "And see, we also have to be conscious that price increases beyond the point can be counterproductive because they might lead to either lower retentions or impacting fresh sales."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:32:31",
+                                    "text": "So that also has to be kept in mind while we are doing this."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:32:35",
+                                    "text": "The whole idea is that we get to a cycle of good growth on the fresh side as well as have good retentions with the desired yield that we have designed in the increases."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:32:50",
+                                    "text": "So that's how we are approaching it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:32:53",
+                                    "text": "So Supratim, on the -- on your other two questions on group and new business growth, I think we are quite -- on the group side, the strategy was always very clear to focus on the SME and mid-corporates, and that's what we have been doing."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:33:09",
+                                    "text": "But as you have rightly pointed out, even in those areas, we have seen an elevated loss ratio compared to what we had initially planned for."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:33:17",
+                                    "text": "And that's largely -- if you consider the whole industry's loss ratio on the group side, it has increased and Star Health also has felt the impact, of course."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:33:27",
+                                    "text": "So we continue with our strategy."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:33:29",
+                                    "text": "There is no change in the strategy."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:33:31",
+                                    "text": "We will keep focusing on the SME and the mid-corporate segments."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:33:34",
+                                    "text": "And as we have already mentioned in our opening remarks, it's a small portion of our overall business plan, but we will continue the same strategy."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:33:46",
+                                    "text": "As far as new business is concerned, we are growing very well."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:33:49",
+                                    "text": "In fact, we are very confident of doing much, much better as we go forward because this new product of Super Star has really taken off very well for us on all the channels, and we expect this to become even better going forward."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:34:03",
+                                    "text": "So first half and second half comparison cannot be maintained because bulk of the business comes in second half."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:34:09",
+                                    "text": "So growth rate on new business seems to be very, very comfortable for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:34:18",
+                                    "text": "Supratim, does that answer your question?"
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:34:25",
+                                    "text": "Supratim, I think you're on mute."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:34:26",
+                                    "text": "Since there is no response -- sorry."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:34:32",
+                                    "text": "Since there is no response, we'll move on to the next question."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:34:35",
+                                    "text": "Madhukar Ladha, Nuvama Wealth Management."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "madhukarladha",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:34:39",
+                                    "text": "Good morning and thank you for taking my question."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:34:45",
+                                    "text": "First, what is the extent of price hike that we are looking at?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:34:51",
+                                    "text": "And this again gives me some fear that we may lose market share as a result of taking continuous price hikes."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:35:03",
+                                    "text": "I think we're taking a price hike on Family Health, Optima -- last year, we had taken 25% on top of it."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:35:11",
+                                    "text": "Again, we are taking a price hike right now."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:35:14",
+                                    "text": "So how are we going to contain that element?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:35:20",
+                                    "text": "Also, can you also -- maybe I missed this."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:35:23",
+                                    "text": "What is the fresh business growth for nine months and for Q3, if you can give those two numbers?"
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:35:32",
+                                    "text": "And lastly, your loss ratios remain sort of elevated."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:35:39",
+                                    "text": "So what is your expectation of the trajectory going forward into '26 and '27?"
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:35:49",
+                                    "text": "So some sort of guidance of there could help us as to what sort of numbers, we as management, probably -- you as management are probably going to be looking at or are working with."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:36:05",
+                                    "text": "Yes, those would be my questions."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:36:06",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:36:09",
+                                    "text": "Madhukar, it is Anand here."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:36:12",
+                                    "text": "See, price hike is a reflection of the market reality, which for us, mostly obviously driven by medical inflation."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:36:22",
+                                    "text": "As long as India continues to have a very high medical inflation, insurance companies will have to keep pace with that."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:36:29",
+                                    "text": "So this is not the first quarter call as we have always mentioned."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:36:33",
+                                    "text": "But even if you look at it, the annualized yield that we are targeting on a -- every product price that we do is between 10% to 12%."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:36:42",
+                                    "text": "So I think inflation is a reality and customers have to, unfortunately, pay for that."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:36:49",
+                                    "text": "And that is how we are planning our strategies."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:36:52",
+                                    "text": "But we are very mindful of the sensitivity of this whole business."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:36:56",
+                                    "text": "We know that, retaining customers, making sure that they don't feel aggrieved."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:37:01",
+                                    "text": "So we have also designed our pricing strategy in that manner so that most customers do not feel aggrieved by this whole incident."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:37:13",
+                                    "text": "As far as FHO is concerned, yes, we had taken a price increase two years ago, but we have decided to take one more this year."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:37:20",
+                                    "text": "So that will continue."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:37:22",
+                                    "text": "As far as retail fresh is concerned, we have grown at 22% on nine months on a DWP basis and 13% on NOP basis."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:37:31",
+                                    "text": "So our strategy continues to be pushing, both on the volume side and the value side net growth, which will continue."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:37:39",
+                                    "text": "And we are very happy to see these numbers coming back on track."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "madhukarladha",
+                            "segments": [
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:37:47",
+                                    "text": "And on the loss ratio, so what should we sort of start thinking?"
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:37:53",
+                                    "text": "How should we think about it over '26, '27?"
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:37:55",
+                                    "text": "Any improvement numbers that we should target at?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adityabiyani",
+                            "segments": [
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:38:01",
+                                    "text": "So Madhukar, the price hikes have been taken."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:38:04",
+                                    "text": "And as we follow 1/365 method, the impact will be seen in the next 18 to 24 months."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:38:12",
+                                    "text": "What's more important is our claim rejection rates have gone down and our customer NPS has gone up."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:38:17",
+                                    "text": "So we are very cognizant of the fact that how the customer service delivery can be enhanced in these times."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:38:24",
+                                    "text": "Price hikes have been taken only to mitigate the medical inflation, and this will continue going forward, too."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:38:31",
+                                    "text": "So we will have to wait and see how it goes."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:38:33",
+                                    "text": "The initial numbers, which is when we have taken a price hike, the retention has been good."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:38:39",
+                                    "text": "So we don't see any issue in our retention portfolio in the coming years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "madhukarladha",
+                            "segments": [
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:38:47",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:38:47",
+                                    "text": "Just one more, if I could squeeze in one more question on the commission side."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:38:51",
+                                    "text": "So I understand that the larger aggregators still are not willing to accept yearly commissions."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:39:05",
+                                    "text": "And IRDA does not allow deferring of this cost."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:39:15",
+                                    "text": "In that context, how have we dealt with this?"
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:39:20",
+                                    "text": "It seems that we've managed to convert this for ourselves to a sort of yearly commission payment mechanism."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:39:30",
+                                    "text": "But I would like to hear your comments on that."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:39:35",
+                                    "text": "And second is given this, do you see industry dynamics changing in any way because your -- the AUM ratios for your competitors would then go up a lot more sharply than they would go up for yours, so does that help you in any way?"
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:40:00",
+                                    "text": "Yes, thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:40:02",
+                                    "text": "So Madhukar, I think you answered the question yourself."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:40:06",
+                                    "text": "The AUM -- the regulations do not put any cap on the payment of commissions."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:40:11",
+                                    "text": "The accounting method for your gross written premium is what is changed."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:40:16",
+                                    "text": "So on a case-to-case basis, we are discussing with our partners, and we are taking decisions based on what is beneficial to Star Health."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:40:25",
+                                    "text": "So yes, we do have some headroom on the AUM side as compared to some of our peers when we will utilize it strategically wherever needed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:40:44",
+                                    "text": "Uday Pai, Investec."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "udaypai",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:40:49",
+                                    "text": "Yes, hello."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:40:50",
+                                    "text": "Thanks for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:40:52",
+                                    "text": "I have a couple of questions."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:40:54",
+                                    "text": "First one is can you quantify the blended impact of the price hike that you have taken in FY25 on your total portfolio?"
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:41:02",
+                                    "text": "And second would be, you had introduced premium discounting for customers with no claims, so a product such -- with that feature."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:41:12",
+                                    "text": "So can you share what is the contribution of that product to GWP?"
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:41:17",
+                                    "text": "And also, if I can squeeze in last one, what would be the loss ratios in the banca channel?"
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:41:21",
+                                    "text": "You mentioned that it is a high procurement cost channel, but can you also share the loss ratios in that channel?"
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:41:28",
+                                    "text": "Those would be my questions."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:41:29",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:41:35",
+                                    "text": "The price hikes that we have taken are in the range of 8% to 9% on a blended basis."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:41:41",
+                                    "text": "In terms of banca, we maintained a combined ratio target, which is below certain levels."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:41:49",
+                                    "text": "So very difficult to comment on the loss ratio, but these are very, very low loss ratios as these are attachment products, which are very beneficial to the customers."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:41:56",
+                                    "text": "And in the case of rates, these claims are paid out."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "udaypai",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:42:05",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:42:05",
+                                    "text": "On the contribution of the no-claims premium discounting product?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:42:17",
+                                    "text": "So in the use for one of the products, which is 30% of our portfolio as of now."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:42:25",
+                                    "text": "It is for a special product."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "udaypai",
+                            "segments": [
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:42:26",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:42:31",
+                                    "text": "Prakash Kapadia, Spark PMS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prakashkapadia",
+                            "segments": [
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:42:39",
+                                    "text": "Yes, thanks for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:42:42",
+                                    "text": "If I were to look at the nine months, combined ratio is 101.8 versus 98.2. This is largely due to higher loss ratios."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:42:53",
+                                    "text": "And this quarter, we have seen OpEx and commission being higher."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:42:59",
+                                    "text": "You partly alluded to the 1/n impact, which has started recently."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:43:07",
+                                    "text": "So what I wanted to understand, we are already following 1/365."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:43:13",
+                                    "text": "So what is the impact of 1/n for us?"
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:43:19",
+                                    "text": "And from here on, how does the trajectory of combined ratios look forward on a '26 or near-term basis for us?"
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:43:30",
+                                    "text": "Because we were already 1/365 in terms of revenue recognition."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:43:34",
+                                    "text": "So with 1/n, is the impact still there?"
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:43:39",
+                                    "text": "Lesser?"
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:43:39",
+                                    "text": "Are we better off?"
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:43:40",
+                                    "text": "If you could give some insights, that will be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:43:44",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:43:45",
+                                    "text": "So when we calculate the loss ratio, it's -- the numerator is claims, and the denominator is net earned premium."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:43:53",
+                                    "text": "And hence, for loss ratio purposes, the onetime change did not create an impact."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:43:58",
+                                    "text": "When it comes to expense ratios that denominator is net return premium."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:44:02",
+                                    "text": "So while the NEP does not get impacted because of one bank, the net retail premium does get impacted because -- it doesn't mean it's going down."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:44:09",
+                                    "text": "And hence, the loss ratio looks to be -- the expense ratio looks to be elevated by 1.6% for the quarter."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:44:15",
+                                    "text": "So that is on a like-for-like basis."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:44:16",
+                                    "text": "We see that the expense issue is flat."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prakashkapadia",
+                            "segments": [
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:44:21",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:44:22",
+                                    "text": "So you're saying for Q3, if I were to take this impact, it is higher by 1.6%?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:44:30",
+                                    "text": "Yes, because of the 1/n impact."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:44:32",
+                                    "text": "Otherwise, it is -- last year, it was 30.3% expense ratio."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:44:36",
+                                    "text": "Now it is 30.2%, which is flattish."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prakashkapadia",
+                            "segments": [
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:44:41",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:44:43",
+                                    "text": "And as we build the book and we are looking at growth coming forward from Q4 onwards, so what ideally should we look at in the direction of -- I'm not looking at a specific guidance."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:44:58",
+                                    "text": "The direction of the combined ratios going forward, how lower can they be?"
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:45:05",
+                                    "text": "Some kind of a direction?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adityabiyani",
+                            "segments": [
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:45:06",
+                                    "text": "See, Prakash, right now, when we started this year, we had given that we would like to double our top line and work towards an IFRS path."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:45:21",
+                                    "text": "Right now, at this critical juncture when there are so many regulatory and accounting changes happening, I think what's more important is whether the segment is growing and we as retail players, whether the fresh business is going up or not."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:45:33",
+                                    "text": "I think that is where the agency, the digital, the banca, retail -- everyone is focusing on it."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:45:39",
+                                    "text": "And our growth has been very, very good."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:45:41",
+                                    "text": "In fact, our retail fresh growth has been almost in the range of 22-odd-percent and followed by a very good volume growth."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:45:49",
+                                    "text": "So more than anything, I think we should be focusing more on the IFRS path towards financial year '28 and whether we can keep growing at the rate, what we have envisaged, which is 18-odd percent, reaching and doubling our top line from financial year '24."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "prakashkapadia",
+                            "segments": [
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:46:10",
+                                    "text": "Okay, thank, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:46:15",
+                                    "text": "Dipanjan Ghosh, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipanjanghosh",
+                            "segments": [
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:46:19",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:46:19",
+                                    "text": "Good morning, sir."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:46:20",
+                                    "text": "Sir, just a few questions."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:46:21",
+                                    "text": "First, when I look at your renewal premium growth, that tends to be in the retail health side, my calculations say that it should be around the 10% to 13% range."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:46:32",
+                                    "text": "And you also mentioned the blended price hikes that you have taken over the last nine months is around 8% to 10%."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:46:38",
+                                    "text": "So broadly, could you help us all understand, how is the retail persistency ratio has been holding up if I look at the number of policies?"
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:46:44",
+                                    "text": "That would be my first question."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:46:46",
+                                    "text": "My second -- what I understand is in your group business, you have scaled up the banca business over the past maybe 8 to 10 quarters."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:46:56",
+                                    "text": "Despite that, the claims is standing at like more than 80%."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:47:02",
+                                    "text": "So I just wanted to understand on the employer-employee side, what would be the mix today in your group?"
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:47:08",
+                                    "text": "And then how has that segment really been hit, including large corporate and SMEs?"
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:47:12",
+                                    "text": "And last question, one is on the overall book."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:47:19",
+                                    "text": "Let's say that you originated post, let's say, FY22 or maybe in the last 10 to 12 quarters."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:47:25",
+                                    "text": "What would be the composition of this new book or the book with"
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:47:39",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:47:39",
+                                    "text": "We got cut."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:47:41",
+                                    "text": "Hello?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:47:41",
+                                    "text": "You're audible."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anandroy",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:47:44",
+                                    "text": "We're audible?"
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:47:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:47:47",
+                                    "text": "So renewal persistency, let me just answer that."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:47:51",
+                                    "text": "We have seen definitely an improvement in the renewal persistency this year at 87% on -- in the number of policies as compared to 84% in the last quarter of FY24."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:48:06",
+                                    "text": "So I think the focus is on ensuring that customers renew their plans."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:48:09",
+                                    "text": "We do put significant efforts in reaching out to customers, giving them the ease of payment options."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:48:15",
+                                    "text": "And also most of these renewals happens digitally."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:48:18",
+                                    "text": "So I think this is something that we will continue to focus on."
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:48:21",
+                                    "text": "Aim is to make sure customers continue to get the benefit of having a standard policy and do not fall out of the franchise."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:48:28",
+                                    "text": "On the banca side, there has been a slowdown in the PSU banks."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:48:32",
+                                    "text": "You are aware of it."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:48:33",
+                                    "text": "There has been multiple challenges on the bancassurance business in terms of regulatory interventions, in terms of oversight by the ministry, on insurance sales and banks."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:48:46",
+                                    "text": "So all of this has definitely affected the business growth in terms of -- than what we had planned."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:48:51",
+                                    "text": "But we are very, very positive of the partners that we have."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:48:53",
+                                    "text": "We continue to add new partners on the bancassurance space."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:48:57",
+                                    "text": "And definitely, I think this is an area which we will keep focusing on."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:49:02",
+                                    "text": "On the group side, you had mentioned about -- I had mentioned in my opening remarks, it's a small business."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:49:08",
+                                    "text": "It's 4% of our portfolio focusing largely on SME and mid-corporates."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:49:14",
+                                    "text": "But yes, there has been a deterioration in the loss ratio on the group side for the industry and as well as for Star Health."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:49:21",
+                                    "text": "So we are taking some corrective measures in terms of our pricing and selection of business so that this business can continue to be profitable in the long run."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:49:34",
+                                    "text": "Dipanjan, does that answer your question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dipanjanghosh",
+                            "segments": [
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:49:49",
+                                    "text": "[Yes, thank you]."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:49:49",
+                                    "text": "Jayant Kharote, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jayantkharote",
+                            "segments": [
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:50:12",
+                                    "text": "Thank you for the opportunity."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:50:14",
+                                    "text": "First question is regarding volume growth."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:50:16",
+                                    "text": "If you could give us -- I mean, if you could quantify the volume growth for this quarter for the firm and for the nine months?"
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:50:23",
+                                    "text": "And how is that shaping up?"
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:50:25",
+                                    "text": "I'll come back with the second one."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aneeshsrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:50:31",
+                                    "text": "So our volume growth, 50% continues to be volume growth for the first nine months, and 50% is the value growth that we are seeing."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:50:39",
+                                    "text": "With the price increase, which is effective on December and January, we'll see a higher proportion of valuable going forward, but for the nine months, it is complete."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jayantkharote",
+                            "segments": [
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:50:46",
+                                    "text": "Sir, can you just quantify the number for the quarter for the retail health?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aneeshsrivastava",
+                            "segments": [
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:50:53",
+                                    "text": "It's around 7% volume growth, and 7% is the value growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jayantkharote",
+                            "segments": [
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:50:58",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:50:59",
+                                    "text": "And now coming to -- yes, on the claims side, so Nilesh, I think one thing is clear that the claims is not a start issue."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:51:06",
+                                    "text": "It's a broader industry issue."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "00:51:08",
+                                    "text": "Over the last three quarters, it's becoming more and more apparent."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "00:51:11",
+                                    "text": "So a slightly longer-term question that how do we address this issue that there's no dispersion of patients across hospitals?"
+                                },
+                                {
+                                    "sync_id": "L487",
+                                    "time": "00:51:19",
+                                    "text": "And of course, ratio of supply of the bed, right?"
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "00:51:23",
+                                    "text": "We see a lot of PE investments coming in for the next -- but these hospitals take time to scale up and mature."
+                                },
+                                {
+                                    "sync_id": "L489",
+                                    "time": "00:51:28",
+                                    "text": "So what role can you, as the market leader, play to sort of accelerate these hospital maturity cycles so that that supply of beds increases and at least the severity can, if not decline, at least stop growing at this pace?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L490",
+                                    "time": "00:51:44",
+                                    "text": "So this is a great question."
+                                },
+                                {
+                                    "sync_id": "L491",
+                                    "time": "00:51:51",
+                                    "text": "This is something that us and, of course, the industry is really taking time to kind of get solutions, and it is not one particular thing or one particular strategy that will work."
+                                },
+                                {
+                                    "sync_id": "L492",
+                                    "time": "00:52:08",
+                                    "text": "But one of the things that we've been working with the council is to get to a discussion with the major hospital groups to agree on certain basic hygiene."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "00:52:26",
+                                    "text": "For example, the way billing happens, the kind of billing heads that get billed to customers and to insurers, what could be the basic protocol for medical admissions?"
+                                },
+                                {
+                                    "sync_id": "L494",
+                                    "time": "00:52:39",
+                                    "text": "Because we're seeing a heightened reach-out to have admissions, even for very basic medical requirements like, example, fever, and so on."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "00:52:52",
+                                    "text": "So one is that."
+                                },
+                                {
+                                    "sync_id": "L496",
+                                    "time": "00:52:55",
+                                    "text": "Two is, of course, how we sort of combine, as an industry, to look at what we can do on getting more awareness amongst customers to be more aware of wellness and health conditions."
+                                },
+                                {
+                                    "sync_id": "L497",
+                                    "time": "00:53:15",
+                                    "text": "And make that as the first quarter call, right?"
+                                },
+                                {
+                                    "sync_id": "L498",
+                                    "time": "00:53:18",
+                                    "text": "In the long run, ultimately, a healthy customer base will lead to a healthy portfolio."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "00:53:24",
+                                    "text": "So those are some of the things that we are doing."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "00:53:26",
+                                    "text": "Third is -- specifically, Star is going all out to kind of use all the preventive measures that can be done."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "00:53:37",
+                                    "text": "So for example, we've been running a program on containing readmission rates, where we have seen a very appreciable movement of roughly a 20% reduction in readmissions that we've been driving post admission happens."
+                                },
+                                {
+                                    "sync_id": "L502",
+                                    "time": "00:53:52",
+                                    "text": "So those are the kind of measures, 360-degree approach that we'll have to take to kind of contain some of this."
+                                },
+                                {
+                                    "sync_id": "L503",
+                                    "time": "00:53:58",
+                                    "text": "And of course, we've been talking to the government for a regulator for the hospital industry, which is, I think, very essential for some of these things to fall in place."
+                                },
+                                {
+                                    "sync_id": "L504",
+                                    "time": "00:54:08",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jayantkharote",
+                            "segments": [
+                                {
+                                    "sync_id": "L505",
+                                    "time": "00:54:11",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L506",
+                                    "time": "00:54:11",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L507",
+                                    "time": "00:54:15",
+                                    "text": "Ladies and gentlemen, we'll take that as a last question for today."
+                                },
+                                {
+                                    "sync_id": "L508",
+                                    "time": "00:54:18",
+                                    "text": "I now hand the conference over to Mr. Nilesh Kambli from Star Health and Allied Insurance Company Limited for closing comments."
+                                },
+                                {
+                                    "sync_id": "L509",
+                                    "time": "00:54:24",
+                                    "text": "Over to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nileshkambli",
+                            "segments": [
+                                {
+                                    "sync_id": "L510",
+                                    "time": "00:54:25",
+                                    "text": "Thank you, everyone, for joining."
+                                },
+                                {
+                                    "sync_id": "L511",
+                                    "time": "00:54:29",
+                                    "text": "We are experiencing a good growth in our retail business with expansion in our product and distribution profile."
+                                },
+                                {
+                                    "sync_id": "L512",
+                                    "time": "00:54:35",
+                                    "text": "We are excited about quarter four, which is the largest quarter in terms of the premium for us."
+                                },
+                                {
+                                    "sync_id": "L513",
+                                    "time": "00:54:40",
+                                    "text": "With the pricing intervention taken in December and January '25, the financials will continue to improve going ahead."
+                                },
+                                {
+                                    "sync_id": "L514",
+                                    "time": "00:54:46",
+                                    "text": "Thanks for joining us."
+                                },
+                                {
+                                    "sync_id": "L515",
+                                    "time": "00:54:46",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L516",
+                                    "time": "00:54:47",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L517",
+                                    "time": "00:54:49",
+                                    "text": "On behalf of Star Health and Allied Insurance Company Limited, that concludes this conference."
+                                },
+                                {
+                                    "sync_id": "L518",
+                                    "time": "00:54:53",
+                                    "text": "Thank you for joining us, and you may now disconnect your lines."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

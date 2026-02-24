@@ -1,0 +1,60 @@
+{
+    "EventId": 16226701,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 CVB Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T17:08:05",
+    "Duration": {
+        "StartDateTime": "2025-01-23T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CVB Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CVBF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4A2E96E8-2BCC-46E7-93C4-5D4AECC48C6A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08273BBC-8644-4BC5-A822-7E5F53B87991"
+    },
+    "Transcript": {
+        "TranscriptId": "BD18F4ED-19B8-41FF-ABE6-ACFF231B3702",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

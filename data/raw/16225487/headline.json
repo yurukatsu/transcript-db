@@ -1,0 +1,71 @@
+{
+    "EventId": 16225487,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 HDFC Life Insurance Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-19T16:45:34",
+    "Duration": {
+        "StartDateTime": "2025-01-15T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "HDFC Life Insurance Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HDFL.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1406",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E40CAE31-64DE-429F-BA3D-FEF78B239621"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-15T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "905943AD-80B0-45C4-807D-55C609D6499F"
+    },
+    "Transcript": {
+        "TranscriptId": "0533F7EF-B0A0-40F3-873D-E11ECFD976A0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

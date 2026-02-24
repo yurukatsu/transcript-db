@@ -1,0 +1,75 @@
+{
+    "EventId": 16220603,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 FNB Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T18:40:40.080000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2B12A4BB-3CE4-40F0-A124-8CBECF503DE9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "FNB Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FNB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448022440",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9764C74D-F936-4782-9F96-10ECC2595A2F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "03A85BE3-4A35-4D40-9674-65EAD605A79E"
+    },
+    "Transcript": {
+        "TranscriptId": "CA645261-83B8-463B-AF6F-72742402AA0D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

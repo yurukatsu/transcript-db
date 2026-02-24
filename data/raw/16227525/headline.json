@@ -1,0 +1,71 @@
+{
+    "EventId": 16227525,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Blue Foundry Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-22T13:25:40.193000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Blue Foundry Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BLFY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "168429",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D55EA71B-6990-4F7D-8373-95E7B20F2F58"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-02T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CBEBA0FE-82AD-491F-A224-C7BFBD90898E"
+    },
+    "Transcript": {
+        "TranscriptId": "A29B912C-5D24-44F4-96BB-6CD8FEE8349F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

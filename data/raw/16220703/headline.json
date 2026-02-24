@@ -1,0 +1,71 @@
+{
+    "EventId": 16220703,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 SmartFinancial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-11T23:53:13.873000",
+    "Duration": {
+        "StartDateTime": "2025-01-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SmartFinancial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SMBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "994691",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA60A764-7EF9-4873-A694-1848537FFB0C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "512EA82D-4673-4556-B962-BCED56A23B36"
+    },
+    "Transcript": {
+        "TranscriptId": "03FC540D-6F51-4296-A7EF-1448F5F91C58",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

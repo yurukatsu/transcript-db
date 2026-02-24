@@ -1,0 +1,64 @@
+{
+    "EventId": 15878428,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Citigroup Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-19T12:56:22",
+    "Duration": {
+        "StartDateTime": "2025-01-15T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-15T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A6DB7930-27EE-4375-B922-50654346BFD9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Citigroup Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "C.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-15T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83EDAADD-79F6-42CF-AF56-170F842F7271"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-15T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC45453D-485C-4589-969F-51460A5B09B1"
+    },
+    "Transcript": {
+        "TranscriptId": "DA368BDE-D1B2-4464-9E3D-64430D365720",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

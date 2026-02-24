@@ -1,0 +1,71 @@
+{
+    "EventId": 16227090,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 RBL Bank Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-20T06:31:07",
+    "Duration": {
+        "StartDateTime": "2025-01-18T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-18T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "RBL Bank Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RATB.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-18T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-18T09:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801338",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-18T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-18T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3150D990-177F-4BFD-9EC2-0CFAA510A18C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-18T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-18T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "996EC466-7C9D-4047-9FC6-A495CA152767"
+    },
+    "Transcript": {
+        "TranscriptId": "48899C75-11C6-4675-A175-12C712648482",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

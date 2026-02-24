@@ -1,0 +1,59 @@
+{
+    "EventId": 16233995,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 PTC India Financial Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-07T18:58:48.587000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T04:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T04:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PTC India Financial Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PTCN.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T04:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T04:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91- 22 6280 1567",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T06:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FC3CD28F-4A57-4509-9518-DB6E98A2762E"
+    },
+    "Transcript": {
+        "TranscriptId": "98A5404C-848C-410D-92FC-5B66D1ECB91D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

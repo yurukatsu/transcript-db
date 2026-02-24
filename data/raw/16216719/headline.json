@@ -1,0 +1,71 @@
+{
+    "EventId": 16216719,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Peoples Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T16:52:27",
+    "Duration": {
+        "StartDateTime": "2025-01-21T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Peoples Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PEBO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8668909285",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B1ACAE69-23B6-47DE-9E4F-129CA9CBA98D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DF88C805-888A-4B38-9D61-F9601B32DB7C"
+    },
+    "Transcript": {
+        "TranscriptId": "9B6F06E6-11AA-41CF-82E4-F53824DA6740",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

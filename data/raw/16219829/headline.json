@@ -1,0 +1,60 @@
+{
+    "EventId": 16219829,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 BankUnited Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-22T17:56:30",
+    "Duration": {
+        "StartDateTime": "2025-01-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "BankUnited Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BKU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A498807B-0D10-42B1-996A-FF38C4665F4E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "965192BD-6860-4E99-BF9F-D62216F68AD2"
+    },
+    "Transcript": {
+        "TranscriptId": "EFE68D20-E250-4898-AF36-020CAE8936BB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

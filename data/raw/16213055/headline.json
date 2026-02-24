@@ -1,0 +1,48 @@
+{
+    "EventId": 16213055,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Half Year 2025 Time Finance PLC Earnings Call",
+    "CountryCode": "GB",
+    "LastUpdate": "2025-02-06T13:16:49",
+    "Duration": {
+        "StartDateTime": "2025-01-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Time Finance PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TIME.L"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T23:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68FA3D3B-4D7D-4095-A04E-8177562200B0"
+    },
+    "Transcript": {
+        "TranscriptId": "70FC1AFE-364F-42DE-9E04-7BB0EF39AA9F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

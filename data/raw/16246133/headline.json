@@ -1,0 +1,71 @@
+{
+    "EventId": 16246133,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Bank of India Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-18T00:42:06",
+    "Duration": {
+        "StartDateTime": "2025-01-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of India Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2264800114",
+        "Password": "26411234",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E1C841B-CEC2-4922-A55F-E990BD51A896"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-24T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "05739D5A-B358-41DB-89DF-3780E98645C1"
+    },
+    "Transcript": {
+        "TranscriptId": "E9E795E5-B686-419E-B0F1-6DC88DC26AC5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16229895,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 360 One Wam Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-28T00:40:56",
+    "Duration": {
+        "StartDateTime": "2025-01-27T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T13:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "360 One Wam Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ONEW.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1FF96D07-5342-427F-AD28-69F41B51E5DA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "25EED9CC-3EB3-478D-B134-ED8BAD5F1B73"
+    },
+    "Transcript": {
+        "TranscriptId": "AC10F550-7917-4804-9071-A0D42EBCCDF8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

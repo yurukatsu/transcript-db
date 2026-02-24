@@ -1,0 +1,71 @@
+{
+    "EventId": 16219048,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Mercantile Bank Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T17:21:45.840000",
+    "Duration": {
+        "StartDateTime": "2025-01-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mercantile Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MBWM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448688844",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7CD3F2CA-3D87-4F4A-8EBB-8F34826EE452"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "52118684-6FE6-4D78-B579-665C09C30407"
+    },
+    "Transcript": {
+        "TranscriptId": "EDCE918A-1786-436F-BE1D-8C9FD706F2F2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

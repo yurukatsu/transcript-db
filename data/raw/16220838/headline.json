@@ -1,0 +1,59 @@
+{
+    "EventId": 16220838,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Multi Commodity Exchange of India Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T11:35:23",
+    "Duration": {
+        "StartDateTime": "2025-01-21T10:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T11:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Multi Commodity Exchange of India Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MCEI.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T11:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801385",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "310167B1-D29C-4D59-B301-30539AAA1D0A"
+    },
+    "Transcript": {
+        "TranscriptId": "18BADF04-9CD1-4EDF-B1D1-2976981E72DB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

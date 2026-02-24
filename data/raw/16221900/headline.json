@@ -1,0 +1,60 @@
+{
+    "EventId": 16221900,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Nordnet AB (publ) Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-01-28T16:19:27.070000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T10:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nordnet AB (publ)",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SAVE.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AF3B95A0-F0F0-4628-B01D-D14E1EBB3697"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0E5D8AF6-57B9-4358-8393-5CB799C17089"
+    },
+    "Transcript": {
+        "TranscriptId": "2F8A19C1-E068-4353-9F3E-752541D59CA1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

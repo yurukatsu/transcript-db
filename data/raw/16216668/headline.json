@@ -1,0 +1,60 @@
+{
+    "EventId": 16216668,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "BROOKFIELD ASSET MANAGEMENT LTD Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-22T15:02:05.230000",
+    "Duration": {
+        "StartDateTime": "2025-01-27T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "BROOKFIELD ASSET MANAGEMENT LTD",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BAM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EB131F9D-1DEF-41F8-B351-841DC6F93346"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "533B9A06-6229-4DF3-A5A1-3BA42D872951"
+    },
+    "Transcript": {
+        "TranscriptId": "3DB7B71B-2E0C-4C10-A032-08F1A3509C7D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

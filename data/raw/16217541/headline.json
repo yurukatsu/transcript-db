@@ -1,0 +1,60 @@
+{
+    "EventId": 16217541,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "NewtekOne Inc To Discuss Closing Of The Acquisition By Paltalk Inc",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-03T05:51:42.070000",
+    "Duration": {
+        "StartDateTime": "2025-01-02T21:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-02T21:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "NewtekOne Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NEWT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-02T21:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-02T23:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "14443124-FC31-4300-B820-5A67322533AA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-02T23:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-03T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "10379DCA-7A7E-4210-ABA5-4DBB61DA49B8"
+    },
+    "Transcript": {
+        "TranscriptId": "85D52AC9-F825-4E22-A26A-FDDD6A6C5E4B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

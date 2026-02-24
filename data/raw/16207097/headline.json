@@ -1,0 +1,60 @@
+{
+    "EventId": 16207097,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Compass Diversified Holdings Investor Day",
+    "CountryCode": "US",
+    "LastUpdate": "2025-06-19T19:50:07.710000",
+    "Duration": {
+        "StartDateTime": "2025-01-16T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Compass Diversified Holdings",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CODI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5482AB69-20A8-46BC-950F-0E626EE54549"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8D911347-5535-4E9F-9CEA-6795428D8DF4"
+    },
+    "Transcript": {
+        "TranscriptId": "6611F40D-41C7-4BEB-83BB-483BD3F906CF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

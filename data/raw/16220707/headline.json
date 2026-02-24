@@ -1,0 +1,60 @@
+{
+    "EventId": 16220707,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Glacier Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-22T13:32:13.140000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Glacier Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GBCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AB890E5-99C0-41CE-92CC-6D4E34872386"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F06F00EE-0BC1-427B-BE70-A396FA13DDED"
+    },
+    "Transcript": {
+        "TranscriptId": "83C16F02-7C64-48E0-8DF2-F33160196C98",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

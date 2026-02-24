@@ -1,0 +1,59 @@
+{
+    "EventId": 16240713,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Central Depository Services (India) Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-29T18:05:56",
+    "Duration": {
+        "StartDateTime": "2025-01-27T06:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T06:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Central Depository Services (India) Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CENA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T06:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T06:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801458 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-27T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "35CF92E0-2D57-45F0-980F-A5EFA3CA34ED"
+    },
+    "Transcript": {
+        "TranscriptId": "BC8F8BB6-C19E-45D7-AFFA-0F563C27146F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16207421,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Zions Bancorporation NA Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T23:22:01",
+    "Duration": {
+        "StartDateTime": "2025-01-21T22:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T22:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AAA9A5E2-C964-4E4E-BEF9-7AE372F90219",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Zions Bancorporation NA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ZION.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T22:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8777098150",
+        "Password": "13750908",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-22T00:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CAD89959-89DA-4367-96E8-A50FBE90821E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-22T00:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D9B6D8E3-0862-4FC6-A209-1FB7F83BD232"
+    },
+    "Transcript": {
+        "TranscriptId": "91A92464-CEEF-4DF7-957C-150CE5D71045",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

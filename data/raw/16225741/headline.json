@@ -1,0 +1,60 @@
+{
+    "EventId": 16225741,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Jio Financial Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-19T17:19:48",
+    "Duration": {
+        "StartDateTime": "2025-01-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Jio Financial Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JIOF.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EECDE23D-237F-49FB-9D8B-589651DE042F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-17T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "66C8F05D-05AE-4A46-B33A-91133B554FD8"
+    },
+    "Transcript": {
+        "TranscriptId": "E3313CA2-2BB6-44A5-899A-E31BA12809EF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

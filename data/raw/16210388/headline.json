@@ -1,0 +1,60 @@
+{
+    "EventId": 16210388,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Runway Growth Finance Corp Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-23T16:36:53.043000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Runway Growth Finance Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RWAY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "970F378C-E588-4462-A878-5DBC6AE690F5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BA24BD47-43E3-44B4-8258-E4C3443AE2DD"
+    },
+    "Transcript": {
+        "TranscriptId": "1464DB38-B6BE-4811-8BBA-22D047397CA9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16238772,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Everest Group Ltd Preliminary Earnings Call",
+    "CountryCode": "BM",
+    "LastUpdate": "2025-01-28T17:11:28.830000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0837775B-C9E0-48BD-9484-04D8E083FEC9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Everest Group Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D8D43271-7EF6-4A58-A180-29D88C9D9834"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "13275519-E863-4DEE-ABFE-E63AA4D0F762"
+    },
+    "Transcript": {
+        "TranscriptId": "7D6F8B41-F6AC-47E1-A52B-BFA20D7D1B80",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

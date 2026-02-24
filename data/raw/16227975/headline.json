@@ -1,0 +1,59 @@
+{
+    "EventId": 16227975,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Indian Overseas Bank Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T07:51:49.970000",
+    "Duration": {
+        "StartDateTime": "2025-01-20T11:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-20T11:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Indian Overseas Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IOBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T11:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-20T11:45:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-22 6280 1433",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-20T13:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-20T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DDA3FE4F-D0D7-4DF4-A02A-4340D815F46B"
+    },
+    "Transcript": {
+        "TranscriptId": "0BB17AA9-5D2D-4B2F-8D49-B0F8017E4839",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

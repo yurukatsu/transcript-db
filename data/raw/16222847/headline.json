@@ -1,0 +1,47 @@
+{
+    "EventId": 16222847,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Swedbank AB Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-01-29T23:42:03.007000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T08:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T08:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Swedbank AB",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SWEDa.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T08:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-16315705613",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "887DE1F6-6B2F-48F8-B34F-1B0509DAB2AA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

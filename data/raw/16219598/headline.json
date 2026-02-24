@@ -1,0 +1,71 @@
+{
+    "EventId": 16219598,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Byline Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-21T23:51:01.610000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Byline Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "861322",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "22DAC5E1-3E4A-4B97-9993-BBF352714BCC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T05:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C954C10A-68D9-4951-A58C-8D1A247B9431"
+    },
+    "Transcript": {
+        "TranscriptId": "453E556F-5BB4-4F14-87AF-7C2649B72741",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

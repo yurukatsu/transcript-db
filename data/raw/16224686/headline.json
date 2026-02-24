@@ -1,0 +1,75 @@
+{
+    "EventId": 16224686,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Lazard Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-30T19:20:43.533000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "49E84A71-D9F5-48C4-BCF8-C3E6D8239983",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lazard Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8004457795",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D87B47E9-08DD-4009-905D-5F0A2EE0AB4D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "622CAA8B-669E-422F-88C7-27615B6E99AB"
+    },
+    "Transcript": {
+        "TranscriptId": "A4AE3568-B2DA-4299-92BA-14A4B339D70F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

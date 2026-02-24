@@ -1,0 +1,60 @@
+{
+    "EventId": 16212285,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Saratoga Investment Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-09T22:31:37.967000",
+    "Duration": {
+        "StartDateTime": "2025-01-09T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-09T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Saratoga Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SAR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-09T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4FC7936B-EAB7-466F-BE7E-C1FD2391E7CA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-09T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-10T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AD9B2C05-197B-4BF3-992E-43DD4404A53B"
+    },
+    "Transcript": {
+        "TranscriptId": "5E5F597D-870D-4FB4-A1B5-341D303EA285",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

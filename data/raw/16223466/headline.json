@@ -1,0 +1,59 @@
+{
+    "EventId": 16223466,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Home Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-03-22T13:32:45.157000",
+    "Duration": {
+        "StartDateTime": "2025-01-28T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Home Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HBCP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6463578785",
+        "Password": "52779",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B181A39A-B9CF-491A-8964-BFE59B647641"
+    },
+    "Transcript": {
+        "TranscriptId": "02E072A1-AD44-4780-92D9-59236E457688",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

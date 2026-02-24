@@ -1,0 +1,1128 @@
+{
+    "event_id": "16233149",
+    "last_edited": "2025-01-31T02:04:07",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140811339836\nEvent Name: Q4 2024 PennyMac Mortgage Investment Trust Earnings Call\nEvent Date: 2025-01-30T23:00:00 UTC\n\nP: Operator;;\nC: David Spector;PennyMac Mortgage Investment Trust;Chairman of the Board, Chief Executive Officer\nC: Daniel Perotti;PennyMac Mortgage Investment Trust;Chief Financial Officer, Senior Managing Director\nP: Bose George;KBW;Analyst\nP: Matthew Erdner;Jones Trading;Analyst\nP: Trevor Cranston;Citizens JMP;Analyst\nP: Jake Katsikas;BTIG;Analyst\nP: Douglas Harter;UBS;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "davidspector": {
+                "id": "davidspector",
+                "first_name": "David",
+                "last_name": "Spector",
+                "company_name": "PennyMac Mortgage Investment Trust",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "danielperotti": {
+                "id": "danielperotti",
+                "first_name": "Daniel",
+                "last_name": "Perotti",
+                "company_name": "PennyMac Mortgage Investment Trust",
+                "position": "Chief Financial Officer, Senior Managing Director",
+                "identified": true,
+                "organizer": true
+            },
+            "bosegeorge1": {
+                "id": "bosegeorge1",
+                "first_name": "Bose",
+                "last_name": "George",
+                "company_name": "KBW",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewerdner1": {
+                "id": "matthewerdner1",
+                "first_name": "Matthew",
+                "last_name": "Erdner",
+                "company_name": "Jones Trading",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "trevorcranston1": {
+                "id": "trevorcranston1",
+                "first_name": "Trevor",
+                "last_name": "Cranston",
+                "company_name": "Citizens JMP",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jakekatsikas": {
+                "id": "jakekatsikas",
+                "first_name": "Jake",
+                "last_name": "Katsikas",
+                "company_name": "BTIG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "douglasharter1": {
+                "id": "douglasharter1",
+                "first_name": "Douglas",
+                "last_name": "Harter",
+                "company_name": "UBS",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:09",
+                                    "text": "Good afternoon, and welcome to PennyMac Mortgage Investment Trust fourth-quarter and full-year 2024 earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:18",
+                                    "text": "Additional earnings materials, including the presentation slides that will be referred to in this call are available on PennyMac Mortgage Investment Trust website at pmt.pennymac.com."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:31",
+                                    "text": "Before we begin, let me remind you that this call may contain forward-looking statements that are subject to certain risks identified on slide 2 of the earnings presentation that could cause the company's actual results to differ materially, as well as non-GAAP measures that have filed their GAAP equivalent to the earnings materials."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:50",
+                                    "text": "Now, I'd like to introduce David Spector PennyMac Mortgage Investment Trust's Chairman and Chief Executive Officer; and Dan Perotti, PennyMac Mortgage Investment Trust's Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:01",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:03",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:05",
+                                    "text": "PMT produced very strong results in the fourth quarter, generating a 10% return on equity, driven by strong levels of income, excluding market-driven value changes and excellent performance across all three investment strategies."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:20",
+                                    "text": "Net income to common shareholders was $36 million or diluted earnings per share of $0.41, and PMT declared a fourth quarter common dividend of $0.40 per share."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:33",
+                                    "text": "Book value per share at year-end was $15.87, up from the end of the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:41",
+                                    "text": "Importantly, the fourth quarter marked a return to the organic creation of credit investments for PMT, which I will expand on later."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:50",
+                                    "text": "Turning to slide 4, for the full year, PMT produced a return on common equity of 8% with $119 million of net income attributable to common shareholders and income contributions from all three investment strategies. 2024 was a year characterized by significant interest rate volatility as evidenced by the yield on the 10-year treasury, which range from 3.6% to 4.7%."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:21",
+                                    "text": "Even with this volatility, our dividend remained consistent and book value per share was stable throughout the year as the active hedging of mortgage servicing rights offset the majority of fair value changes in the interest rate-sensitive strategies."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:37",
+                                    "text": "Also, during 2024, we worked on multiple facets of the business to reposition PMT's balance sheet for success in a higher interest rate environment."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:48",
+                                    "text": "This included the opportunistic sale of certain investments as credit spreads tightened, a major re-balance of our agency MBS portfolio, and the issuance of $1.3 billion in term debt to address and extend upcoming maturities, generally a tighter financing spreads."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:08",
+                                    "text": "We also renewed PMT's mortgage banking agreement with our manager, an industry leader, PFSI, solidify this unique synergistic partnership between the two companies for another half a decade."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:22",
+                                    "text": "All of these activities position PMT with a very strong foundation as we enter 2025."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:30",
+                                    "text": "Turning to the origination market, current third-party estimates for total originations in 2025 averaged $2 trillion, reflecting growth in overall volumes."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:43",
+                                    "text": "Though mortgage rates are back up into the 7% range, we believe ongoing volatility in rates will present opportunities in the origination market from time to time."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:54",
+                                    "text": "PMT's stable performance in recent periods of heightened volatility highlights the strength of the fundamentals underlying its long-term mortgage assets and our expertise managing mortgage-related investments in its changing environment."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:05:10",
+                                    "text": "Turning to slide 6, a key competitive advantage throughout PMT's history has been the ability to organically create MSR and credit investments from its own production volumes."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:05:24",
+                                    "text": "We believe that our position as the producer of the underlying loans is a competitive advantage, providing us with an ability to review and diligence the loans selected for securitization and subsequent investment."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:38",
+                                    "text": "Additionally, as the servicer of the underlying loans, we are uniquely positioned with the ability to work directly with borrowers in times of stress to minimize losses as evidenced by the strong historical performance of our unique investments in lender credit risk transfer."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:55",
+                                    "text": "In recent periods, volume or pricing limits for the GSEs on certain type of loans, such as nonowner-occupied and second homes, coupled with strong investor demand has driven increased private label securitizations of such loans."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:06:11",
+                                    "text": "This development has created a renewed opportunity for PMT to organically create credit investments from its own production."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:06:19",
+                                    "text": "We leveraged the strength of our correspondent production franchise and securitization expertise to complete two securitizations of agency-eligible investor loans, where we retained $52 million of new investments in credit subordinate bonds."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:06:36",
+                                    "text": "After quarter end, we completed a third securitization of investor loans and thus retain an additional $21 million of new investments in credit subordinate bonds."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:06:47",
+                                    "text": "Return on equity for these investments is expected to be in the low to mid-teens."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:06:53",
+                                    "text": "With a growing pipeline of loans available for private label securitization and a receptive market for these securities, we expect similar levels of activity well into 2025 with the potential for increased investment opportunities through securitization of other loan products such as jumbo loans as the origination market grows."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:07:16",
+                                    "text": "Turning to slide 7, approximately two-thirds of PMT's shareholders' equity is currently invested in a seasoned portfolio of MSRs and the unique GSE lender risk share transactions we invested in from 2015 to 2020."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:07:34",
+                                    "text": "As the majority of mortgages underlying these assets were originated during periods of very low interest rates, we continue to believe these investments will perform well over the foreseeable future as low expected prepayments have extended the expected lives of these assets."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:07:51",
+                                    "text": "Additionally, delinquencies remain low due to the overall strength of the consumer as well as the substantial accumulation of home equity in recent years due to continued home price appreciation."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:08:04",
+                                    "text": "MSR investments account for approximately half of PMT's deployed equity."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:08:10",
+                                    "text": "The majority of the underlying mortgages of these MSRs remain far out of the money, and we expect the MSR asset to continue to producing stable cash flows over the extended period of time."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:08:23",
+                                    "text": "MSR values also continue to benefit from the higher interest rate environment as the placement fee income PMT receives on custodial balances is closely tied to short-term interest rates."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:08:36",
+                                    "text": "Similarly, mortgages underlying PMT's large investment in lender originated risk share have low delinquencies and a low weighted average current loan to valuation of below 50%."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:08:49",
+                                    "text": "These characteristics are expected to support the performance of these assets over the long term, and we continue to expect that realized losses will be limited."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:08:59",
+                                    "text": "Given our expectations for PMT to be a consistent issuer and investor in private label securitization alongside a seasoned portfolio of MSRs and CRT with strong underlying fundamentals, I am confident the company will continue to deliver attractive risk-adjusted returns in 2025 and beyond."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:09:22",
+                                    "text": "Now I'll turn it over to Dan, who will review the drivers of PMT's fourth-quarter financial performance and PMT's run rate return potential."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielperotti",
+                            "segments": [
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:09:32",
+                                    "text": "Thank you, David."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:09:34",
+                                    "text": "PMT earned $36 million in net income to common shareholders in the fourth quarter or $0.41 per diluted common share."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:09:42",
+                                    "text": "The credit-sensitive strategies contributed $20 million in pretax income."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:09:46",
+                                    "text": "The contribution from organically created CRT investments was $20 million, while the contribution from opportunistic investments in CAS and stacker bonds was offset by losses on non-agency subordinate MBS due to increasing interest rates and losses on other credit-sensitive strategies."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:10:04",
+                                    "text": "As David mentioned, the outlook for our current investments in organically created CRT remains favorable, with a low underlying current weighted average loan-to-value ratio below 50% and a 60-day delinquency rate of 1.5%, both as of December 31."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:10:21",
+                                    "text": "The interest rate sensitive strategies contributed pretax income of $25 million."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:10:27",
+                                    "text": "Fair value increases on MSR investments were $184 million as the increase in mortgage rates drove a decrease in future prepayment projections."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:10:36",
+                                    "text": "These fair value increases were offset by the combined impact of changes in the fair value of MBS, interest rate hedges and the related income tax effects."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:10:47",
+                                    "text": "MBS fair value decreased by $140 million due to the increase in mortgage rates."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:10:52",
+                                    "text": "Interest rate hedges decreased by $51 million."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:10:56",
+                                    "text": "Income from correspondent production and gains on MSRs held in PMT's taxable REIT subsidiary were the primary driver of the $9 million tax expense."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:11:06",
+                                    "text": "The fair value of PMT's MSR asset at the end of the quarter was $3.9 billion, up slightly from $3.8 billion at September 30, as fair value gains and newly originated MSR investments were slightly offset by runoff from prepayments."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:11:21",
+                                    "text": "Delinquency rates for borrowers underlying PMT's MSR portfolio remain low, while servicing advances outstanding increased to $105 million from $71 million at September 30, due to seasonal property tax payments."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:11:36",
+                                    "text": "No principal and interest advances are currently outstanding."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:11:40",
+                                    "text": "Total correspondent loan acquisition volume was $28 billion in the fourth quarter, up 9% from the prior quarter, driven by the larger overall market."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:11:49",
+                                    "text": "Correspondent loans acquired for PMT's account totaled $3.5 billion, down 41% from the prior quarter due to PMT retaining a smaller percentage of the conventional conforming correspondent loan production."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:12:04",
+                                    "text": "PMT retained 19% of total conventional correspondent production in the fourth quarter, down from 42% in the third quarter."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:12:12",
+                                    "text": "We expect this percentage to remain between 15% to 25% in the first quarter of 2025 as we continue pursuing investment opportunities in the private label securitization market."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:12:23",
+                                    "text": "Income from PMT's Correspondent Production segment was up from last quarter, driven by increased demand for private label securitization and whole loan execution for investor loans during the quarter."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:12:34",
+                                    "text": "The contribution of pretax income related to the strong execution of our private label securitizations in the quarter was approximately $9 million."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:12:43",
+                                    "text": "Profitability in the segment in recent periods has also benefited from the release of liabilities related to representations and warranties provided at the time of securitization as the high volumes of loans produced from 2020 to 2022, that's the three-year window for violations with minimal repurchase related losses."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:13:02",
+                                    "text": "The weighted average fulfillment fee rate was 18 basis points down from 19 basis points in the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:13:09",
+                                    "text": "Under the renewed mortgage banking services agreement with PFSI, effective July 1, 2025, correspondent loans will initially be acquired by PFSI."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:13:17",
+                                    "text": "However, PMT will retain the right to purchase up to 100% of nongovernment correspondent production from PFSI."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:13:26",
+                                    "text": "In total, PMT reported $51 million of net income across its strategies, excluding market-driven value changes and the related tax impacts, up from $35 million in the prior quarter, driven primarily by decreased realization of MSR cash flows and correspondent production income."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:13:43",
+                                    "text": "Looking ahead, slide 8 outlines the run rate return potential expected from PMT's investment strategies over the next four quarters."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:13:52",
+                                    "text": "PMT's current run rate reflects a quarterly average of $0.37 per share, unchanged from the prior quarter."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:13:58",
+                                    "text": "We see slightly increased return potential for the credit-sensitive strategies as short-term interest rates are expected to remain higher for longer."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:14:06",
+                                    "text": "We also see improvement in the interest-sensitive strategy segment as the yield curve is steepened."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:14:12",
+                                    "text": "The improvements in these segments were somewhat offset by a slightly decreased return potential in correspondent production, given the current expected margin environment."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:14:21",
+                                    "text": "If the yield curve steepens further, we expect PMC's overall run rate would increase, closer to the $0.40 range, driven by higher overall yields in the interest rate-sensitive strategies."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:14:32",
+                                    "text": "Turning to our capital position, we retired $43 million of CRT term notes that were due to mature in October, where the remaining assets were financed via repurchase agreement due to the size of the position."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:14:42",
+                                    "text": "Also, we repaid in full $210 million of exchangeable senior notes that matured in November."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:14:49",
+                                    "text": "Through 2025, we will continue to look for opportunities to raise additional debt capital to address the maturity of our exchangeable note in 2026, as well as to provide additional funding for potential expansion of our securitization efforts."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:15:03",
+                                    "text": "We'll now open it up for questions."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:15:05",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:15:07",
+                                    "text": "(Operator Instructions) Bose George, KBW."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bosegeorge1",
+                            "segments": [
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:15:21",
+                                    "text": "So you mentioned if the yield curve steepens, that helps the run rate outlook."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:15:50",
+                                    "text": "Again, does that matter if it's -- if we see a sell off on the long end, does that kind of get you there as well?"
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:15:55",
+                                    "text": "Or do we need the Fed to cut a little bit?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:15:59",
+                                    "text": "No, that's correct, Bose."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:16:00",
+                                    "text": "If we see the long end go up, basically, if we see differentiation, the greater the spread between really truly short-term rates and longer-dated rates really improves the outlook for the interest rate sensitive strategies to the overall steepness of the curve there."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:16:19",
+                                    "text": "And from that perspective or somewhat ambivalent around whether the longer end goes up, or the shorter end goes down."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bosegeorge1",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:16:28",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:16:29",
+                                    "text": "And then in terms of your MSR hedge, is your strategy kind of similar at PMT versus PFS?"
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:16:35",
+                                    "text": "Or is it sort of a tighter hedge here?"
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:16:36",
+                                    "text": "Or just how would you characterize it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:16:39",
+                                    "text": "Generally speaking, we run a tighter hedge at PMT over time where we have run a tighter hedge from a hedge ratio perspective."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:16:49",
+                                    "text": "The composition of the MSR portfolio in PMT versus PFSI is somewhat different at this point since PMT's MSR portfolio given that it has acquired fewer loans."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:17:03",
+                                    "text": "More loans have been going to PFSI through the correspondent channel over the last few years than PMT has retained."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:17:12",
+                                    "text": "It has a greater concentration of lower note rate loans, which are less -- have less sensitivity to interest rates changing and refinance."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:17:24",
+                                    "text": "And also, PMT has less benefit on the other side from origination upticking because although it gets some of the recapture benefit due to its agreement with PFSI, if those loans are refinanced through PFSI, it only retains really a portion of the benefit, not the same amount of benefit that PFSI retains if it refinances its own loans."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:17:48",
+                                    "text": "And so for those reasons because -- for those two reasons, we run generally a tighter hedge at PMT."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:17:57",
+                                    "text": "But I think it's also important to note that the sensitivity at PMT of the MSR portfolio is also lower."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:18:05",
+                                    "text": "Matthew Erdner, Jones Trading."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewerdner1",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:18:11",
+                                    "text": "I'd like to touch on GSE reform and kind of how you guys are seeing it play out."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:18:24",
+                                    "text": "And then kind of as a follow-up to it with the new FHFA director coming in, what are you guys expecting?"
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:18:31",
+                                    "text": "And do you expect their footprint to just kind of shrink as a whole?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:18:37",
+                                    "text": "Well, thank you, Matthew."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:18:39",
+                                    "text": "Look, I think that it's still really early to really have a point of view on what the new FHFA director is going to do via the prior one."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:18:53",
+                                    "text": "I can tell you, we've always had a good relationship with FHFA and the GSEs, and I'm excited to work with the new director."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:59",
+                                    "text": "I think my general sense is it's going to be a little bit of a return to the way things were the last time we had this administration in place."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:19:11",
+                                    "text": "I think as a pertinent GSE reform have a similar point of view, that it's still really early to say one way or another how it's going to play out."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:19:20",
+                                    "text": "But I can tell you, since we started the company, number one, always managed to a range of outcomes."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:19:26",
+                                    "text": "So we're very much prepared to operate in an environment where 90% of the production goes to the GSEs like we saw during the Obama administration."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:19:37",
+                                    "text": "Or we see GPs increase or continue to increase, thus removing loans from the GSEs in the private label market."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:47",
+                                    "text": "So that's what's really exciting about what's taking place in PMT."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:51",
+                                    "text": "Because as we've seen guarantee fees go up, and we've seen credit spreads tighten, the ability to take investor loans and second home loans that we've historically delivered to the GSEs and securitize those has given us the ability to organically create investments for PMT at appropriate returns."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:20:12",
+                                    "text": "And that's how this company was set up to operate."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:20:16",
+                                    "text": "It just took a long time for private label securitization to come back."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:20:20",
+                                    "text": "We're on pace to do a deal a quarter, and I expect that to continue into the future."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:28",
+                                    "text": "But obviously, that's subject to things that we can't control."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:32",
+                                    "text": "But I think that the investor loan securitization market is one that we're very excited about."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:39",
+                                    "text": "Similarly, the organization is looking at other investments as well."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:44",
+                                    "text": "Our jumbo loan originations between PFSI and PMT are on pace to be over $1 billion in the first quarter of this year."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:20:55",
+                                    "text": "And a lot of those loans are being sold a long, but they're -- my plan is to do a securitization sometime in the first half of this year."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:21:04",
+                                    "text": "And that will create an investment that has -- call it, low to mid-teens as well."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:21:10",
+                                    "text": "And so as we continue to create investments in the low to mid-teens range, that's going to be very, very important for PMT in its ability to grow."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:21:23",
+                                    "text": "And I'm really -- I've been excited about PMT in a very long time."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:21:27",
+                                    "text": "I just think that we're in a very good position with the work that's been done over the last year and kind of repositioning the assets and the ability to do securitization to play a meaningful role in a market that we would see if the GSE footprint were to continue to shrink."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:21:46",
+                                    "text": "Having said that, we can have status quo, and PMT will be fine."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:21:50",
+                                    "text": "And I don't see guarantee fees decline."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:21:53",
+                                    "text": "So I feel really good about where we're at and I'm generally -- not generally, I'm very bullish about what the opportunity set is for PMT."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:22:10",
+                                    "text": "Trevor Cranston, Citizens JMP."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "trevorcranston1",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:22:16",
+                                    "text": "A bit of a follow-up to the previous comments on the credit opportunities."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:22:26",
+                                    "text": "When you say on slide 6, you're on track for a securitization per month, can you clarify that specifically just related to investor loans?"
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:22:35",
+                                    "text": "Or would that incorporate other products such as prime jumbo?"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:22:38",
+                                    "text": "And can you guys also maybe talk a little bit about kind of the product set and if there are other things you guys are thinking about for securitization beyond the investor loans and"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:22:52",
+                                    "text": "(inaudible)?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:22:52",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:22:52",
+                                    "text": "Look, we did two investor loans, second one securitization in Q4."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:23:00",
+                                    "text": "We closed our first one of the year today as a matter of fact."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:23:04",
+                                    "text": "And so I feel really good about maintaining that pace of activity."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:23:10",
+                                    "text": "Having said that, we're also looking, as I said, at jumbo loans, which is another asset class under the residential umbrella that I'm really encouraged about."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:23:20",
+                                    "text": "As I mentioned, we'll do -- my plans to at least do at least one securitization in the first half of this year."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:23:27",
+                                    "text": "I think we also just full disclosure, we PFSI is originating over $300 million a month of closed-end seconds."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:23:37",
+                                    "text": "We've looked at securitizing those loans and retaining investment there."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:23:41",
+                                    "text": "It doesn't quite achieve our return targets."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:23:45",
+                                    "text": "And so there, it's not on the radar yet."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:23:49",
+                                    "text": "I mean, it's not on the radar, obviously, but it's not something that I see as an opportunity in the first half of this year."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:23:55",
+                                    "text": "And the only asset class, that we're starting to look at a little bit as non-QM, particularly the prime non-QM where we kind of are intrigued about the returns there, but there's a lot of work to be done there before we do anything in that market."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:24:12",
+                                    "text": "But it's really -- it's a testament to the organization that in PMT, that they've built out this enterprise that can value and price and understand all of the different assets that they can invest in, and it's something that as we see more and more opportunities we're going to seize upon."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:24:38",
+                                    "text": "As it pertains to agency loans in particular, I mean, look, obviously, if we see guarantee fees go up or low level price adjustments go up, or I don't -- if they don't like high balance loans and they want to put an LLPA on that, obviously, we're going to use our capabilities and our robust best execution engines to optimize for the best execution for PMT."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:25:15",
+                                    "text": "Eric Hagen, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakekatsikas",
+                            "segments": [
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:25:20",
+                                    "text": "You have Jake Katsikas on here for Eric."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:25:22",
+                                    "text": "Can you guys share how much liquidity you currently have, including the room you have to borrow more against the MSRs?"
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:25:29",
+                                    "text": "And what is your most readily available source of liquidity to draw upon as you get closer to the maturity of the unsecured?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielperotti",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:25:39",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:25:39",
+                                    "text": "So if you look at the balance sheet in terms of the liquidity that we had, the direct liquidity that we had outstanding at the end of the quarter was about $430 million."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:25:53",
+                                    "text": "In terms of our financing facilities, we have a few hundred million dollars also available to be able to draw against the current collateral that we have outstanding at the end of the quarter."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:26:08",
+                                    "text": "As we're moving toward the maturity upcoming of -- or the maturity early next year in 2026 of the convertible, we are looking at opportunities as I mentioned in the prepared remarks to access the capital markets to potentially replace that that debt or replace portion of that debt."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:26:32",
+                                    "text": "So we -- a couple of years back, had done a baby bond issuance, that's an area that we would look at, again, potentially accessing the convertible debt markets as we did last year is also something that's available to us."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:26:46",
+                                    "text": "But as we move through 2025, we will actively be looking at opportunities to add us to the market to offset some of that or to replace some of that maturity that's upcoming next year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:27:06",
+                                    "text": "Doug Harter, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "douglasharter1",
+                            "segments": [
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:27:12",
+                                    "text": "I appreciate you giving us some details around the gain from the non-agency securitization."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:27:22",
+                                    "text": "How should we think about the profitability of that business compared to the traditional conventional correspondent business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielperotti",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:27:32",
+                                    "text": "So the gains overall in the correspondent section in terms of the aggregation gains are generally a bit better or help influence the margin of the correspondent business upwards."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:27:51",
+                                    "text": "However, we have been engaged in that business."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:27:55",
+                                    "text": "And although not necessarily securitizing, selling those loans through whole loan channels for the past few or several quarters, and although that business has been building over time, it's not necessarily going to significantly impact upward versus our historical performance prior to this quarter, the overall margin in the correspondent channel."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:28:22",
+                                    "text": "And I think if you look at our run rate sort of it reflects that."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:28:27",
+                                    "text": "What we did see in this quarter was actually an improvement in the spreads at which those loans could execute over typical GSE execution."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:28:42",
+                                    "text": "And that was true both in terms of whole loan as well as securitization."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:28:46",
+                                    "text": "And so given that we have been aggregating over a period of time to be able to execute these deals that we've been doing on a month for the past three months that did have a benefit on our overall aggregation pipeline."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:29:01",
+                                    "text": "That's what led to that improvement that we saw or that contribution that we saw to the correspondent channel in this quarter."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:29:08",
+                                    "text": "But as you can see from our run rate, we don't necessarily expect that same level of contribution in each of the future quarters was a bit more specific to the tightening in that market that we saw in this quarter as we were aggregating."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:29:23",
+                                    "text": "Doug, the really nice part of the investor loans in second homes is that right now, the securitization execution is really strong."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:29:33",
+                                    "text": "But having said that, the bid for home loans is very deep."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:29:39",
+                                    "text": "And many of those investors are holding the loans and not securitizing them."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:29:44",
+                                    "text": "So there's is a pretty robust market away from securitization if you were to see an event in the private label markets that caused spreads to widen rather dramatically."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:29:59",
+                                    "text": "And then finally, those loans are deliverable to the GSE."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:30:03",
+                                    "text": "And so there is that third avenue."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:30:06",
+                                    "text": "And so it's not like other private label product that we've seen in the past where it's solely reliant on securitization."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:30:14",
+                                    "text": "There's multiple avenues and pads for that product to be delivered."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:30:27",
+                                    "text": "And we have no further questions at this time."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:30:30",
+                                    "text": "I would like to turn it back to David Spector for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidspector",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:30:35",
+                                    "text": "Well, I want to thank everyone for joining us this afternoon."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:30:39",
+                                    "text": "I want to encourage any of you with any additional questions to contact our Investor Relations team by an e-mail or phone, and they're available all every day."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:30:49",
+                                    "text": "And I suppose if you want to follow up with me or Dan, please don't hesitate to reach out."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:30:53",
+                                    "text": "Thank you all for joining."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:30:54",
+                                    "text": "Bye-bye."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:30:55",
+                                    "text": "Thank you, presenters."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:30:56",
+                                    "text": "And this concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:30:58",
+                                    "text": "Thank you all for participating."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:31:00",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

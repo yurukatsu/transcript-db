@@ -1,0 +1,47 @@
+{
+    "EventId": 16213715,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 West Bancorporation Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T12:53:29",
+    "Duration": {
+        "StartDateTime": "2025-01-23T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "West Bancorporation Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WTBA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T20:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "7846129",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": null,
+    "Transcript": {
+        "TranscriptId": "2EA184E7-8C80-4D16-A6ED-00E1495BE7BB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,3033 @@
+{
+    "event_id": "16210368",
+    "last_edited": "2025-01-29T14:37:59",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137980168933\nEvent Name: Q4 2024 American Express Co Earnings Call\nEvent Date: 2025-01-24T13:30:00 UTC\n\nP: Operator;;\nC: Kartik Ramachandran;American Express Co;SVP, Head of Investor Relations\nC: Stephen Squeri;American Express Co;Chairman of the Board, Chief Executive Officer\nC: Christophe Le Caillec;American Express Co;Chief Financial Officer\nP: Ryan Nash;Goldman Sachs;Analyst\nP: Sanjay Sakhrani;Keefe, Bruyette & Woods North America;Analyst\nP: Erika Najarian;UBS;Analyst\nP: Mark DeVries;Deutsche Bank Securities Inc.;Analyst\nP: Craig Maurer;FTP Securities LLC;Analyst\nP: Don Fandetti;Wells Fargo Securities, LLC;Analyst\nP: Rick Shane;JPMorgan;Analyst\nP: Jeff Adelson;Morgan Stanley;Analyst\nP: Cris Kennedy;William Blair & Company;Analyst\nP: Moshe Orenbuch;TD Cowen (Research);Analyst\nP: Brian Foran;Truist Securities;Analyst\nP: Saul Martinez;HSBC;Analyst\nP: Terry Ma;Barclays;Analyst\nP: Mihir Bhatia;BofA Global Research;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "kartikramachandran": {
+                "id": "kartikramachandran",
+                "first_name": "Kartik",
+                "last_name": "Ramachandran",
+                "company_name": "American Express Co",
+                "position": "SVP, Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "stephensqueri": {
+                "id": "stephensqueri",
+                "first_name": "Stephen",
+                "last_name": "Squeri",
+                "company_name": "American Express Co",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "christophelecaillec": {
+                "id": "christophelecaillec",
+                "first_name": "Christophe",
+                "last_name": "Le Caillec",
+                "company_name": "American Express Co",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "ryannash": {
+                "id": "ryannash",
+                "first_name": "Ryan",
+                "last_name": "Nash",
+                "company_name": "Goldman Sachs",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sanjaysakhrani": {
+                "id": "sanjaysakhrani",
+                "first_name": "Sanjay",
+                "last_name": "Sakhrani",
+                "company_name": "Keefe, Bruyette & Woods North America",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "erikanajarian": {
+                "id": "erikanajarian",
+                "first_name": "Erika",
+                "last_name": "Najarian",
+                "company_name": "UBS",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markdevries": {
+                "id": "markdevries",
+                "first_name": "Mark",
+                "last_name": "DeVries",
+                "company_name": "Deutsche Bank Securities Inc.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "craigmaurer": {
+                "id": "craigmaurer",
+                "first_name": "Craig",
+                "last_name": "Maurer",
+                "company_name": "FTP Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "donfandetti": {
+                "id": "donfandetti",
+                "first_name": "Don",
+                "last_name": "Fandetti",
+                "company_name": "Wells Fargo Securities, LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "rickshane": {
+                "id": "rickshane",
+                "first_name": "Rick",
+                "last_name": "Shane",
+                "company_name": "JPMorgan",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jeffadelson": {
+                "id": "jeffadelson",
+                "first_name": "Jeff",
+                "last_name": "Adelson",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "criskennedy": {
+                "id": "criskennedy",
+                "first_name": "Cris",
+                "last_name": "Kennedy",
+                "company_name": "William Blair & Company",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mosheorenbuch": {
+                "id": "mosheorenbuch",
+                "first_name": "Moshe",
+                "last_name": "Orenbuch",
+                "company_name": "TD Cowen (Research)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianforan": {
+                "id": "brianforan",
+                "first_name": "Brian",
+                "last_name": "Foran",
+                "company_name": "Truist Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "saulmartinez": {
+                "id": "saulmartinez",
+                "first_name": "Saul",
+                "last_name": "Martinez",
+                "company_name": "HSBC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "terryma": {
+                "id": "terryma",
+                "first_name": "Terry",
+                "last_name": "Ma",
+                "company_name": "Barclays",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mihirbhatia": {
+                "id": "mihirbhatia",
+                "first_name": "Mihir",
+                "last_name": "Bhatia",
+                "company_name": "BofA Global Research",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:51",
+                                    "text": "Ladies and gentlemen, thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:54",
+                                    "text": "Welcome to the American Express Q4 2024 earnings call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:26",
+                                    "text": "(Operator Instructions) As a reminder, today's call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:30",
+                                    "text": "I would now like to turn the conference over to our host, Head of Investor Relations, Mr. Kartik Ramachandran."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:36",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikramachandran",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:37",
+                                    "text": "Thank you, Daryl, and thank you all for joining today's call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:41",
+                                    "text": "As a reminder, before we begin, today's discussion contains forward-looking statements about the company's future business and financial performance."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:49",
+                                    "text": "These are based on management's current expectations and are subject to risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:55",
+                                    "text": "Factors that could cause actual results to differ materially from these statements are included in today's presentation slides and in our reports on file with the SEC."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:05",
+                                    "text": "The discussion today also contains non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:10",
+                                    "text": "The comparable GAAP financial measures are included in this quarter's earnings materials, as well as the earnings materials for the prior periods we discussed."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:20",
+                                    "text": "All of these are posted on our website at ir.americanexpress.com."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:26",
+                                    "text": "We'll begin today with Steve Squeri, Chairman and CEO, who will start with some remarks about the company's progress and results."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:34",
+                                    "text": "And then, Christophe Le Caillec, Chief Financial Officer, will provide a more detailed review of our financial performance."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:41",
+                                    "text": "After that, we'll move to a Q&A session on the results with both Steve and Christophe."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:45",
+                                    "text": "With that, let me turn it over to Steve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:47",
+                                    "text": "Thank you, Kartik."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:49",
+                                    "text": "Good morning, and thanks for joining us."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:51",
+                                    "text": "2024 was another strong year for American Express."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:54",
+                                    "text": "We delivered record revenues of $66 billion for the year, up 10% on an FX-adjusted basis, achieving our long-term aspiration."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:03",
+                                    "text": "We had record net income of $10 billion, with earnings per share of $14.01, up 25% for the year, which is higher than our long-term aspiration."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:14",
+                                    "text": "The great work of our colleagues around the world drove 2024 results that were strong across our key metrics, setting new records in many categories."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:22",
+                                    "text": "In addition to record revenues and net income, we had record levels of annual Card Member spending, record net card fees, and a record 13 million new card acquisitions."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:32",
+                                    "text": "We also saw continued high Card Member retention, best-in-class credit performance, and disciplined expense management."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:40",
+                                    "text": "Notably, we exited the year with increased momentum as fourth-quarter Billings growth accelerated to 8% overall, driven by robust holiday spend."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:51",
+                                    "text": "We continue to enrich our Membership Model, refreshing over 40 products globally in 2024, including the US Consumer Gold Card, which is particularly appealing to Millennial and Gen-Z consumers, as well as refreshing our Delta co-brand cards."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:06",
+                                    "text": "We also enhanced our dining portfolio with the acquisitions of Tock and Rooam, and we launched several new top-tier sponsorships and experiences, such as our multi-year global partnership with Formula 1."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:18",
+                                    "text": "Our US Small and Medium-sized enterprise customer base continue to grow, with strong new card acquisitions throughout the year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:25",
+                                    "text": "And we saw an improvement in small business sentiment in the fourth quarter, which linked to stronger organic spending by our Small Business customers through the holiday season."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:35",
+                                    "text": "A key driver of our growth is the ongoing global expansion of our merchant network."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:39",
+                                    "text": "We added millions of new merchant locations globally in 2024, and we reached an average of 80% coverage across our top 12 international countries, with coverage in Travel and Entertainment categories well above 80%."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:53",
+                                    "text": "That's an increase of 8 percentage points from three years ago."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:57",
+                                    "text": "These results clearly show that our strategy of backing our customers by investing in our value propositions, coverage, marketing, technology, and talent is working."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:06",
+                                    "text": "As we look ahead to 2025, American Express will be celebrating a major milestone, our 175th year in business."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:14",
+                                    "text": "Our company's history is one of innovation and growth - from our start in 1850 as a freight delivery company operated with horses, wagons, and trains, to becoming a global travel services company in the early 20th century, pivoting into a card-focused payments company by the 1960s, and ultimately evolving into the global premium financial and lifestyle company powered by technology we are today."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:39",
+                                    "text": "Our longevity has been fueled by talented colleagues who have delivered a steady stream of innovative products and services that are focused on serving premium consumers and businesses of all sizes, and who have stayed true to our brand that has been built on trust, security, and service since our earliest days."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:57",
+                                    "text": "As I've discussed over the past several years, we've continued the cycle of customer focused innovation, which has been largely responsible for resetting the growth trajectory of the company."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:08",
+                                    "text": "We believe our growth is sustainable."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:10",
+                                    "text": "We're confident that we will continue to bring in large numbers of new premium customers, especially Millennial and Gen-Z consumers and small businesses, while also maintaining high growth across our International business."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:23",
+                                    "text": "In looking at the external marketplace, we continue to see strategic opportunities to sustain our growth."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:29",
+                                    "text": "For example, in the US, fee-based Consumer premium cards are the fastest growing part of the industry, and we have about 25% of those cards, indicating a continued upside opportunity."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:43",
+                                    "text": "Across the industry, the number of Millennials and Gen-Z consumers with premium products are growing at an even faster rate, and we're adding highly credit-worthy customers in these cohorts faster than the industry, with substantial room to continue this growth."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:58",
+                                    "text": "It's clear that our premium products are resonating well with these age groups whose spending needs will continue to expand as they move forward in their lives and careers, with many likely to also start new small businesses in the coming years."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:13",
+                                    "text": "In SME, we see continued growth opportunities in the US, where we expect to continue adding new small business customers and expanding our offerings to meet more of their needs beyond the card, such as lending, checking, and cash flow management."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:28",
+                                    "text": "And when we look at International, which is our fastest growing segment, we're underpenetrated in both Consumer and SME."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:35",
+                                    "text": "We have an average of 6% spend share across our top five countries, which represent almost a third of the revenues outside the US."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:43",
+                                    "text": "International SME, in particular, is growing off a small base, and with the differentiated products and capabilities we offer, we have an opportunity to continue our rapid growth in this part of our business."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:54",
+                                    "text": "The long runway for growth we see both in International Consumer and SME, coupled with the opportunities we have to continue expanding our merchant coverage across the globe, gives us confidence that we can sustain our growth trajectory outside the US."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:10",
+                                    "text": "So, as we look at this year and beyond, we're going to continue with our strategy of investing at high levels in innovative value propositions, marketing, and technology to drive growth."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:20",
+                                    "text": "This includes our ongoing focus on our product refresh strategy."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:24",
+                                    "text": "Currently, we're refreshing between 35 and 50 products a year, and we're planning to maintain that pace in 2025, along with other enhancements to our Membership Model for both our Consumer and Commercial customers."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:39",
+                                    "text": "Turning to guidance for the year, we expect 2025 revenue growth of 8% to 10%, and EPS of $15.00 to $15.50, or a 12% to 16% increase over 2024, adjusted for the Accertify gain."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:56",
+                                    "text": "Regarding our thinking and establishing this year's guidance, as we've said, Card Member spending is the largest component of our total revenues."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:05",
+                                    "text": "In putting our plan together, our assumption had been that steady Billings growth we saw through most of 2024 would continue in 2025, but the fourth quarter spend numbers were stronger than we expected."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:19",
+                                    "text": "While it's too soon to tell how this year will play out, we're encouraged by that increased momentum we saw exiting 2024."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:27",
+                                    "text": "For now, we're assuming 2025 Billings growth will be similar to the full-year 2024 number."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:33",
+                                    "text": "However, if spend growth continues at the elevated Q4 level throughout this year, we would expect to come in at the higher end of our revenue range, all else being equal."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:44",
+                                    "text": "I'll now turn it over to Christophe for additional commentary about our results and our 2025 guidance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:51",
+                                    "text": "Thank you, Steve, and good morning everyone."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:54",
+                                    "text": "Given we are at year-end, I will discuss both our Q4 and full-year results."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:59",
+                                    "text": "Starting first with our full-year performance, 2024 was a strong year with 10% revenue growth on an FX-adjusted basis and EPS of $14.01, up 25%."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:14",
+                                    "text": "And we continue to deliver superior returns driven by our spend and fee-led model, as we ended the year with an ROE of 35%."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:24",
+                                    "text": "Notably, we also returned $7.9 billion of capital to shareholders this year, which included the Accertify gain."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:34",
+                                    "text": "We saw a stable spending environment for most of 2024 with an acceleration in spending as we exited the year."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:42",
+                                    "text": "We continued to see healthy loan growth and we achieved record net card fees."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:47",
+                                    "text": "We achieved these results while maintaining our best-in-class credit performance, investing at high levels for growth, as well as driving significant operating leverage."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:58",
+                                    "text": "In sum, the building blocks of our financial model are performing well and drive our confidence in the year ahead."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:08",
+                                    "text": "Now, taking a closer look at total Billed Business performance on slide 3."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:13",
+                                    "text": "Robust spending during the holiday period by our premium customer base helped generate 8% FX-adjusted growth year over year in Q4, an uptick from the 6% range we saw for the past few quarters."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:29",
+                                    "text": "The increase in growth was broad-based across both T&E and Goods and Services categories, across geographies, and across every customer segment, as we'll see in a moment."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:41",
+                                    "text": "In addition, transaction growth also accelerated 10% in the quarter, reflecting greater engagement from our Card Members."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:52",
+                                    "text": "I'll highlight a few key points as we look at spend trends across our businesses over the next few slides."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:59",
+                                    "text": "US Consumer spend was up 9% year over year in the quarter, as strong holiday spending drove momentum versus Q3."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:07",
+                                    "text": "Growth accelerated in both G&S and T&E categories, with performance a bit more concentrated in this strong holiday shopping period compared to the rest of the quarter."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:19",
+                                    "text": "Looking across generations, Millennial and Gen-Z spend continues to grow faster than the other age cohorts, up 16% in Q4 versus last year."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:30",
+                                    "text": "Notably, all generations saw an uptick in spend this quarter compared to Q3."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:36",
+                                    "text": "Commercial Services spend was up 4% versus last year for the quarter, with US SME growing 3%, a bit of an uptick from the past few quarters as organic spend growth improved a bit sequentially."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:51",
+                                    "text": "We also saw an increase in spending from our Large & Global client base, with improvement in T&E spend across client industries, as well as improvement in Goods and Services spend."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:04",
+                                    "text": "Lastly, International grew 15% in Q4 versus last year on an FX-adjusted basis, as we continue to make strides in our International business."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:14",
+                                    "text": "This rapid growth was visible across spend categories and across our Consumer and Commercial businesses, with each of our top five markets growing in mid-to-high teens."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:27",
+                                    "text": "As you can see, Q4 spend results were strong across our businesses, and we feel good about the spend acceleration we saw."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:35",
+                                    "text": "While growth in Q1 will be impacted by the grow-over from leap year in 2024, so far, the first three weeks of January look more in line with Q4 trends."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:48",
+                                    "text": "At the same time, we need to see if the momentum will sustain."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:52",
+                                    "text": "So, as we think about 2025, we are assuming, at this point, a similar spend environment to what we saw in 2024 on a full-year basis."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:03",
+                                    "text": "Moving on to loans on slide 7."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:14:06",
+                                    "text": "Q4 Total Loans and Card Member Receivables grew at 9% on an FX-adjusted basis versus last year."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:14",
+                                    "text": "As a reminder, these growth rates moderated over the course of the year as expected, as we lapped the period when customers were still building back revolving balances coming out of the pandemic."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:28",
+                                    "text": "With that process largely behind us, for 2025, we expect loans and receivables growth to continue to grow a bit faster than spend, and we continue to meet more -- as we continue to meet more of the borrowing needs of our premium customers."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:45",
+                                    "text": "Turning to slides 8 and 9, our credit performance continues to be excellent."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:50",
+                                    "text": "Delinquency rates and write-off rates are stable versus last quarter and are still below levels from five years ago."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:15:00",
+                                    "text": "Total provision expense was down from a year ago as we built fewer reserves."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:06",
+                                    "text": "These results are an outcome of our premium strategy that attracts high credit quality customers."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:12",
+                                    "text": "Combined with our risk management capabilities, this strategy has widened the margin of safety and ensured profitable growth."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:20",
+                                    "text": "We continue to expect some modest upward bias to write off and reserve rates over time, as we continue to acquire new customers at elevated levels and increase our share of lending from existing customers."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:34",
+                                    "text": "Turning next to revenue, starting on slide 10."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:38",
+                                    "text": "We saw another strong year of revenue growth, with revenues up 10% on an FX-adjusted basis for both Q4 and the full year."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:49",
+                                    "text": "Discount revenue grew 8% FX-adjusted in Q4, in line with Billed Business growth."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:56",
+                                    "text": "Our cycle of product refreshes helped drive card fee growth to 19% FX-adjusted in the quarter and fuel new card acquisition to a record level of 13 million for the year, with around 70% of new accounts acquired on fee-paying products."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:14",
+                                    "text": "We expect card fee growth in 2025 to continue to grow in the mid-to-high teens, but to moderate as we progress through the year."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:24",
+                                    "text": "Turning to slide 13, Q4 NII was up 13% on an FX-adjusted basis."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:16:32",
+                                    "text": "Growth was driven by increases in revolving loan balances and net yield versus the prior year."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:39",
+                                    "text": "As expected, growth moderated this quarter as it has over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:45",
+                                    "text": "An important long-term driver of yield is our ability to improve our funding mix as a result of our growing deposits program."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:54",
+                                    "text": "Our High-Yield Savings account balances grew 17% in 2024."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:00",
+                                    "text": "As with our premium cards, we see that our HYSA product is resonating with younger customers."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:07",
+                                    "text": "Millennial and Gen-Z customers make up over half of the accounts and about a third of the total balances today."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:16",
+                                    "text": "As we think about 2025, we expect NII growth to outpace the growth in Total Loans and Receivables, supported by growth in revolving balances."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:27",
+                                    "text": "And while there is uncertainty in the rate outlook, as a reminder, we are mildly liability-sensitive with a relatively small impact from changes to the Fed funds rate."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:17:39",
+                                    "text": "I'll turn next to expenses on slide 15."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:42",
+                                    "text": "In Q4, the VCE to revenue ratio was 43%."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:47",
+                                    "text": "Rewards expense in particular grew 15% in the fourth quarter, largely driven by the slow growth in rewards expense in the prior year."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:56",
+                                    "text": "In addition, as we mentioned last quarter, we made some small changes to the program that are good for both customers and the overall economics of the program, but drive a very small increase in the URR in the short term."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:18:10",
+                                    "text": "Stepping back, we expect overall VCE expenses to grow slightly faster than revenues in 2025, as we continue to invest in our products and drive Card Member engagement, and as our portfolio continues to become more premium."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:18:26",
+                                    "text": "We expect rewards growth to remain a bit elevated in Q1 as a result of the URR model changes from a year ago, before growing more in line with the historical trend."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:18:38",
+                                    "text": "We ended the year with $6 billion in marketing expenses, up 16% for the full year, as we invested at elevated levels based on the attractive growth opportunities we saw."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:18:49",
+                                    "text": "Given the significant increase of the investment pool in 2024, we expect a modest increase in marketing expense for 2025."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:00",
+                                    "text": "Finally, operating expenses for the quarter were down 1% versus last year at $4.2 billion."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:07",
+                                    "text": "On a full-year basis, operating expenses of $14.6 billion were down 2%."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:19:14",
+                                    "text": "Excluding the gain on sale of the Accertify business in Q2, operating expenses were up 1% for the full year."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:19:23",
+                                    "text": "In 2025, we expect operating expenses to grow in low-single digits versus 2024 levels, adjusted for the Accertify gain."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:19:33",
+                                    "text": "This continues our strong record -- track record of disciplined expense management, as we maintain the low levels of growth from last year, while still investing in key areas such as technology."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:19:48",
+                                    "text": "Let me move now to capital on slide 16."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:19:51",
+                                    "text": "Our Q4 CET1 ratio was 10.5% and continues to be within our 10% to 11% range."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:00",
+                                    "text": "We returned $7.9 billion of capital to our shareholders for the year, including $2 billion of dividends and $5.9 billion of share repurchases."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:12",
+                                    "text": "In 2025, we also expect to increase our quarterly dividend by 17% to $0.82 per share, consistent with our approach of growing our dividend in line with earnings, and our 20% to 25% target payout ratio."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:30",
+                                    "text": "With this planned increase, we expect to more than double the dividends since the beginning of 2019."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:20:37",
+                                    "text": "We have also reduced the share count by 17%, demonstrating our confidence in the sustainability of earnings of our differentiated model."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:20:47",
+                                    "text": "This brings me to our 2025 guidance."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:20:51",
+                                    "text": "We continue to run our business with an aspiration to achieve 10%-plus revenue growth and mid-teens EPS growth."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:20:58",
+                                    "text": "As Steve noted, for the full year 2025, we expect revenue growth between 8% to 10% and earnings per share between $15.00 and $15.50. The EPS range reflects 12% to 16% growth year over year, adjusted for the Accertify gain in 2025."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:21:22",
+                                    "text": "I'll note that the revenue guidance reflects a balance between the spend environment we saw for most of the year and the acceleration in spend growth we saw in Q4."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:21:34",
+                                    "text": "If the spend momentum we saw in Q4 were to continue, we would expect revenue growth to be closer to the high end of the range, all else equal."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:21:45",
+                                    "text": "Our guidance also factors in a range of scenarios based on what we are seeing in our business today."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:21:53",
+                                    "text": "It assumes a stable economy and reflects what we know today about the regulatory and competitive environment."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:59",
+                                    "text": "At the same time, there is uncertainty in the environment, whether in tax policy, interest rates or currency movements."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:22:08",
+                                    "text": "Our outlook is based on the FX rates as they are today."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:22:13",
+                                    "text": "As a global company, the strengthening of the US dollar is a headwind to our growth."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:22:18",
+                                    "text": "In closing, as you heard, 2024 was a strong year for the company."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:22:22",
+                                    "text": "We are well positioned to continue our track record of strong growth into 2025, and we feel good about the year ahead."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:22:31",
+                                    "text": "With that, I will now turn the call back over to Kartik, and we will take your questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikramachandran",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:22:36",
+                                    "text": "Thank you, Christophe."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:22:38",
+                                    "text": "Before we open up the lines for Q&A, I will ask those in the queue to please limit yourselves to just one question."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:43",
+                                    "text": "Thank you for your cooperation."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:45",
+                                    "text": "And with that, the operator will now open up the line for questions."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:23:02",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:23:05",
+                                    "text": "(Operator Instructions) Ryan Nash, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryannash",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:23:07",
+                                    "text": "Hey."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:23:07",
+                                    "text": "Good morning, everyone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:23:16",
+                                    "text": "Morning, Ryan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryannash",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:23:25",
+                                    "text": "I didn't want to disappoint you, Steve, so I am going to ask about revenue growth."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:23:29",
+                                    "text": "So, you gave a lot of different comments."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:23:32",
+                                    "text": "Obviously, 8% to 10% -- you're exiting at 10%."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:23:36",
+                                    "text": "You highlighted that Billings started the year at an elevated level similar to the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:43",
+                                    "text": "So Steve, maybe just talk a little bit about what could be the potential headwinds to revenue growth that would put you towards the lower end."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:51",
+                                    "text": "And I guess, given GDP is strong, you've acquired a ton of cards in 2024, why is 2025 not in line with sort of the aspirational revenue growth, given it feels like this is sort of the right kind of environment where we could see that type of top-line growth?"
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:24:10",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:24:11",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:24:11",
+                                    "text": "So, I would say that it is in line."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:24:15",
+                                    "text": "I mean, we've got -- we give a range, and that range has our top end."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:24:21",
+                                    "text": "The 10% at the top end is in line with our long-term aspiration."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:25",
+                                    "text": "Just like this year, we did hit our long-term aspiration, not only for the quarter, but for the year on a full-year basis."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:33",
+                                    "text": "So what would cause you to go sort of below, middle, or at?"
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:39",
+                                    "text": "I think what you have to look at last year is a lot of our Consumer customers were building balances."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:45",
+                                    "text": "And so, you had some pretty strong NII growth, and that sort of moderated a little bit as we got into the year."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:55",
+                                    "text": "So, if you look at it, it really does come down to a Billings story for 2025."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:25:02",
+                                    "text": "And I think the way that we've guided is absolutely right."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:25:07",
+                                    "text": "We've guided that, if in fact Billings are like they were in the fourth quarter, you will see us at the top end of the revenue range."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:25:18",
+                                    "text": "And as Christophe said, and I said, all else being equal, you don't have any sort of surprises."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:23",
+                                    "text": "And as we've said at your conference -- just giving you another plug for your conference -- it really becomes Billings."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:30",
+                                    "text": "And I think if Billings continue at where they were in the fourth quarter, then I think what you will see is us at the top end of that revenue range."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:42",
+                                    "text": "If you see them where they were for the whole year, you can assume we'll be in the middle."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:46",
+                                    "text": "And I don't think this will happen, but this is why you give ranges."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:50",
+                                    "text": "If they were below last year, you would be at the lower end."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:54",
+                                    "text": "So I think it really, truly is a Billings story."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:55",
+                                    "text": "I think we're very confident with card fees."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:59",
+                                    "text": "We've had 26 consecutive quarters with double-digit card fees."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:26:02",
+                                    "text": "We expect that to continue more to the mid-teens, to the lower-high teens."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:26:09",
+                                    "text": "And NII will continue, albeit at a little bit of a lower growth rate than you saw in the first two quarters of last year."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:26:17",
+                                    "text": "So I think the guide is truly in line with what we said."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:26:21",
+                                    "text": "I mean, last year, we went 9% to 11%, and we came in at 10% and we said it was about Billings."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:26",
+                                    "text": "And we got Billings in the fourth quarter, which pushed us over the line."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:31",
+                                    "text": "So, we're just providing guidance that incorporates all those scenarios."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:41",
+                                    "text": "Sanjay Sakhrani, KBW."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sanjaysakhrani",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:48",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:48",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:49",
+                                    "text": "Maybe just -- well, thank you, Steve, for getting in front of that question on the revenue guide."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:54",
+                                    "text": "I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:55",
+                                    "text": "I guess just a follow-up."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:57",
+                                    "text": "If we were to think about where the acceleration came from in spending, I know, Christophe, you kind of mentioned it was balanced."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:05",
+                                    "text": "But maybe, can we get a little bit more deeper into that, so that we can figure out how much it could sustain itself over the course of the year?"
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:12",
+                                    "text": "And then -- so is it more discretionary versus travel type?"
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:16",
+                                    "text": "And then if we think about the upside to the revenues, I mean, do you think that there would be an upside to the EPS range or that's pretty static?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:25",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:26",
+                                    "text": "So, let me deal with the EPS range."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:30",
+                                    "text": "I mean, one of the things that we've done over the years is, if we've had opportunities to invest, we've invested."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:41",
+                                    "text": "Now, just take a look at this year."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:43",
+                                    "text": "This year, we provided our guidance at the beginning of the year."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:48",
+                                    "text": "It was obviously lower than what we ended the year with, and our expectation was that we were going to reinvest the Accertify gain, but we wound up using that to buy shares back, and we increased our marketing by $800 million."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:28:05",
+                                    "text": "So, we want to keep the flexibility if we have good investment options to invest back in the business."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:13",
+                                    "text": "Having said that, if in fact we had a year like we had this year, where not only do we have good investment options, but we could also exceed EPS, we would do that."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:23",
+                                    "text": "So, I think as you start to get to the high end of that revenue range, what winds up happening is management has to make a decision."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:32",
+                                    "text": "Do we reinvest in the business?"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:34",
+                                    "text": "Do we drop some more of that back to shareholders?"
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:38",
+                                    "text": "And that'll be a decision that we will make on an ongoing basis as we see what the opportunities would be, whether those be opportunities in technology, whether those be opportunities in marketing, more value proposition, and so forth."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:52",
+                                    "text": "So we want to leave ourselves that flexibility to be able to make those investments."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:59",
+                                    "text": "But having said that, there is the top end to the range of $15.50. It is at 16% growth, and that is more likely to happen if you have higher revenue growth."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:29:11",
+                                    "text": "Again, with the commentary that I made, that we could make the decision that we want to invest that back in."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:29:15",
+                                    "text": "So, it's plausible that that in fact would happen."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:29:19",
+                                    "text": "As far as Billings go for the quarter, and I'll let Christophe comment a little bit more, I think what you saw across the board, you saw Consumer come up."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:30",
+                                    "text": "It was 9%, which was [3] (corrected by company after the call) points above where we had been running."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:35",
+                                    "text": "We saw more organic spend lift in SME, which made SME from 1% to 3%, and that's still not where we want to be from an SME perspective."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:44",
+                                    "text": "And International continues to perform very, very well, both from an SME perspective and from a Consumer perspective, also picking up 2 points."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:56",
+                                    "text": "Travel was higher this particular quarter, and particularly airline."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:30:02",
+                                    "text": "Airline doubled sequentially quarter over quarter, up 13%."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:30:08",
+                                    "text": "The more surprising number, I think, was front of the cabin, up 19%, and restaurant continues to be strong."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:30:15",
+                                    "text": "So, T&E was very, very strong in the quarter for us."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:30:20",
+                                    "text": "And Christophe, I don't know if you want to add anything else."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:30:21",
+                                    "text": "I don't have a lot because you covered most of it."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:30:25",
+                                    "text": "The only thing I will say is that the holiday shopping season was especially strong for us."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:30:32",
+                                    "text": "And you asked a question about the sustainability, and that's the key word, right."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:30:38",
+                                    "text": "And the team here is looking at whether it's going to expand into 2025."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:30:45",
+                                    "text": "That's the key question."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:30:47",
+                                    "text": "And that's a real -- it's really hard to answer this in a definitive way."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:53",
+                                    "text": "As I said in my remarks, the first three weeks of January very much look like in line with what we saw in Q4."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:31:04",
+                                    "text": "But there's like 49 more weeks to come, and we don't know how it's going to play."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:31:10",
+                                    "text": "So, more to come on this, but what we saw so far looks very strong."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:31:18",
+                                    "text": "Erika Najarian, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erikanajarian",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:31:24",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:31:25",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:26",
+                                    "text": "Just wanted to continue to unpack the Billings story for 2025."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:31",
+                                    "text": "When I look at the proprietary net cards acquired, it looked like it slowed down a bit in the fourth quarter after being up double digits in the second and third quarter, of course, up 6.5% year over year."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:31:48",
+                                    "text": "As we think about what's going to drive the Billings strength in 2025, particularly in light of, Christophe, your comment about modest increase in marketing expenses, should we think about -- what is the split between an increase in new cards acquired in terms of versus -- that 6.5%, versus better spend per account?"
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:32:12",
+                                    "text": "We noticed, of course, that spend per account was up a little bit in the fourth quarter, up 3% versus 2% for the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:32:20",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:32:21",
+                                    "text": "So, there's a lot in your question, Erika."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:32:24",
+                                    "text": "Let me try to address most of the points."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:32:27",
+                                    "text": "The first thing is that it's very hard to read a lot in the quarterly distribution of NCA."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:32:39",
+                                    "text": "And there is definitely not a good alignment between the marketing spend in a quarter and the NCA in the quarter."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:32:47",
+                                    "text": "There is like a time difference between the two because of the accounting around how we account for the welcome incentives."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:32:55",
+                                    "text": "But the point here is that we invested a lot in 2024, and we got a lot of cards, 13 million cards, which is a record for the company."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:33:05",
+                                    "text": "As you think about how this is going to play out and the math we're doing about the 2025 spend, as you know, the way we think about Billing growth is like we split it between what's coming from this recently acquired Card Members, what's coming from organic, which are -- the growth coming from the tenured Card Members, and the last piece of the puzzle is attrition."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:33:31",
+                                    "text": "The expectation that we have for 2025 around attrition is consistent with what we've seen over the last, I would almost say, four or five years, is that it's going to be like very stable, very low."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:33:42",
+                                    "text": "There's not a lot of either attrition going on here in terms of the Billing growth."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:33:47",
+                                    "text": "The contribution coming from organic is the one that is the hardest to predict."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:33:54",
+                                    "text": "And that's the source of the softness we saw in Q4."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:33:59",
+                                    "text": "And that's what, you know, is the positive performance that we saw \u00e2\u0080\u0093 sorry, the softness we saw in 2024."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:34:07",
+                                    "text": "And that's the organic that was stronger in Q4."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:34:11",
+                                    "text": "So it's hard to say how that organic is going to perform in 2025, but it's the source of the volatility for sure."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:34:22",
+                                    "text": "And we provided some of the details in the past, but I would say [about] (added by company after the call) a good 7% of the Billing growth comes from these new customers."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:34:34",
+                                    "text": "And the balance is typically the organic spend and the attrition."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:34:41",
+                                    "text": "Mark DeVries, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markdevries",
+                            "segments": [
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:34:47",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:34:49",
+                                    "text": "As we've been discussing, you're seeing accelerating Billed Business growth into year-end."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:34:54",
+                                    "text": "We're also getting consumer and business confidence that's really been climbing."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:34:58",
+                                    "text": "So Steve, I was hoping to hear about what you may have learned, both from any conversations you've had with customers recently about kind of their optimism and spend, and also just looking at your historic Billed Business numbers and how that has historically kind of responded to rising confidence."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:35:17",
+                                    "text": "Well, I think we saw a rise in confidence in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:35:23",
+                                    "text": "Certainly, you saw it from a Consumer perspective, 9%."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:35:27",
+                                    "text": "I'll just go back and comment on Travel."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:35:31",
+                                    "text": "I mean, Travel traditionally for us, especially airline in the fourth quarter, is not a big number, but it doubled sequentially and front of the cabin."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:35:40",
+                                    "text": "I think front of the cabin is a really good indicator of consumer confidence."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:35:44",
+                                    "text": "Because what you do is when people don't have confidence, they may not cancel a trip, but they may downgrade the hotel, downgrade the airlines, the class of service, and so forth."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:35:55",
+                                    "text": "So, I think we're seeing more consumer confidence."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:35:59",
+                                    "text": "We've done a survey of small businesses and the sentiment is really, really good."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:36:05",
+                                    "text": "And it's higher than it's been in a long time."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:36:08",
+                                    "text": "And I think we saw that come up from an organic growth perspective."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:36:12",
+                                    "text": "International has just been strong."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:36:14",
+                                    "text": "International has been a strong story for us since two years after the COVID."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:36:18",
+                                    "text": "It has just been -- it's been marching on."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:36:21",
+                                    "text": "So, I think that that's what gives us hope for the year that this will continue."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:36:27",
+                                    "text": "But again, hope is not a plan."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:36:29",
+                                    "text": "And so, we do our plan based upon what we saw at the time of the plan."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:36:36",
+                                    "text": "And as we look at the first couple of months in the first quarter, we'll see where we are."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:36:41",
+                                    "text": "And provided that we have this continued growth, we would expect again to be at the high end of the range from a revenue perspective."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:36:50",
+                                    "text": "The only thing that I will throw out there from a timing perspective is that we will have one less day in this first quarter due to leap year."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:37:01",
+                                    "text": "So, we'll have to -- we'll manage that."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:37:03",
+                                    "text": "But we like to look at things on a days mix adjusted basis anyway."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:37:07",
+                                    "text": "And so, we'll be able to see through that and determine what that will mean for the second quarter."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:37:11",
+                                    "text": "So I think there's more to come."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:37:13",
+                                    "text": "But I think the basic story here is there is consumer confidence at this point."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:37:19",
+                                    "text": "There is small business confidence."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:37:22",
+                                    "text": "We just don't want one quarter to color what a whole year is going to be."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:37:26",
+                                    "text": "We'd like to see that be repetitive before we do anything with it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:37:32",
+                                    "text": "Craig Maurer, FT Partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigmaurer",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:37:38",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:37:39",
+                                    "text": "Good morning, and thanks."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:37:41",
+                                    "text": "Wanted to -- I had two questions."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:37:43",
+                                    "text": "The first on SME -- we've seen very strong growth from some of your competitors, some newer competitors like Ramp."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:37:52",
+                                    "text": "And I was wondering how you feel about your customer-facing tech in SME and whether that might be an area of potential acquisition in the future?"
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:38:03",
+                                    "text": "And second, Delta had very strong commentary about the co-brand card growth and their expectation for 2025 that that growth will be at least as good."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:38:19",
+                                    "text": "So, I wanted to ask you how that lines up with your thought process on the travel space and how the Delta book's been comping versus the rest of the book?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:38:29",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:38:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:38:31",
+                                    "text": "I think -- well, remember, we align very closely with Ed and his team."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:38:36",
+                                    "text": "And so, we're aligned with that, but also remember that the Delta book is not just what's spent on Delta; it is spent -- what Delta Card Members, America's best Card Members, spend on everything else."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:38:49",
+                                    "text": "And so, I think the remuneration that we provide Delta, we would expect that to continue to increase."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:58",
+                                    "text": "We're happy to see that increase, because that means spending is increasing and we're getting our piece of the pie -- we're getting our piece of the pie as well."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:39:07",
+                                    "text": "So I think it bodes well for Travel, and I think that we saw that in the fourth quarter and we hope that that continues."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:39:16",
+                                    "text": "And I know in my conversations with Ed, he feels very confident about this year."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:39:22",
+                                    "text": "And I think that's how he spoke about it during his earnings call."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:39:28",
+                                    "text": "As far as SME tech, we constantly look at ways to improve the customer experience."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:39:35",
+                                    "text": "And obviously, I'm not going to comment on acquisitions or things like that, but we feel good about where we are, and the progress that we're making, especially with our Kabbage acquisition and so forth."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:39:50",
+                                    "text": "And yes, we keep our eye on Ramp, Brex, and everybody else that's out there."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:39:57",
+                                    "text": "They are working from a smaller base, but they have good products and they're making some inroads, and we will make sure that we are responsive to that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:40:09",
+                                    "text": "Don Fandetti, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "donfandetti",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:40:13",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:40:15",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:40:16",
+                                    "text": "Steve, it looks like the Capital One-Discover merger is going to go through."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:40:19",
+                                    "text": "Any thoughts on the competitive impact?"
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:40:21",
+                                    "text": "I know they don't have incremental affluent consumers, but it's more scale, ability to build lounges, and they do compete in SME."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:40:31",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:40:31",
+                                    "text": "I think Rich is a really smart CEO, and I think it's a really good deal for them."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:40:39",
+                                    "text": "It picks up a debit network and picks up a lot more scale at -- I think he becomes the largest credit card lender in the United States."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:40:50",
+                                    "text": "With that, Discover is a multifaceted company, not only with debit and credit cards, but with a bunch of loans and what have you from a car student, and so forth."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:41:05",
+                                    "text": "So, I think it fits very nicely in with their strategy."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:41:12",
+                                    "text": "Capital One with Venture X is making inroads within the premium space."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:41:19",
+                                    "text": "I think we continue, though, to more than hold our own."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:41:23",
+                                    "text": "And they're a formidable competitor, but I think also they'll have their hands full with integrating Discover over the next couple of years."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:41:35",
+                                    "text": "And we will continue to evolve our products with our product refreshes."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:41:40",
+                                    "text": "And we look forward to competing with them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:41:48",
+                                    "text": "Rick Shane, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "rickshane",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:41:52",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:41:54",
+                                    "text": "Hey, Steve, one of the key initiatives of your team in your tenure is the increased focus on experience as an incentive versus reward."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:42:05",
+                                    "text": "The impact on account growth has been significant and well understood."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:42:10",
+                                    "text": "Is it fair to say that the other benefit besides growth is that there's higher operating leverage because there's more fixed costs associated with experience than there is with traditional rewards?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:42:26",
+                                    "text": "I mean, it's a good point."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:42:27",
+                                    "text": "I think that you're absolutely right."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:42:29",
+                                    "text": "I mean, you have -- you do have more fixed costs when you're doing sort of experiential sponsorships."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:42:38",
+                                    "text": "You have more fixed costs when you're doing lounges and things like that than you do when you're on a variable rewards basis."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:42:46",
+                                    "text": "The trick is with that piece of it, though, is that as you continue to grow, it's just like technology, right."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:42:52",
+                                    "text": "You have X amount of mainframe capacity or servers or what have you."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:57",
+                                    "text": "And as you get big, you need to add a little bit more, but then you grow into that scale."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:43:01",
+                                    "text": "And so, I think that's what you're seeing as we expand some of our lounges, we'll be making some more investments, not only in new lounges, but we'll be expanding some of the existing lounges as well."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:43:11",
+                                    "text": "But I think that's part of the calculus for us is that our Card Members, while they like the rewards, they also like all the experience and the access that we put around it."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:43:26",
+                                    "text": "And so, by making sure that we're balancing our investments in these areas, we're able to give people the best of both worlds, and that's what we strive to do."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:43:36",
+                                    "text": "And it also enables us again to lever a little bit more fixed costs across a wider base."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:43:44",
+                                    "text": "Jeff Adelson, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffadelson",
+                            "segments": [
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:43:49",
+                                    "text": "Hey."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:43:51",
+                                    "text": "Good morning."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:43:51",
+                                    "text": "Morning."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffadelson",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:43:51",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:43:54",
+                                    "text": "Steve, I was wondering if you could shed a little bit more light into the planned product refresh strategy for this year, where you might go with that?"
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:44:01",
+                                    "text": "I know you previously talked about refreshing every three to four years, and Platinum -- US Platinum is one that's sort of been sitting out there since 2021."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:44:09",
+                                    "text": "And Christophe, I was wondering if you could maybe shed a little bit more light into your credit commentary."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:44:16",
+                                    "text": "The credit's been doing pretty well."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:44:17",
+                                    "text": "It seems like it's outperformed what you've been looking for, stable this year."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:44:21",
+                                    "text": "Can you talk about why you might be expecting a little bit of a modest increase from here?"
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:44:27",
+                                    "text": "Is that conservatism on your part, or do you think you could actually see a better result than that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:44:33",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:44:33",
+                                    "text": "So, I'll disappoint you with the first answer."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:35",
+                                    "text": "But we're going to do between 35 and 50."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:38",
+                                    "text": "I'm not going to comment on which ones and pre-announce."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:44:42",
+                                    "text": "I think that we'll let you speculate on what's going to happen."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:47",
+                                    "text": "But yeah, we look to refresh products on an ongoing basis and also when we feel the need that those products need refresh."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:55",
+                                    "text": "And so, you'll just have to wait and see what we come out with, but we got 11 more months to go."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:45:03",
+                                    "text": "So good morning, Jeff."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:45:05",
+                                    "text": "On the credit metrics, the first thing that I'm going to say is that we are still materially below where we were pre-COVID, unlike, I think, most of our competitors."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:45:22",
+                                    "text": "So that tells you something about the performance from a credit standpoint."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:45:27",
+                                    "text": "It says as well that all the growth that we generated over the last few years was very much focused in the premium space."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:45:38",
+                                    "text": "So, I like that."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:45:39",
+                                    "text": "So, the comment on the upward bias, I made a similar comment at the beginning of last year, and it turned out that the credit metrics were actually fairly stable, especially towards the later part of the year."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:45:52",
+                                    "text": "I still believe that those metrics should trend up a little bit while remain best in class."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:46:01",
+                                    "text": "They're going to trend up because we're acquiring a lot of customers, and there\u00e2\u0080\u0099s going to be some seasoning happening for those vintages."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:46:10",
+                                    "text": "And the performance -- those metrics are so low, so good that, to some extent, they can only go up a little bit from here."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:46:19",
+                                    "text": "But these are -- we're very comfortable with the performance on the credit side."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:46:26",
+                                    "text": "The premiumness of the strategy is just working and translating really well in the credit performance."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:46:32",
+                                    "text": "We're issuing premium products, and that attracts a lot of very low credit risk customers."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:46:39",
+                                    "text": "And so, where we are, it's just like -- it's like a very good position."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:44",
+                                    "text": "And I hope that by the time I get to -- we get to the end of the year, we're looking at these rates, and I can say I was wrong and the credit was stable."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:46:52",
+                                    "text": "But I think in the long run, the trend is that you should expect those metrics to trend up a little bit, very modest, but a little bit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:47:03",
+                                    "text": "Cris Kennedy, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "criskennedy",
+                            "segments": [
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:47:09",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:47:10",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:47:12",
+                                    "text": "Marketing investment has increased a lot in recent years."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:47:15",
+                                    "text": "Can you just talk about how the allocations have evolved between the different buckets, such as customer acquisition, general brand marketing, and sponsorship activity?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:47:25",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:47:30",
+                                    "text": "General brand sponsorship has been fairly stable over the past years."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:47:38",
+                                    "text": "And the lion's share of the growth that you saw in marketing, so say over the last 12 months, the $800 million between last year and this year, the lion's share of that is going into acquisition."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:47:53",
+                                    "text": "Then, we split it between what we call consumer acquisition versus prospect acquisition."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:48:01",
+                                    "text": "Consumer acquisition -- customer acquisition, sorry, refers to upgrading and companion cards."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:48:09",
+                                    "text": "And these are very attractive investments, so we try to find the right balance between investing and deepening the relationship with our current customers and prospect acquisition."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:48:20",
+                                    "text": "So I don't have the split between the two, but we typically try to fund first that customer acquisition, which is the most attractive in terms of return."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:48:32",
+                                    "text": "And we look at the opportunities that exist in the market."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:48:37",
+                                    "text": "And we maintain our very strict standards in terms of underwriting and returns and try to maximize that."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:48:45",
+                                    "text": "So, we have, as you know, a sophisticated process to optimize those marketing dollars."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:48:50",
+                                    "text": "But at a very high level, I think that's the story."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:48:58",
+                                    "text": "Moshe Orenbuch, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mosheorenbuch",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:49:04",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:49:04",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:49:05",
+                                    "text": "Most of my questions have already been asked and answered, but maybe, could you drill down a little more on the SME business?"
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:49:14",
+                                    "text": "You saw a little bit of acceleration in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:49:17",
+                                    "text": "Any thoughts either about the trends and momentum there more specifically or plans?"
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:49:25",
+                                    "text": "I know, Steve, you said you didn't really want to talk about plans for refresh, but are there things that we should be looking for in 2025?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:49:32",
+                                    "text": "Well, I think Moshe,\u00e2\u0080\u0093 the -- what I would say about SME, which is, we still continue to acquire the same amount of SME customers that we've been acquiring, and our attrition is the same."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:49:46",
+                                    "text": "It really continues to be an organic story."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:49:49",
+                                    "text": "And organic spending has still not come back to the levels that we saw sort of pre-COVID."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:49:57",
+                                    "text": "And so if you look at what's happened from an SME perspective during COVID, organic spending went all the way down."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:50:04",
+                                    "text": "Coming out of COVID, it really started to ratchet up, and then it sort of normalized a little bit."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:50:10",
+                                    "text": "And then you had inflation, higher interest rates, and so forth."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:50:14",
+                                    "text": "So, I think we started to see the decel of -- the deceleration of organic spending stop and start to turn around."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:50:23",
+                                    "text": "What I think the story will be with SME is that we can get that back to a 3% organic lift."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:50:30",
+                                    "text": "You will see that -- you will see SME then be more of a contributor to overall Billings than it is right now."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:38",
+                                    "text": "So, it truly is an organic story."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:50:42",
+                                    "text": "And I just have -- as you pointed out, I'm not going to talk about refreshes, but I think it really comes down to small business confidence."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:50:50",
+                                    "text": "And it's not an acquisition story."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:50:52",
+                                    "text": "It's not an attrition story."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:50:54",
+                                    "text": "It truly is still an organic story for us."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:50:56",
+                                    "text": "And I think the industry is still seeing that as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:51:04",
+                                    "text": "Brian Foran, Truist."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianforan",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:51:08",
+                                    "text": "Hey."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:09",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:10",
+                                    "text": "I hate to use my question on FX, but is the 8% to 10% a FX-adjusted guide or GAAP?"
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:18",
+                                    "text": "And because I think you mentioned you assume the dollar stays here."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:51:21",
+                                    "text": "And then can you remind us the EPS impact?"
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:51:24",
+                                    "text": "I know there's some expense and hedging."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:51:27",
+                                    "text": "So, is there any appreciable EPS drag that we should think about embedded in the $15.00 to $15.50 range?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:51:33",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:51:34",
+                                    "text": "So, thank you for your question, Brian."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:51:39",
+                                    "text": "The first thing that I'm going to say on this is that we talk about FX-adjusted and FX-reported because we think it is useful to you and to us to think about the momentum that we see, say, from a revenue, from a Billings standpoint -- a stable currency, like once we control for currency movements, because that reflects the true momentum in terms of transaction and, you know, no FX noise."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:52:13",
+                                    "text": "So, for that reason, we speak about it in FX-adjusted terms."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:52:20",
+                                    "text": "As we think about forecast and predictions, it's impossible for us to predict where we\u00e2\u0080\u0099re going to be from an FX standpoint."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:52:29",
+                                    "text": "So, we cannot talk about it in terms of FX reported at year-end because we don't know which way the dollar is going to go."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:52:40",
+                                    "text": "And therefore, we're not trying to."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:52:44",
+                                    "text": "The way to think about the impact of these currency movements, you saw it in Q4, right."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:52:51",
+                                    "text": "Here, we have actual movements."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:52:53",
+                                    "text": "The difference from a revenue growth standpoint was 1 percentage point."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:52:59",
+                                    "text": "FX-adjusted revenue growth was 10%."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:53:01",
+                                    "text": "FX-reported, GAAP reported was 9%."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:53:05",
+                                    "text": "So, the impact is material; it's 1 percentage point of revenue growth."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:53:11",
+                                    "text": "In terms of EPS impact, it's a far more complicated story because we have expenses spread out across the world."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:53:20",
+                                    "text": "We have centers of excellence."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:53:21",
+                                    "text": "So, it's really a complicated one."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:53:24",
+                                    "text": "I'm going to refer you -- I think it's in the K or in the Q where we have sensitivity."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:53:30",
+                                    "text": "And it goes something like this."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:53:31",
+                                    "text": "You can check the numbers precisely, but the 10% increase in the dollar, or 1% increase -- the 10% increase in the dollar translating to $136 million negative impact on PTI."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:53:51",
+                                    "text": "And so, that's the kind of sensitivity."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:53:53",
+                                    "text": "So, it's not hugely impactful, but it is a little bit impactful still."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:53:57",
+                                    "text": "Saul Martinez, HSBC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "saulmartinez",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:54:03",
+                                    "text": "Hi."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:54:03",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:54:04",
+                                    "text": "Thanks for taking my question."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:54:09",
+                                    "text": "Let me double click a little bit on the International businesses that you talked about."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:54:15",
+                                    "text": "I think you've said each of your top five markets you grew mid-to-high teens -- the mid-to-high teens range."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:54:23",
+                                    "text": "Can you just comment on what some of the drivers are, what kind of momentum you're seeing in terms of merchant acceptance, how the sales changes you made a couple of years ago are impacting it?"
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:54:35",
+                                    "text": "And I guess I'm just trying to get at how you feel about the trajectory and the sustainability of that kind of growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:54:43",
+                                    "text": "Well, we feel really good about the trajectory and the sustainability."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:54:46",
+                                    "text": "Merchant acceptance in International continues to grow."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:54:50",
+                                    "text": "I mean, we acquired millions of merchants, and the comment that I made is we're at 80% LIF coverage in the key markets."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:55:00",
+                                    "text": "And from a T&E perspective, we're over 80%."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:55:03",
+                                    "text": "You saw that go up by 8 points over the last three years."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:55:06",
+                                    "text": "So merchant acceptance internationally continues to grow very, very rapidly for us."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:55:13",
+                                    "text": "As far as overall growth, we invest quite a bit in card acquisition in International, and our opportunities in International card acquisition are still really, really good."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:55:29",
+                                    "text": "And a lot of that growth comes from new cards for us."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:55:33",
+                                    "text": "So, we think with less than 6% market share in the top five markets, and in an SME environment, which is really nascent at this point, we think there are still big opportunities in SME and in Consumer for us."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:55:50",
+                                    "text": "And so, our expectation is that double-digit Billings will continue into the foreseeable future."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:55:56",
+                                    "text": "And remember, pre-COVID, that's what we saw."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:55:59",
+                                    "text": "International was the fastest growing part of our business because we added merchant locations, and we added more cards."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:56:05",
+                                    "text": "During COVID, it was, internationally, if you recall, almost more than a two-year stoppage."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:56:12",
+                                    "text": "But it's right back to where it was pre-COVID, and we continue to feel that that's going to continue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:56:24",
+                                    "text": "Terry Ma, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "terryma",
+                            "segments": [
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:56:27",
+                                    "text": "Hey, thank you."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:56:28",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:56:29",
+                                    "text": "I just wanted to ask about net card fee growth."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:56:32",
+                                    "text": "I think you got it to mid-to-high teens growth in '25 with some moderation."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:56:37",
+                                    "text": "So, maybe just unpack that a bit."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:56:39",
+                                    "text": "You've historically had more of a runway to accelerate that kind of growth when you've done major refreshes."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:56:45",
+                                    "text": "So, I'm just curious why that would actually moderate this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophelecaillec",
+                            "segments": [
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:56:49",
+                                    "text": "I mean, the first thing is that these growth rates have been very strong for a very long period of time."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:57:00",
+                                    "text": "As a matter of fact, this quarter marks the 26th consecutive quarter where we've seen card fee growth in double digit."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:57:10",
+                                    "text": "And it's like, when I say double digit, I think the CAGR is like [16%] (corrected by company after the call) over this period of time."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:57:16",
+                                    "text": "Right, it's something of that magnitude, so very strong growth."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:57:19",
+                                    "text": "At the beginning of the year, we started the year at like 16% and we said we should expect to exit the year with an acceleration, which is exactly what happened, right."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:57:30",
+                                    "text": "We were at 18% last quarter, 19% last -- 18% in Q3, 19% in Q4."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:57:37",
+                                    "text": "So very strong growth, which -- it's always a complicated -- there's always a lot of moving factors here."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:57:46",
+                                    "text": "So, it's not easy to simplify too much, but the big driver of that acceleration was actually the cycle of product refreshes, and we can see it in our models."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:57:57",
+                                    "text": "And therefore, as you think about 2025, that acceleration that we saw in Q3, Q4 is still going to play out in Q1 2025."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:58:09",
+                                    "text": "And afterwards, it should trend a little bit more like what you saw at the beginning of 2024, which is this mid-teens growth rate."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:58:20",
+                                    "text": "So, still continuing in a very strong trajectory of card fee growth."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:58:26",
+                                    "text": "And I just want to remind as well that on this 13 million cards that we acquired this year, 70% are joining the Franchise on a fee-paying product."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:58:37",
+                                    "text": "So, that supports that growth together with the very strong renewal rates that we see as well."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:58:43",
+                                    "text": "So, it's just -- it's been a very successful story for us, not only recently, but over the last five years."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:58:51",
+                                    "text": "And that success is going to keep on in 2025."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:59:01",
+                                    "text": "Mihir Bhatia, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mihirbhatia",
+                            "segments": [
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:59:06",
+                                    "text": "Good morning, and thank you for taking my question."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:59:09",
+                                    "text": "Maybe I just wanted to take a little bit of a step back in a big picture question for you, just about competition from fintechs and how that has been evolving."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:59:18",
+                                    "text": "You talked a little bit about it on the Commercial side earlier in response to Craig's question, but maybe just talk about it on the Consumer side as well."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "00:59:27",
+                                    "text": "Specifically, I was wondering, we've been seeing some pretty rich cashback offers from some of the newer entrants in the market, if you will."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "00:59:35",
+                                    "text": "Is that starting to have any impact in drawing customers away from the traditional rewards card?"
+                                },
+                                {
+                                    "sync_id": "L487",
+                                    "time": "00:59:40",
+                                    "text": "And just what are you seeing on competition there from the fintechs in the Consumer side?"
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "00:59:45",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephensqueri",
+                            "segments": [
+                                {
+                                    "sync_id": "L489",
+                                    "time": "00:59:46",
+                                    "text": "No, I would say I'd go back to the answer I gave before."
+                                },
+                                {
+                                    "sync_id": "L490",
+                                    "time": "00:59:50",
+                                    "text": "I think Rick Shane asked the question before about how we invest."
+                                },
+                                {
+                                    "sync_id": "L491",
+                                    "time": "00:59:54",
+                                    "text": "I think our Card Member is a little bit different and they're really not really focused on cashback."
+                                },
+                                {
+                                    "sync_id": "L492",
+                                    "time": "01:00:01",
+                                    "text": "We have cashback products for those that like it, but our Card Members are more focused on a balance between rewards, experience, and service."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "01:00:09",
+                                    "text": "And so from a fintech perspective on the Consumer side, we really have not seen anything."
+                                },
+                                {
+                                    "sync_id": "L494",
+                                    "time": "01:00:16",
+                                    "text": "Not that we don't look at it, not that we're not aware of it, but again, it's about knowing your customer."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "01:00:22",
+                                    "text": "And our customer is one that really does value that experience, access, and service, as well as having rewards with it."
+                                },
+                                {
+                                    "sync_id": "L496",
+                                    "time": "01:00:34",
+                                    "text": "So, and that's not something that the fintechs have been able to really replicate."
+                                },
+                                {
+                                    "sync_id": "L497",
+                                    "time": "01:00:41",
+                                    "text": "Again, it is more of a cashback product."
+                                },
+                                {
+                                    "sync_id": "L498",
+                                    "time": "01:00:45",
+                                    "text": "On the SME side, it's technology integrated with card, and we're very aware of that."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "01:00:53",
+                                    "text": "And as I said, we'll take the appropriate steps to address that."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "01:00:57",
+                                    "text": "So, on a Consumer side, though, no, we have not seen any inroads at all."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "01:01:03",
+                                    "text": "And if you look at it, our card acquisition -- we don't unpack it, but our card acquisition from a Consumer perspective was at record levels as well."
+                                },
+                                {
+                                    "sync_id": "L502",
+                                    "time": "01:01:12",
+                                    "text": "So, we had high, high Consumer cards that we've acquired."
+                                },
+                                {
+                                    "sync_id": "L503",
+                                    "time": "01:01:18",
+                                    "text": "So, nothing to see there at this point, but again, we'll continue to watch it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kartikramachandran",
+                            "segments": [
+                                {
+                                    "sync_id": "L504",
+                                    "time": "01:01:27",
+                                    "text": "Steve, thank you."
+                                },
+                                {
+                                    "sync_id": "L505",
+                                    "time": "01:01:28",
+                                    "text": "With that, we will bring the call to an end."
+                                },
+                                {
+                                    "sync_id": "L506",
+                                    "time": "01:01:30",
+                                    "text": "Thank you again for joining today's call and for your continued interest in American Express."
+                                },
+                                {
+                                    "sync_id": "L507",
+                                    "time": "01:01:35",
+                                    "text": "The IR team will be available for any follow-up questions."
+                                },
+                                {
+                                    "sync_id": "L508",
+                                    "time": "01:01:38",
+                                    "text": "Operator, back to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L509",
+                                    "time": "01:01:41",
+                                    "text": "Ladies and gentlemen, the webcast replay will be available on our investor relations website at ir.americanexpress.com shortly after the call."
+                                },
+                                {
+                                    "sync_id": "L510",
+                                    "time": "01:01:51",
+                                    "text": "You can also access a digital replay of the call at (877) 660-6853 or (201) 612-7415, access code 13750743, after 1:00 PM Eastern Standard Time on January 24 through January 31."
+                                },
+                                {
+                                    "sync_id": "L511",
+                                    "time": "01:02:19",
+                                    "text": "That will conclude our conference call for today."
+                                },
+                                {
+                                    "sync_id": "L512",
+                                    "time": "01:02:21",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L513",
+                                    "time": "01:02:23",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

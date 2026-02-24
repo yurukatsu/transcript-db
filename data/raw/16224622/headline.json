@@ -1,0 +1,60 @@
+{
+    "EventId": 16224622,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Full Year 2024 Investor AB Earnings Call",
+    "CountryCode": "SE",
+    "LastUpdate": "2025-01-23T11:32:43.127000",
+    "Duration": {
+        "StartDateTime": "2025-01-23T09:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-23T09:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Investor AB",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INVEb.ST"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-23T11:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9C136270-3E3E-4FDA-B2D4-1CCE8E97BD72"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-23T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-23T22:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "73C2B426-0296-481B-9483-A3053CA5754B"
+    },
+    "Transcript": {
+        "TranscriptId": "ECA6B45F-C40C-44C1-BFC5-F2B0E381C955",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

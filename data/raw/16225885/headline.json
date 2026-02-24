@@ -1,0 +1,59 @@
+{
+    "EventId": 16225885,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Bank of Maharashtra Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T18:13:28",
+    "Duration": {
+        "StartDateTime": "2025-01-16T11:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-16T11:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Maharashtra Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BMBK.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T11:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-16T11:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801102",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-16T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-16T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3339BF9-343B-42A0-821D-8B2127ACCC8D"
+    },
+    "Transcript": {
+        "TranscriptId": "149D9BFD-5655-4FF4-9EB5-D56F4C1962DD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

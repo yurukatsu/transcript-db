@@ -1,0 +1,60 @@
+{
+    "EventId": 16225777,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 WSFS Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-18T03:23:46",
+    "Duration": {
+        "StartDateTime": "2025-01-28T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-28T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "WSFS Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WSFS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-28T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D7E7B586-EDB8-4F0D-8783-FAD7B139BCEF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9EA08B19-9F6B-4066-8C24-5C4F19125278"
+    },
+    "Transcript": {
+        "TranscriptId": "41CFE356-28DA-4200-B1A4-E842817F4252",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

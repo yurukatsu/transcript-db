@@ -1,0 +1,64 @@
+{
+    "EventId": 16220846,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 MSCI Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T20:05:25.267000",
+    "Duration": {
+        "StartDateTime": "2025-01-29T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-29T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CACC916B-2C82-4099-AEEE-CA9FA8DE1A83",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "MSCI Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-29T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C74F07C2-0B4A-49B0-A7A6-C083BE1194A0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-29T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-03-01T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EF6C7A6C-449B-4CC5-A869-2813AF862E8B"
+    },
+    "Transcript": {
+        "TranscriptId": "6AE6D45F-D3DB-404F-9131-1DD096B9EC37",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

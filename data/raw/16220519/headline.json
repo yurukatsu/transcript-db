@@ -1,0 +1,71 @@
+{
+    "EventId": 16220519,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 FB Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-21T14:56:34",
+    "Duration": {
+        "StartDateTime": "2025-01-21T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FB Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778830383",
+        "Password": "6995872",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5711B3AF-F03F-44F6-A8C6-4930DD0F7A35"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-01-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EDCE3368-EC66-41AE-88E2-46E6C8240C0E"
+    },
+    "Transcript": {
+        "TranscriptId": "3CF5F4F2-0058-4180-A1C1-7C951ABA2618",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

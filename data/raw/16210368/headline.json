@@ -1,0 +1,64 @@
+{
+    "EventId": 16210368,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 American Express Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-01-29T14:45:44.330000",
+    "Duration": {
+        "StartDateTime": "2025-01-24T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-24T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "ECBD2E65-7C7C-4DBA-A630-FBA9068C607F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "American Express Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AXP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-24T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "40886C29-2CAB-48A4-95EE-230B9DA162F4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-24T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "199BCC25-F074-42D3-9D30-3FAD47ED5BE3"
+    },
+    "Transcript": {
+        "TranscriptId": "49D63163-BF93-43C3-8A39-DA0CD349743C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

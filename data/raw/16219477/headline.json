@@ -1,0 +1,71 @@
+{
+    "EventId": 16219477,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Finwise Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-07-21T07:56:11.813000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T22:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T22:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Finwise Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FINW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T22:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774239813",
+        "Password": "13750402",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-31T00:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9FF4EE08-7E45-4487-9B2E-BDE7E2A431A5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-31T00:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "973CD085-1B02-43B4-A527-39FBDC8AFCA4"
+    },
+    "Transcript": {
+        "TranscriptId": "31EF6190-E32D-4ACF-83F8-91E5C6FE6C20",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

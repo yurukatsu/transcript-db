@@ -1,0 +1,60 @@
+{
+    "EventId": 16238302,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Bank of Baroda Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-31T11:59:18.127000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Baroda Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOB.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AC748D8-FFD7-4EF6-B7E8-1603F52D9BAE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BE56DDB6-9E0E-4313-A74C-893D7CF68DA5"
+    },
+    "Transcript": {
+        "TranscriptId": "AA7E7502-8A09-4D80-8540-E893D27D0A17",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

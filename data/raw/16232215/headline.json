@@ -1,0 +1,59 @@
+{
+    "EventId": 16232215,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 SBFC Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-27T14:35:25",
+    "Duration": {
+        "StartDateTime": "2025-01-25T04:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-25T04:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SBFC Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBFC.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T04:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-25T04:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801144",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-25T06:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-25T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91EEF170-B7D3-42BC-9598-C703FD811537"
+    },
+    "Transcript": {
+        "TranscriptId": "A22A2276-27AC-4D2F-AD7C-F49C567720AA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

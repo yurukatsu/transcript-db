@@ -1,0 +1,59 @@
+{
+    "EventId": 16218654,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 HDFC Asset Management Company Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-15T15:00:45.633000",
+    "Duration": {
+        "StartDateTime": "2025-01-14T11:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-14T11:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "HDFC Asset Management Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HDFA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T11:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-14T11:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801551",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-14T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1172251E-EDC2-47C4-A239-4D6C4733B5EC"
+    },
+    "Transcript": {
+        "TranscriptId": "95C3EC85-DDE4-4E45-A417-8D7738A6CB6E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

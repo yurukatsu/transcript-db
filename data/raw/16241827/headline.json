@@ -1,0 +1,59 @@
+{
+    "EventId": 16241827,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 Anand Rathi Wealth Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-02-05T15:32:44",
+    "Duration": {
+        "StartDateTime": "2025-01-14T08:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-14T08:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Anand Rathi Wealth Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ANAA.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T08:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-14T08:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801112",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-14T10:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-14T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC293975-47EE-4205-8406-93F51F68CB6D"
+    },
+    "Transcript": {
+        "TranscriptId": "6638A88D-46B6-4C48-B2B8-039E9CE06A8C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

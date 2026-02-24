@@ -1,0 +1,60 @@
+{
+    "EventId": 16219824,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2024 Bank of Marin Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2025-02-03T22:05:14",
+    "Duration": {
+        "StartDateTime": "2025-01-27T16:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-27T16:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Marin Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BMRC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-27T18:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E27CD54C-4B83-4A1F-A6E0-15E67E28DFEE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-27T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D24800A4-5EB1-486F-AA14-65C8403EE869"
+    },
+    "Transcript": {
+        "TranscriptId": "84BCEDAB-33D2-4682-AFC1-BDDEA4507B88",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

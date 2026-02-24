@@ -1,0 +1,59 @@
+{
+    "EventId": 16233738,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 MAS Financial Services Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-31T18:52:02.360000",
+    "Duration": {
+        "StartDateTime": "2025-01-30T10:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-30T10:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "MAS Financial Services Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MASF.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T10:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-30T10:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+91-2262801386",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-30T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-28T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D434E25-A013-4FFE-8A9D-EF61FC1E43A2"
+    },
+    "Transcript": {
+        "TranscriptId": "70DD1F62-AEF1-4975-962B-472DA7BD5D58",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

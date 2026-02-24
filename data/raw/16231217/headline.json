@@ -1,0 +1,60 @@
+{
+    "EventId": 16231217,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2025 IndoStar Capital Finance Ltd Earnings Call",
+    "CountryCode": "IN",
+    "LastUpdate": "2025-01-22T15:52:42",
+    "Duration": {
+        "StartDateTime": "2025-01-21T07:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2025-01-21T07:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "IndoStar Capital Finance Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INAC.NS"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T07:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-01-21T09:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0E12608-2EBF-4278-BCB3-1840B83DC0AB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2025-01-21T09:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2025-02-21T18:29:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2A497919-0011-46B8-8724-E0980660EBBE"
+    },
+    "Transcript": {
+        "TranscriptId": "973A5255-B1FC-4CEA-80CA-593ADB3FCEC6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}
